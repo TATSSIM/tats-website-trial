@@ -60,7 +60,7 @@ export default function BlogContent() {
             The TATS Blog.<br />
             <strong className="gold-shimmer">Evidence. Explained.</strong>
           </h1>
-          <p style={{ fontSize: '.85rem', color: 'rgba(255,255,255,.42)', marginTop: 8, maxWidth: 440 }}>
+          <p style={{ fontSize: '.96rem', color: 'rgba(255,255,255,.70)', marginTop: 8, maxWidth: 440 }}>
             Honest answers to the questions every prospective cadet should be asking — but often doesn&apos;t know to ask.
           </p>
         </div>
@@ -80,7 +80,7 @@ export default function BlogContent() {
                     background: isActive ? 'rgba(212,175,55,.1)' : 'transparent',
                     border: `1px solid ${isActive ? 'rgba(212,175,55,.35)' : 'rgba(255,255,255,.08)'}`,
                     color: isActive ? 'var(--gold)' : 'rgba(255,255,255,.42)',
-                    fontSize: '.63rem', fontWeight: 600, letterSpacing: '1.5px',
+                    fontSize: '.78rem', fontWeight: 600, letterSpacing: '1.5px',
                     textTransform: 'uppercase', padding: '6px 14px', borderRadius: 4,
                     cursor: 'pointer', transition: 'all .22s',
                   }}
@@ -104,7 +104,7 @@ export default function BlogContent() {
               transition: 'border-color .3s',
             }}>
               <span style={{
-                fontSize: '.52rem', fontWeight: 700, letterSpacing: '2.5px', textTransform: 'uppercase',
+                fontSize: '.66rem', fontWeight: 700, letterSpacing: '2.5px', textTransform: 'uppercase',
                 color: 'var(--sky)', background: 'rgba(56,189,248,.08)',
                 border: '1px solid rgba(56,189,248,.22)', padding: '3px 10px', borderRadius: 3,
                 display: 'inline-block', marginBottom: 18,
@@ -117,14 +117,14 @@ export default function BlogContent() {
               }}>
                 {featured.title}
               </h2>
-              <p style={{ fontSize: '.83rem', color: 'rgba(255,255,255,.46)', lineHeight: 1.78, maxWidth: 620, marginBottom: 22 }}>
+              <p style={{ fontSize: '.96rem', color: 'rgba(255,255,255,.80)', lineHeight: 1.78, maxWidth: 620, marginBottom: 22 }}>
                 {featured.excerpt}
               </p>
               <div style={{ display: 'flex', alignItems: 'center', gap: 20, flexWrap: 'wrap' }}>
-                <span style={{ fontSize: '.6rem', color: 'rgba(212,175,55,.5)', letterSpacing: '2px', textTransform: 'uppercase' }}>
+                <span style={{ fontSize: '.72rem', color: 'rgba(212,175,55,.5)', letterSpacing: '2px', textTransform: 'uppercase' }}>
                   {featured.category} · {featured.date} · {featured.readTime}
                 </span>
-                <a href={featured.slug} target="_blank" rel="noopener noreferrer" className="btn-ghost" style={{ fontSize: '.63rem', padding: '6px 16px' }}>
+                <a href={featured.slug} target="_blank" rel="noopener noreferrer" className="btn-ghost" style={{ fontSize: '.78rem', padding: '6px 16px' }}>
                   Read Article ↗
                 </a>
               </div>
@@ -164,7 +164,7 @@ export default function BlogContent() {
                 >
                   <div style={{ marginBottom: 14 }}>
                     <span style={{
-                      fontSize: '.52rem', fontWeight: 700, letterSpacing: '2px', textTransform: 'uppercase',
+                      fontSize: '.66rem', fontWeight: 700, letterSpacing: '2px', textTransform: 'uppercase',
                       color: 'var(--gold)', background: 'rgba(212,175,55,.06)',
                       padding: '2px 8px', borderRadius: 3, display: 'inline-block',
                     }}>
@@ -178,14 +178,14 @@ export default function BlogContent() {
                   }}>
                     {post.title}
                   </h3>
-                  <p style={{ fontSize: '.76rem', color: 'rgba(255,255,255,.4)', lineHeight: 1.72, marginBottom: 16 }}>
+                  <p style={{ fontSize: '.92rem', color: 'rgba(255,255,255,.70)', lineHeight: 1.72, marginBottom: 16 }}>
                     {post.excerpt}
                   </p>
                   <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginTop: 'auto' }}>
-                    <span style={{ fontSize: '.58rem', color: 'rgba(255,255,255,.55)', letterSpacing: '1.5px', textTransform: 'uppercase' }}>
+                    <span style={{ fontSize: '.72rem', color: 'rgba(255,255,255,.80)', letterSpacing: '1.5px', textTransform: 'uppercase' }}>
                       {post.date} · {post.readTime}
                     </span>
-                    <a href={post.slug} target="_blank" rel="noopener noreferrer" style={{ fontSize: '.64rem', color: 'var(--gold)', fontWeight: 600, textDecoration: 'none', letterSpacing: '.5px' }}>
+                    <a href={post.slug} target="_blank" rel="noopener noreferrer" style={{ fontSize: '.78rem', color: 'var(--gold)', fontWeight: 600, textDecoration: 'none', letterSpacing: '.5px' }}>
                       Read ↗
                     </a>
                   </div>
@@ -193,13 +193,13 @@ export default function BlogContent() {
               ))}
             </div>
           ) : filtered.length === 0 && (
-            <p style={{ fontSize: '.8rem', color: 'rgba(255,255,255,.55)', textAlign: 'center', padding: '40px 0' }}>
+            <p style={{ fontSize: '.96rem', color: 'rgba(255,255,255,.80)', textAlign: 'center', padding: '40px 0' }}>
               No articles in this category yet — check back soon.
             </p>
           )}
 
           <div className="rv" style={{ marginTop: 36, textAlign: 'center' }}>
-            <p style={{ fontSize: '.72rem', color: 'rgba(255,255,255,.55)', letterSpacing: '1.5px' }}>
+            <p style={{ fontSize: '.86rem', color: 'rgba(255,255,255,.80)', letterSpacing: '1.5px' }}>
               New TATS Bulletin issues published monthly — check back for the latest edition.
             </p>
           </div>
@@ -212,12 +212,12 @@ export default function BlogContent() {
       <section className="page-section" style={{ paddingBottom: 80 }}>
         <div style={{ width: '100%', maxWidth: 1040, margin: '0 auto' }}>
           <div className="cta-banner rv">
-            <span style={{ fontSize: '2.4rem' }}>✍️</span>
+            <span style={{ fontSize: '2.40rem' }}>✍️</span>
             <div style={{ flex: 1 }}>
-              <h3 style={{ fontFamily: 'var(--font-cormorant), Georgia, serif', fontSize: '1.5rem', fontWeight: 600, color: 'var(--gold)', marginBottom: 5 }}>
+              <h3 style={{ fontFamily: 'var(--font-cormorant), Georgia, serif', fontSize: '1.50rem', fontWeight: 600, color: 'var(--gold)', marginBottom: 5 }}>
                 Have a Question We Haven&apos;t Covered?
               </h3>
-              <p style={{ fontSize: '.82rem', color: 'rgba(255,255,255,.44)', lineHeight: 1.7, maxWidth: 480 }}>
+              <p style={{ fontSize: '.96rem', color: 'rgba(255,255,255,.70)', lineHeight: 1.7, maxWidth: 480 }}>
                 Every Friday 7 PM IST — attend our free webinar and ask anything, live.
               </p>
             </div>

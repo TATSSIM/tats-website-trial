@@ -41,7 +41,7 @@ export default function Journey() {
             From Trivandrum<br />
             <strong>To The Skies Over Europe.</strong>
           </h1>
-          <p style={{ fontSize: '.82rem', color: 'rgba(255,255,255,.4)', marginTop: 8, maxWidth: 460 }}>
+          <p style={{ fontSize: '.96rem', color: 'rgba(255,255,255,.70)', marginTop: 8, maxWidth: 460 }}>
             Every milestone since November 2023 — and the people who lived it.
           </p>
         </div>
@@ -75,7 +75,7 @@ export default function Journey() {
                 <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: 12 }}>
                   <span style={{ fontSize: '2rem' }}>{b.icon}</span>
                   <span style={{
-                    fontSize: '.58rem', fontWeight: 700, letterSpacing: '1.5px', textTransform: 'uppercase',
+                    fontSize: '.72rem', fontWeight: 700, letterSpacing: '1.5px', textTransform: 'uppercase',
                     padding: '3px 8px', borderRadius: 3,
                     background: 'rgba(0,0,0,.3)', color: b.statusColor,
                     border: `1px solid ${b.statusColor}33`,
@@ -83,10 +83,10 @@ export default function Journey() {
                     {b.status}
                   </span>
                 </div>
-                <h3 style={{ fontFamily: 'var(--font-cormorant), Georgia, serif', fontSize: '1.3rem', fontWeight: 600, marginBottom: 8 }}>
+                <h3 style={{ fontFamily: 'var(--font-cormorant), Georgia, serif', fontSize: '1.30rem', fontWeight: 600, marginBottom: 8 }}>
                   {b.batch}
                 </h3>
-                <p style={{ fontSize: '.76rem', color: 'rgba(255,255,255,.45)', lineHeight: 1.7 }}>{b.desc}</p>
+                <p style={{ fontSize: '.92rem', color: 'rgba(255,255,255,.80)', lineHeight: 1.7 }}>{b.desc}</p>
               </div>
             ))}
           </div>
@@ -96,7 +96,7 @@ export default function Journey() {
             <h3 style={{ fontFamily: 'var(--font-cormorant), Georgia, serif', fontSize: '1.15rem', fontWeight: 600, marginBottom: 4, color: 'var(--gold)' }}>
               Batch 1 — Solo Flight
             </h3>
-            <p style={{ fontSize: '.76rem', color: 'rgba(255,255,255,.4)', marginBottom: 20, maxWidth: 520 }}>
+            <p style={{ fontSize: '.92rem', color: 'rgba(255,255,255,.70)', marginBottom: 20, maxWidth: 520 }}>
               Real footage from Batch 1 cadets&apos; solo flights at Vršac, Serbia.
             </p>
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: 16 }}>
@@ -134,11 +134,11 @@ export default function Journey() {
                   width: 14, height: 14, borderRadius: '50%',
                   background: 'var(--bg)', border: '2px solid var(--gold)',
                 }} />
-                <div style={{ fontSize: '.58rem', fontFamily: 'var(--font-share-mono), monospace', color: 'rgba(212,175,55,.5)', letterSpacing: '2px', textTransform: 'uppercase', marginBottom: 4 }}>
+                <div style={{ fontSize: '.72rem', fontFamily: 'var(--font-share-mono), monospace', color: 'rgba(212,175,55,.5)', letterSpacing: '2px', textTransform: 'uppercase', marginBottom: 4 }}>
                   {m.date}
                 </div>
-                <h3 style={{ fontSize: '.88rem', fontWeight: 600, marginBottom: 4 }}>{m.event}</h3>
-                <p style={{ fontSize: '.76rem', color: 'rgba(255,255,255,.4)', lineHeight: 1.65 }}>{m.desc}</p>
+                <h3 style={{ fontSize: '.96rem', fontWeight: 600, marginBottom: 4 }}>{m.event}</h3>
+                <p style={{ fontSize: '.92rem', color: 'rgba(255,255,255,.70)', lineHeight: 1.65 }}>{m.desc}</p>
               </div>
             ))}
           </div>
@@ -167,7 +167,7 @@ export default function Journey() {
                   style={{ width: '100%', height: 180, objectFit: 'cover', display: 'block' }}
                 />
                 <div style={{ padding: '8px 10px', background: 'rgba(10,14,20,.85)' }}>
-                  <p style={{ fontSize: '.58rem', color: 'rgba(255,255,255,.55)', letterSpacing: '.5px' }}>{photo.caption}</p>
+                  <p style={{ fontSize: '.72rem', color: 'rgba(255,255,255,.80)', letterSpacing: '.5px' }}>{photo.caption}</p>
                 </div>
               </div>
             ))}
@@ -184,12 +184,12 @@ export default function Journey() {
       <section className="page-section" style={{ minHeight: 'auto', paddingBottom: 80 }}>
         <div style={{ width: '100%', maxWidth: 1040, margin: '0 auto' }}>
           <div className="cta-banner rv">
-            <span style={{ fontSize: '2.4rem' }}>✈️</span>
+            <span style={{ fontSize: '2.40rem' }}>✈️</span>
             <div style={{ flex: 1 }}>
-              <h3 style={{ fontFamily: 'var(--font-cormorant), Georgia, serif', fontSize: '1.5rem', fontWeight: 600, color: 'var(--gold)', marginBottom: 5 }}>
+              <h3 style={{ fontFamily: 'var(--font-cormorant), Georgia, serif', fontSize: '1.50rem', fontWeight: 600, color: 'var(--gold)', marginBottom: 5 }}>
                 See the Journey in Person
               </h3>
-              <p style={{ fontSize: '.78rem', color: 'rgba(255,255,255,.43)', lineHeight: 1.7, maxWidth: 480 }}>
+              <p style={{ fontSize: '.92rem', color: 'rgba(255,255,255,.70)', lineHeight: 1.7, maxWidth: 480 }}>
                 DGCA mark sheets are open to view at our campus.
               </p>
             </div>

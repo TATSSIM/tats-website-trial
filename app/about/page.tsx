@@ -45,7 +45,7 @@ export default function About() {
           </div>
           <div className="rv d2">
             <div className="glass-panel" style={{ padding: '28px 24px' }}>
-              <h3 style={{ fontFamily: 'var(--font-cormorant), Georgia, serif', fontSize: '1.3rem', fontWeight: 600, marginBottom: 20, color: 'var(--gold)' }}>
+              <h3 style={{ fontFamily: 'var(--font-cormorant), Georgia, serif', fontSize: '1.30rem', fontWeight: 600, marginBottom: 20, color: 'var(--gold)' }}>
                 Our Ideology
               </h3>
               {[
@@ -58,10 +58,10 @@ export default function About() {
                   display: 'flex', gap: 14, padding: '12px 0',
                   borderBottom: '1px solid rgba(255,255,255,.04)',
                 }}>
-                  <span style={{ fontSize: '1.2rem', flexShrink: 0, marginTop: 2 }}>{item.icon}</span>
+                  <span style={{ fontSize: '1.20rem', flexShrink: 0, marginTop: 2 }}>{item.icon}</span>
                   <div>
-                    <div style={{ fontSize: '.8rem', fontWeight: 600, marginBottom: 3 }}>{item.title}</div>
-                    <div style={{ fontSize: '.72rem', color: 'rgba(255,255,255,.4)', lineHeight: 1.6 }}>{item.desc}</div>
+                    <div style={{ fontSize: '.96rem', fontWeight: 600, marginBottom: 3 }}>{item.title}</div>
+                    <div style={{ fontSize: '.86rem', color: 'rgba(255,255,255,.70)', lineHeight: 1.6 }}>{item.desc}</div>
                   </div>
                 </div>
               ))}
@@ -118,7 +118,7 @@ export default function About() {
                     <div style={{
                       position: 'absolute', inset: 0,
                       display: 'flex', alignItems: 'center', justifyContent: 'center',
-                      fontSize: '3.5rem', fontWeight: 700, color: 'rgba(212,175,55,.4)',
+                      fontSize: '3.50rem', fontWeight: 700, color: 'rgba(212,175,55,.4)',
                       fontFamily: 'var(--font-cormorant), Georgia, serif',
                     }}>
                       {person.name[0]}
@@ -129,10 +129,10 @@ export default function About() {
                   <h3 style={{ fontFamily: 'var(--font-cormorant), Georgia, serif', fontSize: '1.35rem', fontWeight: 600, marginBottom: 4 }}>
                     {person.name}
                   </h3>
-                  <p style={{ fontSize: '.6rem', fontWeight: 700, letterSpacing: '2px', textTransform: 'uppercase', color: 'var(--gold)', marginBottom: 14 }}>
+                  <p style={{ fontSize: '.72rem', fontWeight: 700, letterSpacing: '2px', textTransform: 'uppercase', color: 'var(--gold)', marginBottom: 14 }}>
                     {person.role}
                   </p>
-                  <p style={{ fontSize: '.82rem', color: 'rgba(255,255,255,.5)', lineHeight: 1.8 }}>{person.bio}</p>
+                  <p style={{ fontSize: '.96rem', color: 'rgba(255,255,255,.80)', lineHeight: 1.8 }}>{person.bio}</p>
                 </div>
               </div>
             ))}
@@ -155,8 +155,8 @@ export default function About() {
               Daily in-person classes, Cessna 172 simulator, MBCT and Aviation English, all on site.
             </p>
             <address className="rv d4" style={{
-              fontStyle: 'normal', fontSize: '.78rem',
-              color: 'rgba(255,255,255,.5)',
+              fontStyle: 'normal', fontSize: '.92rem',
+              color: 'rgba(255,255,255,.80)',
               borderLeft: '2px solid rgba(212,175,55,.3)',
               paddingLeft: 16, marginTop: 20, lineHeight: 2,
             }}>
@@ -199,12 +199,12 @@ export default function About() {
       <section className="page-section" style={{ minHeight: 'auto', paddingBottom: 80 }}>
         <div style={{ width: '100%', maxWidth: 1040, margin: '0 auto' }}>
           <div className="cta-banner rv">
-            <span style={{ fontSize: '2.4rem' }}>✈️</span>
+            <span style={{ fontSize: '2.40rem' }}>✈️</span>
             <div style={{ flex: 1 }}>
-              <h3 style={{ fontFamily: 'var(--font-cormorant), Georgia, serif', fontSize: '1.5rem', fontWeight: 600, color: 'var(--gold)', marginBottom: 5 }}>
+              <h3 style={{ fontFamily: 'var(--font-cormorant), Georgia, serif', fontSize: '1.50rem', fontWeight: 600, color: 'var(--gold)', marginBottom: 5 }}>
                 Attend Our Friday Webinar
               </h3>
-              <p style={{ fontSize: '.78rem', color: 'rgba(255,255,255,.43)', lineHeight: 1.7, maxWidth: 480 }}>
+              <p style={{ fontSize: '.92rem', color: 'rgba(255,255,255,.70)', lineHeight: 1.7, maxWidth: 480 }}>
                 Fridays 7 PM IST. No pressure.
               </p>
             </div>

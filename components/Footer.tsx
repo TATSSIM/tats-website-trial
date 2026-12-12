@@ -41,12 +41,12 @@ export default function Footer() {
         {/* Brand */}
         <div>
           <span
-            className="text-[1.1rem] font-semibold tracking-[3px] block mb-3"
+            className="text-[1.10rem] font-semibold tracking-[3px] block mb-3"
             style={{ fontFamily: 'var(--font-cormorant), Georgia, serif', color: 'var(--gold)' }}
           >
             THE AVIATOR TRAINING SCHOOL
           </span>
-          <p className="text-[.78rem] leading-7 mt-1 mb-4 max-w-[230px]" style={{ color: 'rgba(255,255,255,.55)' }}>
+          <p className="text-[.92rem] leading-7 mt-1 mb-4 max-w-[230px]" style={{ color: 'rgba(255,255,255,.80)' }}>
             Excellence through evidence. India&apos;s most transparent aviation training institute.
           </p>
 
@@ -54,7 +54,7 @@ export default function Footer() {
           <div className="flex gap-1.5 flex-wrap mb-5">
             {['EASA Pathway', 'Evidence Based Training'].map(tag => (
               <span key={tag}
-                className="text-[.55rem] font-bold tracking-[1px] px-2 py-0.5 rounded"
+                className="text-[.74rem] font-bold tracking-[1px] px-2 py-0.5 rounded"
                 style={{ background: 'rgba(212,175,55,0.07)', color: 'var(--gold)', border: '1px solid rgba(212,175,55,0.15)' }}>
                 {tag}
               </span>
@@ -75,7 +75,7 @@ export default function Footer() {
                   width: 34, height: 34, borderRadius: '50%',
                   background: 'rgba(255,255,255,.04)',
                   border: '1px solid rgba(255,255,255,.08)',
-                  color: 'rgba(255,255,255,.4)',
+                  color: 'rgba(255,255,255,.70)',
                 }}
                 onMouseEnter={e => {
                   (e.currentTarget as HTMLElement).style.color = 'var(--gold)';
@@ -96,7 +96,7 @@ export default function Footer() {
 
         {/* Programs */}
         <div>
-          <h4 className="text-[.55rem] font-bold tracking-[2.5px] uppercase mb-3" style={{ color: 'var(--gold)' }}>
+          <h4 className="text-[.74rem] font-bold tracking-[2.5px] uppercase mb-3" style={{ color: 'var(--gold)' }}>
             Programs
           </h4>
           <ul className="list-none flex flex-col gap-2">
@@ -107,8 +107,8 @@ export default function Footer() {
             ].map(l => (
               <li key={l.href}>
                 <Link href={l.href}
-                  className="text-[.75rem] no-underline transition-colors"
-                  style={{ color: 'rgba(255,255,255,.48)' }}
+                  className="text-[.92rem] no-underline transition-colors"
+                  style={{ color: 'rgba(255,255,255,.80)' }}
                   onMouseEnter={e => { (e.currentTarget as HTMLElement).style.color = 'var(--gold)'; }}
                   onMouseLeave={e => { (e.currentTarget as HTMLElement).style.color = 'rgba(255,255,255,.48)'; }}
                 >
@@ -121,7 +121,7 @@ export default function Footer() {
 
         {/* Company */}
         <div>
-          <h4 className="text-[.55rem] font-bold tracking-[2.5px] uppercase mb-3" style={{ color: 'var(--gold)' }}>
+          <h4 className="text-[.74rem] font-bold tracking-[2.5px] uppercase mb-3" style={{ color: 'var(--gold)' }}>
             Company
           </h4>
           <ul className="list-none flex flex-col gap-2">
@@ -136,8 +136,8 @@ export default function Footer() {
             ].map(l => (
               <li key={l.href}>
                 <Link href={l.href}
-                  className="text-[.75rem] no-underline transition-colors"
-                  style={{ color: 'rgba(255,255,255,.48)' }}
+                  className="text-[.92rem] no-underline transition-colors"
+                  style={{ color: 'rgba(255,255,255,.80)' }}
                   onMouseEnter={e => { (e.currentTarget as HTMLElement).style.color = 'var(--gold)'; }}
                   onMouseLeave={e => { (e.currentTarget as HTMLElement).style.color = 'rgba(255,255,255,.48)'; }}
                 >
@@ -150,7 +150,7 @@ export default function Footer() {
 
         {/* Contact */}
         <div>
-          <h4 className="text-[.55rem] font-bold tracking-[2.5px] uppercase mb-3" style={{ color: 'var(--gold)' }}>
+          <h4 className="text-[.74rem] font-bold tracking-[2.5px] uppercase mb-3" style={{ color: 'var(--gold)' }}>
             Contact
           </h4>
           <div className="flex flex-col gap-2.5">
@@ -161,13 +161,13 @@ export default function Footer() {
               { icon: <Phone size={13} strokeWidth={1.75} />,  label: '+91 62825 85548', href: 'tel:+916282585548' },
               { icon: <Mail size={13} strokeWidth={1.75} />,   label: 'info@theaviatortraining.com', href: 'mailto:info@theaviatortraining.com' },
             ].map((c, i) => (
-              <div key={i} className="flex gap-2 text-[.73rem] items-start leading-relaxed" style={{ color: 'rgba(255,255,255,.55)' }}>
+              <div key={i} className="flex gap-2 text-[.92rem] items-start leading-relaxed" style={{ color: 'rgba(255,255,255,.80)' }}>
                 <span style={{ color: 'var(--gold)', flexShrink: 0, marginTop: 1 }}>{c.icon}</span>
                 {c.href ? (
                   <a href={c.href}
                     target={c.href.startsWith('http') ? '_blank' : undefined}
                     rel={c.href.startsWith('http') ? 'noopener noreferrer' : undefined}
-                    style={{ color: 'rgba(255,255,255,.55)', textDecoration: 'none' }}
+                    style={{ color: 'rgba(255,255,255,.80)', textDecoration: 'none' }}
                     onMouseEnter={e => { (e.currentTarget as HTMLElement).style.color = 'var(--gold)'; }}
                     onMouseLeave={e => { (e.currentTarget as HTMLElement).style.color = 'rgba(255,255,255,.55)'; }}
                   >{c.label}</a>
@@ -182,10 +182,10 @@ export default function Footer() {
 
       {/* Bottom bar */}
       <div className="flex items-center justify-between flex-wrap gap-2 pt-5 border-t" style={{ borderColor: 'rgba(255,255,255,.03)' }}>
-        <p className="text-[.63rem]" style={{ color: 'rgba(255,255,255,.55)' }}>
+        <p className="text-[.78rem]" style={{ color: 'rgba(255,255,255,.80)' }}>
           © 2024–{new Date().getFullYear()} The Aviator Training School. All rights reserved.
         </p>
-        <p className="text-[.63rem]" style={{ fontFamily: 'var(--font-cormorant), Georgia, serif', fontStyle: 'italic', color: 'rgba(212,175,55,.24)' }}>
+        <p className="text-[.78rem]" style={{ fontFamily: 'var(--font-cormorant), Georgia, serif', fontStyle: 'italic', color: 'rgba(212,175,55,.24)' }}>
           Every Friday 7 PM IST — Free Webinar
         </p>
       </div>

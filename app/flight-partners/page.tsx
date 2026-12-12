@@ -53,7 +53,7 @@ export default function FlightPartners() {
             <strong>Partners.</strong>
           </h1>
           <WordReveal
-            style={{ fontSize: '.82rem', color: 'rgba(255,255,255,.55)', marginTop: 8, maxWidth: 560, lineHeight: 1.8 }}
+            style={{ fontSize: '.96rem', color: 'rgba(255,255,255,.80)', marginTop: 8, maxWidth: 560, lineHeight: 1.8 }}
             text="We work with both academies ourselves and follow every cadet weekly on Flight Logger."
           />
         </div>
@@ -63,7 +63,7 @@ export default function FlightPartners() {
       <section className="page-section" style={{ minHeight: 'auto', paddingTop: 40 }}>
         <div className="md-grid-1" style={{ width: '100%', maxWidth: 1040, margin: '0 auto', display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 56, alignItems: 'center' }}>
           <div>
-            <span style={{ fontSize: '.52rem', fontWeight: 700, letterSpacing: '2px', textTransform: 'uppercase', padding: '3px 10px', borderRadius: 4, background: 'rgba(212,175,55,.1)', color: 'var(--gold)', display: 'inline-block', marginBottom: 14 }}>
+            <span style={{ fontSize: '.66rem', fontWeight: 700, letterSpacing: '2px', textTransform: 'uppercase', padding: '3px 10px', borderRadius: 4, background: 'rgba(212,175,55,.1)', color: 'var(--gold)', display: 'inline-block', marginBottom: 14 }}>
               Primary Partner
             </span>
             <h2 className="section-title rv d1">Goldwings Flight Academy.<br /><strong>Poland.</strong></h2>
@@ -90,14 +90,14 @@ export default function FlightPartners() {
                 />
               </div>
               <div style={{ padding: '10px 16px 14px', background: 'rgba(10,14,20,.9)' }}>
-                <p style={{ fontSize: '.72rem', fontWeight: 600, marginBottom: 3 }}>Goldwings Flight Academy</p>
-                <p style={{ fontSize: '.63rem', color: 'rgba(255,255,255,.55)' }}>EASA ATO · Warsaw &amp; Kraków, Poland</p>
+                <p style={{ fontSize: '.86rem', fontWeight: 600, marginBottom: 3 }}>Goldwings Flight Academy</p>
+                <p style={{ fontSize: '.78rem', color: 'rgba(255,255,255,.80)' }}>EASA ATO · Warsaw &amp; Kraków, Poland</p>
               </div>
             </div>
             <div style={{ borderRadius: 11, overflow: 'hidden', border: '1px solid rgba(255,255,255,.045)' }}>
               <YouTubeFacade ytId={VIDEOS.poland.ytId} title={VIDEOS.poland.title} />
               <div style={{ padding: '10px 16px 14px', background: 'rgba(10,14,20,.9)' }}>
-                <p style={{ fontSize: '.72rem', fontWeight: 600 }}>{VIDEOS.poland.title}</p>
+                <p style={{ fontSize: '.86rem', fontWeight: 600 }}>{VIDEOS.poland.title}</p>
               </div>
             </div>
           </div>
@@ -161,14 +161,14 @@ export default function FlightPartners() {
                   <div style={{ width: 38, height: 38, borderRadius: 9, background: 'rgba(212,175,55,.055)', border: '1px solid rgba(212,175,55,.1)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'var(--gold)', marginBottom: 14 }}>
                     <item.Icon size={18} strokeWidth={1.5} />
                   </div>
-                  <h3 style={{ fontSize: '.86rem', fontWeight: 700, marginBottom: 8, color: 'rgba(255,255,255,.88)' }}>{item.title}</h3>
-                  <p style={{ fontSize: '.74rem', color: 'rgba(255,255,255,.55)', lineHeight: 1.7 }}>{item.desc}</p>
+                  <h3 style={{ fontSize: '.96rem', fontWeight: 700, marginBottom: 8, color: 'rgba(255,255,255,.88)' }}>{item.title}</h3>
+                  <p style={{ fontSize: '.92rem', color: 'rgba(255,255,255,.80)', lineHeight: 1.7 }}>{item.desc}</p>
                 </div>
               </div>
             ))}
           </div>
-          <p style={{ fontSize: '.64rem', color: 'rgba(255,255,255,.3)', marginTop: 16 }}>
-            Fleet, simulator, and certification details sourced from Goldwings Flight Academy&apos;s official site, <a href="https://www.goldwings.pl/en/home" target="_blank" rel="noopener noreferrer" style={{ color: 'rgba(255,255,255,.45)' }}>goldwings.pl</a>.
+          <p style={{ fontSize: '.78rem', color: 'rgba(255,255,255,.70)', marginTop: 16 }}>
+            Fleet, simulator, and certification details sourced from Goldwings Flight Academy&apos;s official site, <a href="https://www.goldwings.pl/en/home" target="_blank" rel="noopener noreferrer" style={{ color: 'rgba(255,255,255,.80)' }}>goldwings.pl</a>.
           </p>
         </div>
       </section>
@@ -188,19 +188,19 @@ export default function FlightPartners() {
                 style={{ width: '100%', height: 300, objectFit: 'cover', display: 'block' }}
               />
               <div style={{ padding: '10px 16px 14px', background: 'rgba(10,14,20,.9)' }}>
-                <p style={{ fontSize: '.72rem', fontWeight: 600, marginBottom: 3 }}>National Aviation Academy</p>
-                <p style={{ fontSize: '.63rem', color: 'rgba(255,255,255,.55)' }}>Vršac, Serbia</p>
+                <p style={{ fontSize: '.86rem', fontWeight: 600, marginBottom: 3 }}>National Aviation Academy</p>
+                <p style={{ fontSize: '.78rem', color: 'rgba(255,255,255,.80)' }}>Vršac, Serbia</p>
               </div>
             </div>
             <div style={{ borderRadius: 11, overflow: 'hidden', border: '1px solid rgba(255,255,255,.045)' }}>
               <YouTubeFacade ytId={VIDEOS.vrsac.ytId} title={VIDEOS.vrsac.title} />
               <div style={{ padding: '10px 16px 14px', background: 'rgba(10,14,20,.9)' }}>
-                <p style={{ fontSize: '.72rem', fontWeight: 600 }}>{VIDEOS.vrsac.title}</p>
+                <p style={{ fontSize: '.86rem', fontWeight: 600 }}>{VIDEOS.vrsac.title}</p>
               </div>
             </div>
           </div>
           <div style={{ order: 1 }}>
-            <span style={{ fontSize: '.52rem', fontWeight: 700, letterSpacing: '2px', textTransform: 'uppercase', padding: '3px 10px', borderRadius: 4, background: 'rgba(56,189,248,.1)', color: 'var(--sky)', display: 'inline-block', marginBottom: 14 }}>
+            <span style={{ fontSize: '.66rem', fontWeight: 700, letterSpacing: '2px', textTransform: 'uppercase', padding: '3px 10px', borderRadius: 4, background: 'rgba(56,189,248,.1)', color: 'var(--sky)', display: 'inline-block', marginBottom: 14 }}>
               Secondary Partner · Batch 1
             </span>
             <h2 className="section-title rv d2">National Aviation Academy.<br /><strong>Vršac, Serbia.</strong></h2>
@@ -257,14 +257,14 @@ export default function FlightPartners() {
                   <div style={{ width: 38, height: 38, borderRadius: 9, background: 'rgba(56,189,248,.07)', border: '1px solid rgba(56,189,248,.14)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'var(--sky)', marginBottom: 14 }}>
                     <item.Icon size={18} strokeWidth={1.5} />
                   </div>
-                  <h3 style={{ fontSize: '.86rem', fontWeight: 700, marginBottom: 8, color: 'rgba(255,255,255,.88)' }}>{item.title}</h3>
-                  <p style={{ fontSize: '.74rem', color: 'rgba(255,255,255,.55)', lineHeight: 1.7 }}>{item.desc}</p>
+                  <h3 style={{ fontSize: '.96rem', fontWeight: 700, marginBottom: 8, color: 'rgba(255,255,255,.88)' }}>{item.title}</h3>
+                  <p style={{ fontSize: '.92rem', color: 'rgba(255,255,255,.80)', lineHeight: 1.7 }}>{item.desc}</p>
                 </div>
               </div>
             ))}
           </div>
-          <p style={{ fontSize: '.64rem', color: 'rgba(255,255,255,.3)', marginTop: 16 }}>
-            Fleet and facility details sourced from the Academy&apos;s official site, <a href="https://www.vakademija.edu.rs" target="_blank" rel="noopener noreferrer" style={{ color: 'rgba(255,255,255,.45)' }}>vakademija.edu.rs</a>, and public airfield records.
+          <p style={{ fontSize: '.78rem', color: 'rgba(255,255,255,.70)', marginTop: 16 }}>
+            Fleet and facility details sourced from the Academy&apos;s official site, <a href="https://www.vakademija.edu.rs" target="_blank" rel="noopener noreferrer" style={{ color: 'rgba(255,255,255,.80)' }}>vakademija.edu.rs</a>, and public airfield records.
           </p>
         </div>
       </section>
@@ -273,12 +273,12 @@ export default function FlightPartners() {
       <section className="page-section" style={{ minHeight: 'auto', paddingBottom: 80 }}>
         <div style={{ width: '100%', maxWidth: 1040, margin: '0 auto' }}>
           <div className="cta-banner rv">
-            <span style={{ fontSize: '2.4rem' }}>🤝</span>
+            <span style={{ fontSize: '2.40rem' }}>🤝</span>
             <div style={{ flex: 1 }}>
-              <h3 style={{ fontFamily: 'var(--font-cormorant), Georgia, serif', fontSize: '1.5rem', fontWeight: 600, color: 'var(--gold)', marginBottom: 5 }}>
+              <h3 style={{ fontFamily: 'var(--font-cormorant), Georgia, serif', fontSize: '1.50rem', fontWeight: 600, color: 'var(--gold)', marginBottom: 5 }}>
                 Direct Partnerships. No Intermediary.
               </h3>
-              <p style={{ fontSize: '.78rem', color: 'rgba(255,255,255,.43)', lineHeight: 1.7, maxWidth: 480 }}>
+              <p style={{ fontSize: '.92rem', color: 'rgba(255,255,255,.70)', lineHeight: 1.7, maxWidth: 480 }}>
                 See how we oversee training at our Friday webinar.
               </p>
             </div>

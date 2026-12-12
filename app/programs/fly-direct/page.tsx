@@ -38,7 +38,7 @@ export default function FlyDirect() {
             <strong>CPL Program – EASA</strong>
           </h1>
           <div style={{ marginTop: 20 }}>
-            <a href={withBasePath('/brochures/Fly-Direct-Brochure.pdf')} download className="btn-ghost">
+            <a href={withBasePath('/brochures/Fly-Direct-Brochure.pdf')} download className="btn-ghost btn-brochure">
               Download Brochure (PDF) ↓
             </a>
           </div>
@@ -72,7 +72,7 @@ export default function FlyDirect() {
           display: 'flex', alignItems: 'flex-end', border: '1px solid rgba(255,255,255,.045)',
         }}>
           <div style={{ padding: '18px 24px', background: 'linear-gradient(to top, rgba(0,0,0,.75), transparent)', width: '100%' }}>
-            <p style={{ fontSize: '.72rem', color: 'rgba(255,255,255,.75)' }}>A Fly Direct cohort, ready to depart for Poland</p>
+            <p style={{ fontSize: '.86rem', color: 'rgba(255,255,255,.75)' }}>A Fly Direct cohort, ready to depart for Poland</p>
           </div>
         </div>
       </div>
@@ -88,13 +88,13 @@ export default function FlyDirect() {
             <p className="section-body rv d3">
               After screening: 2–3 weeks of pre-training (Principles of Flight, 20 hrs Cessna 172 simulator), then Poland.
             </p>
-            <p className="section-body rv d4" style={{ fontSize: '.78rem', color: 'rgba(255,255,255,.55)' }}>
+            <p className="section-body rv d4" style={{ fontSize: '.92rem', color: 'rgba(255,255,255,.80)' }}>
               Not cleared Navigation? A good screening may earn you Navigation and RTR training as an add-on.
             </p>
           </div>
           <div className="rv d2">
             <div className="glass-panel" style={{ padding: '28px 24px' }}>
-              <h3 style={{ fontFamily: 'var(--font-cormorant), Georgia, serif', fontSize: '1.2rem', fontWeight: 600, marginBottom: 16, color: 'var(--gold)' }}>
+              <h3 style={{ fontFamily: 'var(--font-cormorant), Georgia, serif', fontSize: '1.20rem', fontWeight: 600, marginBottom: 16, color: 'var(--gold)' }}>
                 Programme Pathway
               </h3>
               {[
@@ -106,10 +106,10 @@ export default function FlyDirect() {
                 { step: '06', title: 'Flight Training in Poland', desc: 'Goldwings, Warsaw & Kraków. 204 flight hrs + 41 simulator hrs.' },
               ].map(s => (
                 <div key={s.step} style={{ display: 'flex', gap: 12, padding: '10px 0', borderBottom: '1px solid rgba(255,255,255,.04)' }}>
-                  <span style={{ fontFamily: 'var(--font-share-mono), monospace', fontSize: '.6rem', color: 'var(--gold)', opacity: .5, flexShrink: 0, marginTop: 2 }}>{s.step}</span>
+                  <span style={{ fontFamily: 'var(--font-share-mono), monospace', fontSize: '.72rem', color: 'var(--gold)', opacity: .5, flexShrink: 0, marginTop: 2 }}>{s.step}</span>
                   <div>
-                    <div style={{ fontSize: '.76rem', fontWeight: 600, marginBottom: 2 }}>{s.title}</div>
-                    <div style={{ fontSize: '.7rem', color: 'rgba(255,255,255,.55)' }}>{s.desc}</div>
+                    <div style={{ fontSize: '.92rem', fontWeight: 600, marginBottom: 2 }}>{s.title}</div>
+                    <div style={{ fontSize: '.86rem', color: 'rgba(255,255,255,.80)' }}>{s.desc}</div>
                   </div>
                 </div>
               ))}
@@ -133,8 +133,10 @@ export default function FlyDirect() {
               { title: 'Flying With Goldwings', desc: 'Designed with our partner school: a championship record in aerobatic and precision flying, and 17+ years of training airline-ready pilots.' },
             ].map((item, i) => (
               <div key={item.title} className={`diff-card rv d${i + 1}`}>
+                <div className="diff-card-inner">
                 <h3 style={{ fontSize: '.95rem', fontWeight: 600, marginBottom: 6 }}>{item.title}</h3>
-                <p style={{ fontSize: '.85rem', color: 'rgba(255,255,255,.7)', lineHeight: 1.6 }}>{item.desc}</p>
+                <p style={{ fontSize: '.96rem', color: 'rgba(255,255,255,.70)', lineHeight: 1.6 }}>{item.desc}</p>
+                </div>
               </div>
             ))}
           </div>
@@ -159,8 +161,8 @@ export default function FlyDirect() {
               { title: 'DGCA India Support', desc: 'Logbook alignment and documentation support for your DGCA India licence application on return.' },
             ].map((item, i) => (
               <div key={item.title} className={`diff-card rv d${(i % 4) + 1}`}>
-                <h3 style={{ fontSize: '.8rem', fontWeight: 600, marginBottom: 5 }}>{item.title}</h3>
-                <p style={{ fontSize: '.72rem', color: 'rgba(255,255,255,.55)', lineHeight: 1.6 }}>{item.desc}</p>
+                <h3 style={{ fontSize: '.96rem', fontWeight: 600, marginBottom: 5 }}>{item.title}</h3>
+                <p style={{ fontSize: '.86rem', color: 'rgba(255,255,255,.80)', lineHeight: 1.6 }}>{item.desc}</p>
               </div>
             ))}
           </div>
@@ -178,12 +180,12 @@ export default function FlyDirect() {
       <section className="page-section" style={{ minHeight: 'auto', paddingBottom: 80 }}>
         <div style={{ width: '100%', maxWidth: 1040, margin: '0 auto' }}>
           <div className="cta-banner rv">
-            <span style={{ fontSize: '2.4rem' }}>⚡</span>
+            <span style={{ fontSize: '2.40rem' }}>⚡</span>
             <div style={{ flex: 1 }}>
-              <h3 style={{ fontFamily: 'var(--font-cormorant), Georgia, serif', fontSize: '1.5rem', fontWeight: 600, color: 'var(--gold)', marginBottom: 5 }}>
+              <h3 style={{ fontFamily: 'var(--font-cormorant), Georgia, serif', fontSize: '1.50rem', fontWeight: 600, color: 'var(--gold)', marginBottom: 5 }}>
                 Ready to Fly Direct?
               </h3>
-              <p style={{ fontSize: '.78rem', color: 'rgba(255,255,255,.43)', lineHeight: 1.7 }}>
+              <p style={{ fontSize: '.92rem', color: 'rgba(255,255,255,.70)', lineHeight: 1.7 }}>
                 Join the Friday webinar with your DGCA clearance details.
               </p>
             </div>

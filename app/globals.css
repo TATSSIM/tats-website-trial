@@ -1048,3 +1048,41 @@ details[open] > .accordion-summary::after { transform: translateY(-50%) rotate(4
   .ss-card-gold .ss-card-img::after { background: linear-gradient(0deg, rgba(201,164,58,.9), rgba(201,164,58,.35)); }
   .ss-card-dark .ss-card-img::after { background: linear-gradient(0deg, rgba(13,18,27,.92), rgba(13,18,27,.4)); }
 }
+
+/* Readability pass: bigger text, stronger contrast. Delete this block to undo. */
+.section-label { font-size: .72rem; }
+.section-body { font-size: 1rem; color: rgba(255,255,255,.76); }
+.btn-primary { font-size: .76rem; }
+.btn-ghost { font-size: .76rem; color: rgba(255,255,255,.85); border-color: rgba(255,255,255,.32); }
+.jt-now { font-size: .82rem; color: rgba(255,255,255,.78); }
+.jt-step p { font-size: .96rem; color: rgba(255,255,255,.8); }
+.jt-step { opacity: .72; }
+.jt-step.on { opacity: 1; }
+.ss-card-note { font-size: .94rem; opacity: .9; }
+.sm-p { font-size: .95rem; color: rgba(255,255,255,.8); }
+.sm-layers li { font-size: .9rem; color: rgba(255,255,255,.78); }
+.sm-next { font-size: .92rem; color: rgba(255,255,255,.8); }
+.sm-note { font-size: .84rem; color: rgba(255,255,255,.72); }
+
+/* Brochure download and the CPL programmes button stand out */
+.btn-ghost.btn-brochure { color: var(--gold); border: 2px solid var(--gold); background: rgba(212,175,55,.14); padding: 14px 24px; font-size: .8rem !important; }
+.btn-ghost.btn-explore { order: -1; justify-content: center; padding: 20px 18px; font-size: .8rem; font-weight: 800; color: #05080f; background: var(--gold); border-color: var(--gold); }
+@media (max-width: 520px) { .btn-ghost.btn-explore { flex-basis: 100%; padding: 20px 28px; font-size: .95rem; } }
+.btn-ghost.btn-explore:hover { color: #05080f; background: var(--gold2); border-color: var(--gold2); }
+
+/* Phones: the hero footage starts at the very top of the screen and fades out below */
+@media (max-width: 520px) {
+  #bg-video {
+    bottom: auto; height: 52%;
+    object-fit: cover; object-position: center top; transform: none;
+    -webkit-mask-image: linear-gradient(to bottom, #000 68%, transparent 100%);
+    mask-image: linear-gradient(to bottom, #000 68%, transparent 100%);
+  }
+  .hero-school-label { font-size: .66rem; letter-spacing: 2px; color: var(--gold); }
+  .stat-label, .eyebrow-pill, .ss-card-eyebrow { font-size: .72rem; }
+  .scroll-indicator { display: none; }
+  .hero-school-label, .hero-tagline-1 { text-shadow: 0 2px 14px rgba(2,6,16,.85); }
+}
+
+/* Keep the hero's top line clear of the menu on laptop screens */
+@media (min-width: 769px) { #hero { padding-top: 64px; } }

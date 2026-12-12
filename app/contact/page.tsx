@@ -38,10 +38,10 @@ export default function Contact() {
               border: '1px solid rgba(56,189,248,.15)',
               borderRadius: 8, padding: '12px 16px',
               display: 'flex', alignItems: 'center', gap: 10,
-              fontSize: '.74rem', color: 'var(--sky)',
+              fontSize: '.92rem', color: 'var(--sky)',
               marginBottom: 24,
             }}>
-              <span style={{ fontSize: '1.1rem' }}>🕖</span>
+              <span style={{ fontSize: '1.10rem' }}>🕖</span>
               Every Friday · 7:00 PM IST · Online · Free
             </div>
             <div className="rv d4">
@@ -50,12 +50,12 @@ export default function Contact() {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn-primary"
-                style={{ display: 'inline-flex', marginBottom: 16, fontSize: '.8rem', padding: '14px 32px' }}
+                style={{ display: 'inline-flex', marginBottom: 16, fontSize: '.96rem', padding: '14px 32px' }}
               >
                 Register Free ↗
               </a>
 <ApplyScreeningButton />
-              <p style={{ fontSize: '.66rem', color: 'rgba(255,255,255,.55)', letterSpacing: '1px' }}>
+              <p style={{ fontSize: '.78rem', color: 'rgba(255,255,255,.80)', letterSpacing: '1px' }}>
                 No follow-up calls. No pressure. One click to register.
               </p>
             </div>
@@ -64,7 +64,7 @@ export default function Contact() {
           {/* Right: Contact details */}
           <div className="rv d2">
             <div className="glass-panel" style={{ padding: '28px 24px' }}>
-              <h3 style={{ fontFamily: 'var(--font-cormorant), Georgia, serif', fontSize: '1.2rem', fontWeight: 600, marginBottom: 20, color: 'var(--gold)' }}>
+              <h3 style={{ fontFamily: 'var(--font-cormorant), Georgia, serif', fontSize: '1.20rem', fontWeight: 600, marginBottom: 20, color: 'var(--gold)' }}>
                 Direct Contact
               </h3>
               <div style={{ display: 'flex', flexDirection: 'column', gap: 4 }}>
@@ -90,29 +90,29 @@ export default function Contact() {
                   >
                     <span style={{ color: 'var(--gold)', flexShrink: 0, marginTop: 1 }}>{c.icon}</span>
                     <div>
-                      <div style={{ fontSize: '.5rem', fontWeight: 700, letterSpacing: '1.5px', textTransform: 'uppercase', color: 'rgba(255,255,255,.55)', marginBottom: 2 }}>
+                      <div style={{ fontSize: '.66rem', fontWeight: 700, letterSpacing: '1.5px', textTransform: 'uppercase', color: 'rgba(255,255,255,.80)', marginBottom: 2 }}>
                         {c.label}
                       </div>
-                      <div style={{ fontSize: '.76rem', color: 'rgba(255,255,255,.7)' }}>{c.value}</div>
+                      <div style={{ fontSize: '.92rem', color: 'rgba(255,255,255,.70)' }}>{c.value}</div>
                     </div>
                   </a>
                 ))}
               </div>
 
               <div style={{ marginTop: 20, paddingTop: 20, borderTop: '1px solid rgba(255,255,255,.06)' }}>
-                <div style={{ fontSize: '.52rem', fontWeight: 700, letterSpacing: '2px', textTransform: 'uppercase', color: 'var(--gold)', marginBottom: 10 }}>
+                <div style={{ fontSize: '.66rem', fontWeight: 700, letterSpacing: '2px', textTransform: 'uppercase', color: 'var(--gold)', marginBottom: 10 }}>
                   Office Hours
                 </div>
-                <p style={{ fontSize: '.76rem', color: 'rgba(255,255,255,.55)', lineHeight: 1.9 }}>
+                <p style={{ fontSize: '.92rem', color: 'rgba(255,255,255,.80)', lineHeight: 1.9 }}>
                   Monday – Saturday, 9:30 AM to 5:30 PM (IST)
                 </p>
               </div>
 
               <div style={{ marginTop: 20, paddingTop: 20, borderTop: '1px solid rgba(255,255,255,.06)' }}>
-                <div style={{ fontSize: '.52rem', fontWeight: 700, letterSpacing: '2px', textTransform: 'uppercase', color: 'var(--gold)', marginBottom: 10 }}>
+                <div style={{ fontSize: '.66rem', fontWeight: 700, letterSpacing: '2px', textTransform: 'uppercase', color: 'var(--gold)', marginBottom: 10 }}>
                   Main Campus
                 </div>
-                <address style={{ fontStyle: 'normal', fontSize: '.76rem', color: 'rgba(255,255,255,.45)', lineHeight: 1.9 }}>
+                <address style={{ fontStyle: 'normal', fontSize: '.92rem', color: 'rgba(255,255,255,.80)', lineHeight: 1.9 }}>
                   3rd Floor, Mall of Travancore<br />
                   Opposite Trivandrum International Airport<br />
                   Thiruvananthapuram, Kerala 695024
@@ -120,15 +120,15 @@ export default function Contact() {
               </div>
 
               <div style={{ marginTop: 20, paddingTop: 20, borderTop: '1px solid rgba(255,255,255,.06)' }}>
-                <div style={{ fontSize: '.52rem', fontWeight: 700, letterSpacing: '2px', textTransform: 'uppercase', color: 'var(--gold)', marginBottom: 10 }}>
+                <div style={{ fontSize: '.66rem', fontWeight: 700, letterSpacing: '2px', textTransform: 'uppercase', color: 'var(--gold)', marginBottom: 10 }}>
                   TATS Command Center
                 </div>
-                <address style={{ fontStyle: 'normal', fontSize: '.76rem', color: 'rgba(255,255,255,.45)', lineHeight: 1.9 }}>
+                <address style={{ fontStyle: 'normal', fontSize: '.92rem', color: 'rgba(255,255,255,.80)', lineHeight: 1.9 }}>
                   1st Floor, Terminal Plaza, Bypass Road<br />
                   Opposite Airport Bridge Road, Chacka<br />
                   Thiruvananthapuram, Kerala 695024
                 </address>
-                <a href="https://share.google/T135ouocIg1VerjCN" target="_blank" rel="noopener noreferrer" style={{ fontSize: '.64rem', color: 'var(--gold)', fontWeight: 600, textDecoration: 'none', display: 'inline-block', marginTop: 8 }}>
+                <a href="https://share.google/T135ouocIg1VerjCN" target="_blank" rel="noopener noreferrer" style={{ fontSize: '.78rem', color: 'var(--gold)', fontWeight: 600, textDecoration: 'none', display: 'inline-block', marginTop: 8 }}>
                   View on Map →
                 </a>
               </div>
@@ -161,12 +161,12 @@ export default function Contact() {
       <section className="page-section" style={{ minHeight: 'auto', paddingBottom: 80 }}>
         <div style={{ width: '100%', maxWidth: 1040, margin: '0 auto' }}>
           <div className="cta-banner rv">
-            <span style={{ fontSize: '2.4rem' }}>📅</span>
+            <span style={{ fontSize: '2.40rem' }}>📅</span>
             <div style={{ flex: 1 }}>
-              <h3 style={{ fontFamily: 'var(--font-cormorant), Georgia, serif', fontSize: '1.5rem', fontWeight: 600, color: 'var(--gold)', marginBottom: 5 }}>
+              <h3 style={{ fontFamily: 'var(--font-cormorant), Georgia, serif', fontSize: '1.50rem', fontWeight: 600, color: 'var(--gold)', marginBottom: 5 }}>
                 This Friday · 7 PM IST
               </h3>
-              <p style={{ fontSize: '.78rem', color: 'rgba(255,255,255,.43)', lineHeight: 1.7 }}>
+              <p style={{ fontSize: '.92rem', color: 'rgba(255,255,255,.70)', lineHeight: 1.7 }}>
                 Join us online. Bring your questions. We'll answer all of them — with evidence.
               </p>
             </div>

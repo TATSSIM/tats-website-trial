@@ -101,37 +101,37 @@ export default function ProgramsIndex() {
                 {/* Content */}
                 <div style={{ padding: '28px 28px' }}>
                   <div style={{ display: 'flex', gap: 8, marginBottom: 12, flexWrap: 'wrap' }}>
-                    <span style={{ fontSize: '.48rem', fontWeight: 700, letterSpacing: '2px', textTransform: 'uppercase', padding: '2px 8px', borderRadius: 3, ...prog.badgeStyle }}>
+                    <span style={{ fontSize: '.66rem', fontWeight: 700, letterSpacing: '2px', textTransform: 'uppercase', padding: '2px 8px', borderRadius: 3, ...prog.badgeStyle }}>
                       {prog.badge}
                     </span>
                   </div>
-                  <h2 style={{ fontFamily: 'var(--font-cormorant), Georgia, serif', fontSize: '1.4rem', fontWeight: 600, marginBottom: 4 }}>
+                  <h2 style={{ fontFamily: 'var(--font-cormorant), Georgia, serif', fontSize: '1.40rem', fontWeight: 600, marginBottom: 4 }}>
                     {prog.name}
                   </h2>
-                  <p style={{ fontSize: '.62rem', color: 'rgba(255,255,255,.55)', letterSpacing: '1px', textTransform: 'uppercase', marginBottom: 12 }}>
+                  <p style={{ fontSize: '.78rem', color: 'rgba(255,255,255,.80)', letterSpacing: '1px', textTransform: 'uppercase', marginBottom: 12 }}>
                     {prog.subtitle}
                   </p>
-                  <p style={{ fontSize: '.78rem', color: 'rgba(255,255,255,.5)', lineHeight: 1.7, marginBottom: 14 }}>
+                  <p style={{ fontSize: '.92rem', color: 'rgba(255,255,255,.80)', lineHeight: 1.7, marginBottom: 14 }}>
                     {prog.desc}
                   </p>
                   <div style={{ marginBottom: 18 }}>
-                    <div style={{ fontSize: '.54rem', fontWeight: 700, letterSpacing: '2px', textTransform: 'uppercase', color: 'var(--gold)', marginBottom: 8 }}>
+                    <div style={{ fontSize: '.66rem', fontWeight: 700, letterSpacing: '2px', textTransform: 'uppercase', color: 'var(--gold)', marginBottom: 8 }}>
                       Outcomes
                     </div>
                     <ul style={{ listStyle: 'none', display: 'flex', flexWrap: 'wrap', gap: '4px 12px' }}>
                       {prog.outcomes.map(o => (
-                        <li key={o} style={{ fontSize: '.72rem', color: 'rgba(255,255,255,.45)', display: 'flex', gap: 5 }}>
+                        <li key={o} style={{ fontSize: '.86rem', color: 'rgba(255,255,255,.80)', display: 'flex', gap: 5 }}>
                           <span style={{ color: 'var(--gold)' }}>—</span> {o}
                         </li>
                       ))}
                     </ul>
                   </div>
                   <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap' }}>
-                    <Link href={`/programs/${prog.id}`} className="btn-primary" style={{ fontSize: '.64rem', padding: '10px 20px' }}>
+                    <Link href={`/programs/${prog.id}`} className="btn-primary" style={{ fontSize: '.78rem', padding: '10px 20px' }}>
                       Full Programme Details →
                     </Link>
                     {'brochure' in prog && prog.brochure && (
-                      <a href={withBasePath(prog.brochure)} download className="btn-ghost" style={{ fontSize: '.64rem', padding: '10px 20px' }}>
+                      <a href={withBasePath(prog.brochure)} download className="btn-ghost btn-brochure" style={{ fontSize: '.78rem', padding: '10px 20px' }}>
                         Download Brochure (PDF) ↓
                       </a>
                     )}
@@ -159,7 +159,7 @@ export default function ProgramsIndex() {
               <div key={item.img} className={`rv d${i + 1}`} style={{ borderRadius: 10, overflow: 'hidden', border: '1px solid rgba(255,255,255,.045)' }}>
                 <div style={{ backgroundImage: `url(${withBasePath(item.img)})`, backgroundSize: 'cover', backgroundPosition: 'center', height: 220 }} />
                 <div style={{ padding: '12px 16px 16px', background: 'rgba(10,14,20,.9)' }}>
-                  <p style={{ fontSize: '.72rem', color: 'rgba(255,255,255,.55)', lineHeight: 1.6 }}>{item.caption}</p>
+                  <p style={{ fontSize: '.86rem', color: 'rgba(255,255,255,.80)', lineHeight: 1.6 }}>{item.caption}</p>
                 </div>
               </div>
             ))}
@@ -171,12 +171,12 @@ export default function ProgramsIndex() {
       <section className="page-section" style={{ minHeight: 'auto', paddingBottom: 80 }}>
         <div style={{ width: '100%', maxWidth: 1040, margin: '0 auto' }}>
           <div className="cta-banner rv">
-            <span style={{ fontSize: '2.4rem' }}>❓</span>
+            <span style={{ fontSize: '2.40rem' }}>❓</span>
             <div style={{ flex: 1 }}>
-              <h3 style={{ fontFamily: 'var(--font-cormorant), Georgia, serif', fontSize: '1.5rem', fontWeight: 600, color: 'var(--gold)', marginBottom: 5 }}>
+              <h3 style={{ fontFamily: 'var(--font-cormorant), Georgia, serif', fontSize: '1.50rem', fontWeight: 600, color: 'var(--gold)', marginBottom: 5 }}>
                 Not sure which programme is right for you?
               </h3>
-              <p style={{ fontSize: '.78rem', color: 'rgba(255,255,255,.43)', lineHeight: 1.7, maxWidth: 480 }}>
+              <p style={{ fontSize: '.92rem', color: 'rgba(255,255,255,.70)', lineHeight: 1.7, maxWidth: 480 }}>
                 Join our free webinar, Fridays 7 PM IST. We’ll help you decide.
               </p>
             </div>

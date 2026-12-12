@@ -106,20 +106,20 @@ export default function WhyTATS() {
                       <d.Icon size={18} strokeWidth={1.5} />
                     </div>
                     <div style={{ flex: 1, minWidth: 0 }}>
-                      <div style={{ fontSize: '.5rem', fontFamily: 'var(--font-share-mono), monospace', color: 'rgba(212,175,55,.35)', letterSpacing: '2px', marginBottom: 5 }}>
+                      <div style={{ fontSize: '.66rem', fontFamily: 'var(--font-share-mono), monospace', color: 'rgba(212,175,55,.35)', letterSpacing: '2px', marginBottom: 5 }}>
                         {d.n}
                       </div>
-                      <h2 style={{ fontSize: '.92rem', fontWeight: 700, marginBottom: 7, color: 'rgba(255,255,255,.9)', lineHeight: 1.3 }}>
+                      <h2 style={{ fontSize: '.92rem', fontWeight: 700, marginBottom: 7, color: 'rgba(255,255,255,.90)', lineHeight: 1.3 }}>
                         {d.title}
                       </h2>
-                      <p style={{ fontSize: '.78rem', fontWeight: 600, color: 'var(--gold)', lineHeight: 1.5 }}>
+                      <p style={{ fontSize: '.92rem', fontWeight: 600, color: 'var(--gold)', lineHeight: 1.5 }}>
                         {d.summary}
                       </p>
                     </div>
-                    <span className="diff-expand-icon" style={{ flexShrink: 0, fontSize: '1.3rem', fontWeight: 300, lineHeight: 1, color: 'rgba(212,175,55,.4)' }}>+</span>
+                    <span className="diff-expand-icon" style={{ flexShrink: 0, fontSize: '1.30rem', fontWeight: 300, lineHeight: 1, color: 'rgba(212,175,55,.4)' }}>+</span>
                   </div>
                 </summary>
-                <div className="diff-card-body" style={{ marginTop: 18, paddingTop: 18, borderTop: '1px solid rgba(255,255,255,.06)', fontSize: '.8rem', color: 'rgba(255,255,255,.5)', lineHeight: 1.9, whiteSpace: 'pre-line' }}>
+                <div className="diff-card-body" style={{ marginTop: 18, paddingTop: 18, borderTop: '1px solid rgba(255,255,255,.06)', fontSize: '.96rem', color: 'rgba(255,255,255,.80)', lineHeight: 1.9, whiteSpace: 'pre-line' }}>
                   {d.body}
                 </div>
               </details>
@@ -131,12 +131,12 @@ export default function WhyTATS() {
       <section className="page-section" style={{ minHeight: 'auto', paddingBottom: 80 }}>
         <div style={{ width: '100%', maxWidth: 1040, margin: '0 auto' }}>
           <div className="cta-banner rv">
-            <span style={{ fontSize: '2.4rem' }}>🎯</span>
+            <span style={{ fontSize: '2.40rem' }}>🎯</span>
             <div style={{ flex: 1 }}>
-              <h3 style={{ fontFamily: 'var(--font-cormorant), Georgia, serif', fontSize: '1.5rem', fontWeight: 600, color: 'var(--gold)', marginBottom: 5 }}>
+              <h3 style={{ fontFamily: 'var(--font-cormorant), Georgia, serif', fontSize: '1.50rem', fontWeight: 600, color: 'var(--gold)', marginBottom: 5 }}>
                 See the Evidence Yourself
               </h3>
-              <p style={{ fontSize: '.82rem', color: 'rgba(255,255,255,.45)', lineHeight: 1.7, maxWidth: 480 }}>
+              <p style={{ fontSize: '.96rem', color: 'rgba(255,255,255,.80)', lineHeight: 1.7, maxWidth: 480 }}>
                 Bring your questions to our Friday webinar.
               </p>
             </div>

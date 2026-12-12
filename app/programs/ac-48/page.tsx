@@ -51,7 +51,7 @@ export default function AC48() {
             AC 48<br />
             <strong>PPL Training in Serbia.</strong>
           </h1>
-          <p style={{ fontSize: '.82rem', color: 'rgba(255,255,255,.55)', marginTop: 8, maxWidth: 520, lineHeight: 1.8 }}>
+          <p style={{ fontSize: '.96rem', color: 'rgba(255,255,255,.80)', marginTop: 8, maxWidth: 520, lineHeight: 1.8 }}>
             For working professionals in the Middle East. Your first step towards a CPL.
           </p>
         </div>
@@ -84,7 +84,7 @@ export default function AC48() {
           display: 'flex', alignItems: 'flex-end', border: '1px solid rgba(255,255,255,.045)',
         }}>
           <div style={{ padding: '18px 24px', background: 'linear-gradient(to top, rgba(0,0,0,.75), transparent)', width: '100%' }}>
-            <p style={{ fontSize: '.72rem', color: 'rgba(255,255,255,.75)' }}>AC 48 cadets on the flight line in Serbia</p>
+            <p style={{ fontSize: '.86rem', color: 'rgba(255,255,255,.75)' }}>AC 48 cadets on the flight line in Serbia</p>
           </div>
         </div>
       </div>
@@ -103,7 +103,7 @@ export default function AC48() {
           </div>
           <div className="rv d2">
             <div className="glass-panel" style={{ padding: '28px 24px' }}>
-              <h3 style={{ fontFamily: 'var(--font-cormorant), Georgia, serif', fontSize: '1.2rem', fontWeight: 600, marginBottom: 16, color: 'var(--gold)' }}>
+              <h3 style={{ fontFamily: 'var(--font-cormorant), Georgia, serif', fontSize: '1.20rem', fontWeight: 600, marginBottom: 16, color: 'var(--gold)' }}>
                 Minimum Requirements
               </h3>
               {[
@@ -111,10 +111,10 @@ export default function AC48() {
                 { step: '02', title: 'Medical Fitness', desc: 'A Class 2 EASA Medical.' },
               ].map(s => (
                 <div key={s.step} style={{ display: 'flex', gap: 12, padding: '10px 0', borderBottom: '1px solid rgba(255,255,255,.04)' }}>
-                  <span style={{ fontFamily: 'var(--font-share-mono), monospace', fontSize: '.6rem', color: 'var(--gold)', opacity: .5, flexShrink: 0, marginTop: 2 }}>{s.step}</span>
+                  <span style={{ fontFamily: 'var(--font-share-mono), monospace', fontSize: '.72rem', color: 'var(--gold)', opacity: .5, flexShrink: 0, marginTop: 2 }}>{s.step}</span>
                   <div>
-                    <div style={{ fontSize: '.76rem', fontWeight: 600, marginBottom: 2 }}>{s.title}</div>
-                    <div style={{ fontSize: '.7rem', color: 'rgba(255,255,255,.55)' }}>{s.desc}</div>
+                    <div style={{ fontSize: '.92rem', fontWeight: 600, marginBottom: 2 }}>{s.title}</div>
+                    <div style={{ fontSize: '.86rem', color: 'rgba(255,255,255,.80)' }}>{s.desc}</div>
                   </div>
                 </div>
               ))}
@@ -131,24 +131,24 @@ export default function AC48() {
           <h2 className="section-title rv d1" style={{ marginBottom: 24 }}>Ground &amp; Simulator<br /><strong>Preparation.</strong></h2>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: 16 }}>
             <div className="glass-panel rv d1" style={{ padding: '26px 24px' }}>
-              <div style={{ fontFamily: 'var(--font-share-mono), monospace', fontSize: '.6rem', color: 'var(--gold)', opacity: .6, marginBottom: 8 }}>MODULE 1</div>
-              <h3 style={{ fontFamily: 'var(--font-cormorant), Georgia, serif', fontSize: '1.2rem', fontWeight: 600, marginBottom: 6 }}>Evionica Online Training</h3>
-              <p style={{ fontSize: '.76rem', color: 'rgba(255,255,255,.55)', lineHeight: 1.7, marginBottom: 14 }}>
+              <div style={{ fontFamily: 'var(--font-share-mono), monospace', fontSize: '.72rem', color: 'var(--gold)', opacity: .6, marginBottom: 8 }}>MODULE 1</div>
+              <h3 style={{ fontFamily: 'var(--font-cormorant), Georgia, serif', fontSize: '1.20rem', fontWeight: 600, marginBottom: 6 }}>Evionica Online Training</h3>
+              <p style={{ fontSize: '.92rem', color: 'rgba(255,255,255,.80)', lineHeight: 1.7, marginBottom: 14 }}>
                 Nine subjects, self-study with doubt clearing.
               </p>
               <ul style={{ listStyle: 'none', display: 'flex', flexDirection: 'column', gap: 6 }}>
                 {SUBJECTS.map((s, i) => (
-                  <li key={s} style={{ fontSize: '.74rem', color: 'rgba(255,255,255,.6)', display: 'flex', gap: 10 }}>
-                    <span style={{ fontFamily: 'var(--font-share-mono), monospace', fontSize: '.6rem', color: 'var(--gold)', opacity: .5, marginTop: 2 }}>{String(i + 1).padStart(2, '0')}</span>
+                  <li key={s} style={{ fontSize: '.92rem', color: 'rgba(255,255,255,.80)', display: 'flex', gap: 10 }}>
+                    <span style={{ fontFamily: 'var(--font-share-mono), monospace', fontSize: '.72rem', color: 'var(--gold)', opacity: .5, marginTop: 2 }}>{String(i + 1).padStart(2, '0')}</span>
                     {s}
                   </li>
                 ))}
               </ul>
             </div>
             <div className="glass-panel rv d2" style={{ padding: '26px 24px' }}>
-              <div style={{ fontFamily: 'var(--font-share-mono), monospace', fontSize: '.6rem', color: 'var(--gold)', opacity: .6, marginBottom: 8 }}>MODULE 2</div>
-              <h3 style={{ fontFamily: 'var(--font-cormorant), Georgia, serif', fontSize: '1.2rem', fontWeight: 600, marginBottom: 6 }}>Simulator Training</h3>
-              <p style={{ fontSize: '.76rem', color: 'rgba(255,255,255,.55)', lineHeight: 1.7 }}>
+              <div style={{ fontFamily: 'var(--font-share-mono), monospace', fontSize: '.72rem', color: 'var(--gold)', opacity: .6, marginBottom: 8 }}>MODULE 2</div>
+              <h3 style={{ fontFamily: 'var(--font-cormorant), Georgia, serif', fontSize: '1.20rem', fontWeight: 600, marginBottom: 6 }}>Simulator Training</h3>
+              <p style={{ fontSize: '.92rem', color: 'rgba(255,255,255,.80)', lineHeight: 1.7 }}>
                 10 hours, included, done before flight training.
               </p>
             </div>
@@ -169,10 +169,10 @@ export default function AC48() {
           <div className="cta-banner rv">
             <span style={{ flexShrink: 0, color: 'var(--gold)' }}><Plane size={38} strokeWidth={1.25} /></span>
             <div style={{ flex: 1 }}>
-              <h3 style={{ fontFamily: 'var(--font-cormorant), Georgia, serif', fontSize: '1.5rem', fontWeight: 600, color: 'var(--gold)', marginBottom: 5 }}>
+              <h3 style={{ fontFamily: 'var(--font-cormorant), Georgia, serif', fontSize: '1.50rem', fontWeight: 600, color: 'var(--gold)', marginBottom: 5 }}>
                 Ready to Enrol in AC 48?
               </h3>
-              <p style={{ fontSize: '.78rem', color: 'rgba(255,255,255,.43)', lineHeight: 1.7, maxWidth: 520 }}>
+              <p style={{ fontSize: '.92rem', color: 'rgba(255,255,255,.70)', lineHeight: 1.7, maxWidth: 520 }}>
                 Fill in the Registration Document. Call us Monday to Saturday, 9:30 AM to 5:30 PM IST, or join the Friday webinar.
               </p>
             </div>

@@ -133,7 +133,7 @@ export default function Home() {
           </div>
 
           <p className="hero-el d5" style={{
-            fontSize: '.82rem', color: 'rgba(255,255,255,.5)',
+            fontSize: '.96rem', color: 'rgba(255,255,255,.80)',
             marginTop: '2.8vh', marginBottom: '3.5vh',
             maxWidth: 460, lineHeight: 1.8, letterSpacing: '.3px',
           }}>
@@ -155,13 +155,13 @@ export default function Home() {
             >
               WhatsApp Us ↗
             </a>
-            <Link href="/programs" className="btn-ghost">Explore CPL Programs</Link>
+            <Link href="/programs" className="btn-ghost btn-explore">Explore CPL Programs →</Link>
           </div>
 
           <div className="hero-el d7" style={{
             marginTop: '3vh',
             display: 'inline-flex', alignItems: 'center', gap: 9,
-            fontSize: '.56rem', fontWeight: 700, letterSpacing: 3,
+            fontSize: '.6rem', fontWeight: 700, letterSpacing: 1.5,
             textTransform: 'uppercase', color: 'rgba(212,175,55,.55)',
             border: '1px solid rgba(212,175,55,.18)', padding: '5px 14px',
             borderRadius: 100, background: 'rgba(212,175,55,.03)',
@@ -206,7 +206,7 @@ export default function Home() {
 
             <div className="rv-right d1">
               <div className="glass-panel" style={{ padding: '38px 30px' }}>
-                <p style={{ fontFamily: 'var(--font-share-mono), monospace', fontSize: '.5rem', letterSpacing: '3px', color: 'rgba(212,175,55,.42)', textTransform: 'uppercase', marginBottom: 24 }}>
+                <p style={{ fontFamily: 'var(--font-share-mono), monospace', fontSize: '.66rem', letterSpacing: '3px', color: 'rgba(212,175,55,.42)', textTransform: 'uppercase', marginBottom: 24 }}>
                   CORE IDEOLOGY
                 </p>
                 {[
@@ -218,8 +218,8 @@ export default function Home() {
                   <div key={item.title} style={{ display: 'flex', gap: 16, padding: '18px 0', borderBottom: i < 3 ? '1px solid rgba(255,255,255,.05)' : 'none' }}>
                     <span style={{ flexShrink: 0, marginTop: 2, color: 'var(--gold)' }}><item.Icon size={19} strokeWidth={1.5} /></span>
                     <div>
-                      <div style={{ fontSize: '.82rem', fontWeight: 600, marginBottom: 4, color: 'rgba(255,255,255,.88)' }}>{item.title}</div>
-                      <div style={{ fontSize: '.72rem', color: 'rgba(255,255,255,.55)', lineHeight: 1.65 }}>{item.desc}</div>
+                      <div style={{ fontSize: '.96rem', fontWeight: 600, marginBottom: 4, color: 'rgba(255,255,255,.88)' }}>{item.title}</div>
+                      <div style={{ fontSize: '.86rem', color: 'rgba(255,255,255,.80)', lineHeight: 1.65 }}>{item.desc}</div>
                     </div>
                   </div>
                 ))}
@@ -266,7 +266,7 @@ export default function Home() {
                       <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(to bottom, transparent 62%, rgba(5,8,15,.92) 100%)' }} />
                       <span style={{
                         position: 'absolute', top: 12, left: 14,
-                        fontSize: '.5rem', fontWeight: 800, letterSpacing: '2px', textTransform: 'uppercase',
+                        fontSize: '.66rem', fontWeight: 800, letterSpacing: '2px', textTransform: 'uppercase',
                         padding: '3px 9px', borderRadius: 100,
                         background: prog.badge.sky ? 'var(--sky)' : 'rgba(5,8,15,.85)',
                         color: prog.badge.sky ? '#05080f' : 'var(--gold)',
@@ -277,16 +277,16 @@ export default function Home() {
                       </span>
                     </div>
                     <div className="program-card-body">
-                      <h3 style={{ fontFamily: 'var(--font-cormorant), Georgia, serif', fontSize: '1.5rem', fontWeight: 700, marginBottom: 4 }}>{prog.name}</h3>
-                      <p style={{ fontSize: '.6rem', color: 'rgba(255,255,255,.55)', letterSpacing: '1px', textTransform: 'uppercase', marginBottom: 16 }}>{prog.tag}</p>
+                      <h3 style={{ fontFamily: 'var(--font-cormorant), Georgia, serif', fontSize: '1.50rem', fontWeight: 700, marginBottom: 4 }}>{prog.name}</h3>
+                      <p style={{ fontSize: '.72rem', color: 'rgba(255,255,255,.80)', letterSpacing: '1px', textTransform: 'uppercase', marginBottom: 16 }}>{prog.tag}</p>
                       <ul style={{ listStyle: 'none', display: 'flex', flexDirection: 'column', gap: 9, marginBottom: 22 }}>
                         {prog.bullets.map(b => (
-                          <li key={b} style={{ fontSize: '.78rem', color: 'rgba(255,255,255,.5)', display: 'flex', gap: 10, alignItems: 'flex-start' }}>
-                            <span style={{ color: 'var(--gold)', flexShrink: 0, marginTop: 1, fontSize: '.68rem' }}>—</span>{b}
+                          <li key={b} style={{ fontSize: '.92rem', color: 'rgba(255,255,255,.80)', display: 'flex', gap: 10, alignItems: 'flex-start' }}>
+                            <span style={{ color: 'var(--gold)', flexShrink: 0, marginTop: 1, fontSize: '.86rem' }}>—</span>{b}
                           </li>
                         ))}
                       </ul>
-                      <Link href={`/programs/${prog.id}`} className="btn-ghost" style={{ fontSize: '.62rem', padding: '8px 18px' }}>Learn More →</Link>
+                      <Link href={`/programs/${prog.id}`} className="btn-ghost" style={{ fontSize: '.78rem', padding: '8px 18px' }}>Learn More →</Link>
                     </div>
                   </div>
                 </div>
@@ -324,8 +324,8 @@ export default function Home() {
                       <div style={{ width: 38, height: 38, borderRadius: 9, background: 'rgba(212,175,55,.055)', border: '1px solid rgba(212,175,55,.1)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'var(--gold)', marginBottom: 14 }}>
                         <item.Icon size={18} strokeWidth={1.5} />
                       </div>
-                      <h3 style={{ fontSize: '.86rem', fontWeight: 700, marginBottom: 8, color: 'rgba(255,255,255,.88)' }}>{item.title}</h3>
-                      <p style={{ fontSize: '.74rem', color: 'rgba(255,255,255,.55)', lineHeight: 1.7 }}>{item.desc}</p>
+                      <h3 style={{ fontSize: '.96rem', fontWeight: 700, marginBottom: 8, color: 'rgba(255,255,255,.88)' }}>{item.title}</h3>
+                      <p style={{ fontSize: '.92rem', color: 'rgba(255,255,255,.80)', lineHeight: 1.7 }}>{item.desc}</p>
                     </div>
                     <div className="dm-img" aria-hidden="true">
                       <div className={`dm-img-bg${item.logo ? ' dm-logo' : ''}`} style={{ backgroundImage: `url(${withBasePath(item.img)})` }} />
@@ -365,10 +365,10 @@ export default function Home() {
             <div className="cta-banner rv-3d d2">
               <span style={{ flexShrink: 0, color: 'var(--gold)' }}><Plane size={44} strokeWidth={1.25} /></span>
               <div>
-                <h3 style={{ fontFamily: 'var(--font-cormorant), Georgia, serif', fontSize: '1.6rem', fontWeight: 700, color: 'var(--gold)', marginBottom: 8 }}>
+                <h3 style={{ fontFamily: 'var(--font-cormorant), Georgia, serif', fontSize: '1.60rem', fontWeight: 700, color: 'var(--gold)', marginBottom: 8 }}>
                   Every Milestone Since Nov 2023
                 </h3>
-                <p style={{ fontSize: '.84rem', color: 'rgba(255,255,255,.44)', lineHeight: 1.82, maxWidth: 500 }}>
+                <p style={{ fontSize: '.96rem', color: 'rgba(255,255,255,.70)', lineHeight: 1.82, maxWidth: 500 }}>
                   From opening our campus to Batch 1 flying in Serbia. See the timeline.
                 </p>
               </div>
@@ -394,10 +394,10 @@ export default function Home() {
                 <div className="testimonial-card">
                   <div style={{
                     fontFamily: 'var(--font-cormorant), Georgia, serif',
-                    fontSize: '4.2rem', lineHeight: .7, color: 'rgba(212,175,55,.16)',
+                    fontSize: '4.20rem', lineHeight: .7, color: 'rgba(212,175,55,.16)',
                     fontWeight: 700, userSelect: 'none',
                   }}>&ldquo;</div>
-                  <p style={{ fontSize: '.84rem', color: 'rgba(255,255,255,.55)', lineHeight: 1.84, flex: 1 }}>
+                  <p style={{ fontSize: '.96rem', color: 'rgba(255,255,255,.80)', lineHeight: 1.84, flex: 1 }}>
                     {t.quote}
                   </p>
                   <div style={{ display: 'flex', alignItems: 'center', gap: 14, borderTop: '1px solid rgba(255,255,255,.05)', paddingTop: 18 }}>
@@ -412,8 +412,8 @@ export default function Home() {
                       {t.initial}
                     </div>
                     <div>
-                      <div style={{ fontSize: '.84rem', fontWeight: 700, marginBottom: 3, color: 'rgba(255,255,255,.88)' }}>{t.name}</div>
-                      <div style={{ fontSize: '.57rem', color: 'var(--gold)', letterSpacing: '1.5px', textTransform: 'uppercase' }}>{t.role}</div>
+                      <div style={{ fontSize: '.96rem', fontWeight: 700, marginBottom: 3, color: 'rgba(255,255,255,.88)' }}>{t.name}</div>
+                      <div style={{ fontSize: '.72rem', color: 'var(--gold)', letterSpacing: '1.5px', textTransform: 'uppercase' }}>{t.role}</div>
                     </div>
                   </div>
                 </div>
@@ -459,7 +459,7 @@ export default function Home() {
                           <div style={{ width: 52, height: 52, borderRadius: '50%', background: 'linear-gradient(135deg, #833ab4, #fd1d1d, #fcb045)', display: 'flex', alignItems: 'center', justifyContent: 'center', boxShadow: '0 4px 20px rgba(0,0,0,.4)' }}>
                             <Camera size={22} color="#fff" strokeWidth={1.75} />
                           </div>
-                          <span className="btn-ghost" style={{ fontSize: '.63rem', padding: '7px 18px', display: 'inline-flex', alignItems: 'center', gap: 6, background: 'rgba(5,8,15,.6)' }}>
+                          <span className="btn-ghost" style={{ fontSize: '.78rem', padding: '7px 18px', display: 'inline-flex', alignItems: 'center', gap: 6, background: 'rgba(5,8,15,.6)' }}>
                             Watch on Instagram <ArrowUpRight size={13} strokeWidth={2} />
                           </span>
                         </div>
@@ -469,12 +469,12 @@ export default function Home() {
                         <div style={{ width: 56, height: 56, borderRadius: '50%', border: '1.5px solid rgba(212,175,55,.28)', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
                           <Play size={18} color="var(--gold)" strokeWidth={1.75} style={{ marginLeft: 3 }} fill="var(--gold)" />
                         </div>
-                        <span style={{ fontSize: '.56rem', color: 'rgba(255,255,255,.55)', letterSpacing: '2.5px', textTransform: 'uppercase' }}>Coming Soon</span>
+                        <span style={{ fontSize: '.72rem', color: 'rgba(255,255,255,.80)', letterSpacing: '2.5px', textTransform: 'uppercase' }}>Coming Soon</span>
                       </div>
                     )}
                     <div style={{ padding: '16px 20px 20px' }}>
-                      <h4 style={{ fontSize: '.86rem', fontWeight: 700, marginBottom: 6, color: 'rgba(255,255,255,.9)' }}>{video.title}</h4>
-                      <p style={{ fontSize: '.72rem', color: 'rgba(255,255,255,.55)', lineHeight: 1.65 }}>{video.desc}</p>
+                      <h4 style={{ fontSize: '.96rem', fontWeight: 700, marginBottom: 6, color: 'rgba(255,255,255,.90)' }}>{video.title}</h4>
+                      <p style={{ fontSize: '.86rem', color: 'rgba(255,255,255,.80)', lineHeight: 1.65 }}>{video.desc}</p>
                     </div>
                   </div>
                 </div>
@@ -508,7 +508,7 @@ export default function Home() {
             <div className="rv d3" style={{ display: 'flex', gap: 9, justifyContent: 'center', flexWrap: 'wrap', marginBottom: 40 }}>
               {['Fees & Timeline', 'Flying School', 'DGCA Results', 'Selection Process', 'Career Pathway'].map(feat => (
                 <span key={feat} style={{
-                  fontSize: '.6rem', color: 'rgba(255,255,255,.48)',
+                  fontSize: '.72rem', color: 'rgba(255,255,255,.80)',
                   border: '1px solid rgba(255,255,255,.1)', padding: '4px 12px', borderRadius: 40,
                   background: 'rgba(255,255,255,.022)',
                   display: 'inline-flex', alignItems: 'center', gap: 5,
@@ -533,7 +533,7 @@ export default function Home() {
               </a>
               <a href="tel:+916282995979" className="btn-ghost">+91 62829 95979</a>
             </div>
-            <p className="rv d5" style={{ fontSize: '.56rem', color: 'rgba(255,255,255,.55)', letterSpacing: '2px', textTransform: 'uppercase' }}>
+            <p className="rv d5" style={{ fontSize: '.72rem', color: 'rgba(255,255,255,.80)', letterSpacing: '2px', textTransform: 'uppercase' }}>
               info@theaviatortraining.com · Mall of Travancore, Kerala 695024
             </p>
           </div>
