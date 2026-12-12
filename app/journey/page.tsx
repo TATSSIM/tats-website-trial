@@ -60,14 +60,14 @@ export default function Journey() {
                 batch: 'Batch 1',
                 status: 'Flying in Vršac, Serbia',
                 statusColor: 'rgba(0,220,80,.8)',
-                desc: 'Batch 1 cadets are currently in flight training at Vršac, Serbia. All cadets have completed their Solo in under 15 hours. TATS has weekly visibility through Flight Logger.',
+                desc: 'Batch 1 is in flight training at Vršac, Serbia. All soloed in under 15 hours.',
                 icon: '✈️',
               },
               {
                 batch: 'Batch 2',
                 status: 'Deploying — June 2026',
                 statusColor: 'var(--sky)',
-                desc: 'Batch 2 is completing ground training and simulator preparation. Departure for Goldwings Flight Academy, Poland (Warsaw & Kraków bases) scheduled for June 2026.',
+                desc: 'Batch 2’s flight training is at Goldwings Flight Academy, Poland (Warsaw & Kraków).',
                 icon: '🛫',
               },
             ].map((b, i) => (
@@ -153,7 +153,7 @@ export default function Journey() {
           <span className="section-label rv">Student Life</span>
           <h2 className="section-title rv d1">Life Behind<br /><strong>The Journey.</strong></h2>
           <p className="section-body rv d2" style={{ maxWidth: 480 }}>
-            The classroom in Trivandrum, the dispatch ceremonies, the flight line in Serbia — moments from the cadets living this journey.
+            Classroom, dispatch ceremonies and the flight line.
           </p>
 
           <div className="md-grid-2" style={{ display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: 12, marginTop: 32 }}>
@@ -190,7 +190,7 @@ export default function Journey() {
                 See the Journey in Person
               </h3>
               <p style={{ fontSize: '.78rem', color: 'rgba(255,255,255,.43)', lineHeight: 1.7, maxWidth: 480 }}>
-                Mark sheets from every DGCA attempt are available for inspection at our campus. Attend the Friday webinar and see it for yourself.
+                DGCA mark sheets are open to view at our campus.
               </p>
             </div>
             <a href="https://webinar.theaviatortraining.com/#webinar-registration" target="_blank" rel="noopener noreferrer" className="btn-primary">

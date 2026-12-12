@@ -9,7 +9,6 @@ brand
 ## Users
 - Primary: Aspiring pilots aged 18–26 in Kerala and South India, evaluating aviation training institutes
 - Secondary: Parents of cadets, co-funding the training, need trust signals
-- Tertiary: Existing CPL holders seeking FI Rating (TAPP 50)
 
 ## Brand Tone
 Premium, transparent, authoritative without arrogance. Never salesy. Every claim backed by evidence. "We show, not tell."
@@ -25,7 +24,6 @@ Premium, transparent, authoritative without arrogance. Never salesy. Every claim
 1. TATS 120 — 23 months, zero to EASA CPL(A), beginners
 2. TATS 120 ATPL Integrated — Full ATPL theory in India, June 2026 intake
 3. Fly Direct — For DGCA-cleared cadets, 15–16 months
-4. TAPP 50 — For CPL holders, FI Rating pathway
 
 ## Strategic Principles
 - Transparency over marketing: fees, timeline, flying school disclosed upfront

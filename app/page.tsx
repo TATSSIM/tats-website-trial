@@ -48,7 +48,7 @@ const TESTIMONIALS = [
   },
   {
     name: 'Shahana',
-    role: 'Batch 2 — Departing June 2026',
+    role: 'Batch 2',
     quote: 'I have completed my Flight Sim Training and I am fully confident as well as excited for my first flight in Poland.',
     initial: 'S',
   },
@@ -57,31 +57,24 @@ const TESTIMONIALS = [
 const VIDEOS = [
   {
     title: 'How to Become a Pilot',
-    desc: 'Complete overview — from ground zero to commercial airline pilot.',
+    desc: 'From zero to airline pilot.',
     platform: 'youtube' as const,
     ytId: 'oYdIgpba-44',
     thumb: 'https://img.youtube.com/vi/oYdIgpba-44/maxresdefault.jpg',
   },
   {
     title: 'TATS 120 ATPL Integrated Programme',
-    desc: 'Deep dive into the EASA CPL pathway — Poland, fees, and timeline.',
+    desc: 'The EASA CPL pathway, Poland and the timeline.',
     platform: 'instagram' as const,
     igUrl: 'https://www.instagram.com/reel/DSUE8OPATzD/',
     thumb: '/images/tats120-reel-thumb.jpg',
   },
   {
     title: 'How TATS Chooses the Best Global Pathways',
-    desc: 'How we evaluate flying schools — quality, safety, cadet outcomes.',
+    desc: 'How we judge flying schools.',
     platform: 'youtube' as const,
     ytId: 'Oj56YDQKrUs',
     thumb: 'https://img.youtube.com/vi/Oj56YDQKrUs/maxresdefault.jpg',
-  },
-  {
-    title: 'From Kerala to EASA Flight Instructor',
-    desc: 'For existing CPL holders. FI Rating, 240 hours, and airline prep.',
-    platform: 'youtube' as const,
-    ytId: '8wppC4JbMno',
-    thumb: 'https://img.youtube.com/vi/8wppC4JbMno/maxresdefault.jpg',
   },
 ];
 
@@ -144,9 +137,8 @@ export default function Home() {
             marginTop: '2.8vh', marginBottom: '3.5vh',
             maxWidth: 460, lineHeight: 1.8, letterSpacing: '.3px',
           }}>
-            Evidence-first aviation training institute.
-            Kerala&apos;s only programme with verified DGCA results,
-            direct EASA pathway, and a 32% selection rate.
+            Verified DGCA results, a direct EASA pathway
+            and a 32% selection rate.
           </p>
 
           <div className="hero-el d6" style={{ display: 'flex', gap: 12, flexWrap: 'wrap', alignItems: 'center' }}>
@@ -163,7 +155,7 @@ export default function Home() {
             >
               WhatsApp Us ↗
             </a>
-            <Link href="/programs" className="btn-ghost">Explore Programs</Link>
+            <Link href="/programs" className="btn-ghost">Explore CPL Programs</Link>
           </div>
 
           <div className="hero-el d7" style={{
@@ -202,10 +194,10 @@ export default function Home() {
               </h2>
               <WordReveal
                 className="section-body"
-                text="We were founded in November 2023, opposite Trivandrum International Airport, Kerala, on that one conviction. Kerala had no shortage of aviation coaching institutes — most competed on reputation, none disclosed their flying school upfront. We built TATS to be the opposite."
+                text="We started in November 2023, opposite Trivandrum airport, on one belief: aviation training should be open and backed by evidence."
               />
               <p className="section-body rv d4">
-                Our cadets clear DGCA theory with <strong>strong, consistent results</strong>, then proceed to flight training in Europe — Batch 1 at the National Aviation Academy, Vršac, Serbia, and upcoming batches at Goldwings Flight Academy, Poland (Warsaw &amp; Kraków bases) — where we maintain direct weekly oversight via Flight Logger.
+                Our cadets clear DGCA theory with <strong>strong results</strong>, then fly in Europe: Serbia for Batch 1, Goldwings in Poland for the batches after. We follow every cadet weekly on Flight Logger.
               </p>
               <div className="rv d5" style={{ marginTop: 32 }}>
                 <Link href="/about" className="btn-ghost">Our Full Story →</Link>
@@ -218,10 +210,10 @@ export default function Home() {
                   CORE IDEOLOGY
                 </p>
                 {[
-                  { Icon: Microscope, title: 'Evidence Over Reputation',    desc: 'Our Aerocredit system tracks every cadet — class attendance, exam scores, even uniform compliance. Nothing goes unnoticed.' },
-                  { Icon: Ruler,      title: 'Depth Over Shortcuts',        desc: 'Daily lectures are just the start. Every class includes revision, exams, and doubt-clearing — built into the methodology itself.' },
+                  { Icon: Microscope, title: 'Evidence Over Reputation',    desc: 'Aerocredit tracks attendance, exams and discipline.' },
+                  { Icon: Ruler,      title: 'Depth Over Shortcuts',        desc: 'Every class has revision, exams and doubt clearing.' },
                   { Icon: Eye,        title: 'Transparency Over Marketing', desc: 'Fees, timeline, flying school — all disclosed upfront.' },
-                  { Icon: Target,     title: 'Mentorship, Not Instruction', desc: 'MD personally involved through the full cadet journey.' },
+                  { Icon: Target,     title: 'Mentorship, Not Instruction', desc: 'Our MD stays with you all the way.' },
                 ].map((item, i) => (
                   <div key={item.title} style={{ display: 'flex', gap: 16, padding: '18px 0', borderBottom: i < 3 ? '1px solid rgba(255,255,255,.05)' : 'none' }}>
                     <span style={{ flexShrink: 0, marginTop: 2, color: 'var(--gold)' }}><item.Icon size={19} strokeWidth={1.5} /></span>
@@ -243,7 +235,7 @@ export default function Home() {
           <div style={{ width: '100%', maxWidth: 1040, margin: '0 auto', position: 'relative', zIndex: 2 }}>
             <span className="section-label rv">Our Programmes</span>
             <h2 className="section-title rv d1" style={{ fontSize: 'clamp(2.2rem, 4.5vw, 3.8rem)', marginBottom: 44, maxWidth: 640 }}>
-              Four routes to a CPL. <strong>Pick the one that fits where you&apos;re starting from.</strong>
+              CPL Program – EASA. <strong>Pick the route that fits where you’re starting from.</strong>
             </h2>
 
             <div className="program-grid">
@@ -252,7 +244,7 @@ export default function Home() {
                   id: 'atpl-integrated',
                   badge: { text: 'NEW — 2026', sky: true },
                   name: 'TATS 120 ATPL Integrated',
-                  tag: '23 months · Full ATPL theory in India',
+                  tag: 'CPL Program – EASA · 23 months',
                   bullets: ['Complete EASA ATPL theory in India', '960 hrs of ATPL theory', 'Arrive in Poland in January, fly immediately', 'EASA CPL(A) + Multi-Engine IR'],
                   img: '/images/classroom-session.jpg',
                   imgPosition: 'center 30%',
@@ -261,19 +253,10 @@ export default function Home() {
                   id: 'fly-direct',
                   badge: { text: 'DGCA-Cleared', sky: false },
                   name: 'Fly Direct',
-                  tag: '15 months · Integrated ATPL pathway',
+                  tag: 'CPL Program – EASA · 15 months',
                   bullets: ['For cadets who cleared Met, Nav & Regs', '20 hrs simulator pre-training', '204 flight hrs + 41 simulator hrs', 'EASA to DGCA licence conversion support'],
                   img: '/images/batch2-dispatch.jpg',
                   imgPosition: 'center 38%',
-                },
-                {
-                  id: 'tapp-50',
-                  badge: { text: 'CPL Holders', sky: false },
-                  name: 'TAPP 50',
-                  tag: 'Flight Instructor rating pathway',
-                  bullets: ['240 total flight hours (2026)', 'FI Rating pathway', 'Airline interview preparation', 'Structured mentorship'],
-                  img: '/images/ft-grp.jpg',
-                  imgPosition: 'center 52%',
                 },
               ].map((prog, i) => (
                 <div key={prog.id} className={`program-card-outer rv-3d d${i + 1}`}>
@@ -326,14 +309,14 @@ export default function Home() {
             </h2>
             <div className="diff-grid diff-media">
               {[
-                { Icon: TestTube,      title: 'Tailored Assessment',       desc: '~32% acceptance. Psychologist-designed 3-layer aptitude screening.', img: '/images/students-campus.jpg' },
-                { Icon: BookOpen,      title: '3–4 hrs Daily Offline',     desc: 'In-person, every day at our campus. Never outsourced, never online-only.', img: '/images/staff-team.jpg' },
-                { Icon: PlaneTakeoff,  title: 'Cessna 172 FBS + Visual Training', desc: '20 hrs procedure training before Poland. Cadets arrive genuinely ready.', img: '/images/ft-grp.jpg' },
-                { Icon: Handshake,     title: 'Direct Poland Partnership', desc: 'Goldwings Flight Academy. No intermediary. Weekly oversight via Flight Logger.', img: '/images/goldwings-logo.jpg', logo: true },
-                { Icon: Brain,         title: 'Monthly MBCT',              desc: 'Mindfulness-Based Cognitive Training with Wing Cdr Dhanasree P V (Retd IAF). Unique in Kerala aviation training.', img: '/images/classroom-session.jpg' },
-                { Icon: Smartphone,    title: 'Flight Logger Access',      desc: 'Families receive regular updates on cadet training progress from Poland.', img: '/images/serbia.jpg' },
-                { Icon: GraduationCap, title: 'CPL Conversion Support',    desc: 'Airline Crew Orientation + post-training pathway guidance included.', img: '/images/batch3-dispatch.jpg' },
-                { Icon: MessagesSquare,title: 'Aviation English',          desc: 'Twice-monthly ICAO Level 4 sessions. Communication is a license requirement.', img: '/images/batch-rooftop.jpg' },
+                { Icon: TestTube,      title: 'Tailored Assessment',       desc: 'About 32% get in, after a 3-layer screening.', img: '/images/students-campus.jpg' },
+                { Icon: BookOpen,      title: '3–4 hrs Daily Offline',     desc: 'In person, every day, on our campus.', img: '/images/staff-team.jpg' },
+                { Icon: PlaneTakeoff,  title: 'Cessna 172 FBS + Visual Training', desc: '20 hrs of procedure training before Poland.', img: '/images/ft-grp.jpg' },
+                { Icon: Handshake,     title: 'Direct Poland Partnership', desc: 'Goldwings: championship aerobatic flyers, 17+ years of training airline-ready pilots.', img: '/images/goldwings-logo.jpg', logo: true },
+                { Icon: Brain,         title: 'Monthly MBCT',              desc: 'Mindfulness training with Wing Cdr Dhanasree P V (Retd IAF).', img: '/images/classroom-session.jpg' },
+                { Icon: Smartphone,    title: 'Flight Logger Access',      desc: 'Families get regular progress updates.', img: '/images/serbia.jpg' },
+                { Icon: GraduationCap, title: 'CPL Conversion Support',    desc: 'Airline crew orientation and guidance included.', img: '/images/batch3-dispatch.jpg' },
+                { Icon: MessagesSquare,title: 'Aviation English',          desc: 'ICAO Level 4 sessions, twice a month.', img: '/images/batch-rooftop.jpg' },
               ].map((item, i) => (
                 <div key={item.title} className={`diff-card tilt-card rv d${(i % 4) + 1}`}>
                   <div className="diff-card-inner">
@@ -386,7 +369,7 @@ export default function Home() {
                   Every Milestone Since Nov 2023
                 </h3>
                 <p style={{ fontSize: '.84rem', color: 'rgba(255,255,255,.44)', lineHeight: 1.82, maxWidth: 500 }}>
-                  From founding the campus to Batch 1 flying in Vršac, Serbia — see the full timeline, current batch status, and life at TATS along the way.
+                  From opening our campus to Batch 1 flying in Serbia. See the timeline.
                 </p>
               </div>
             </div>
@@ -450,7 +433,7 @@ export default function Home() {
               Before the webinar, <strong>see it for yourself.</strong>
             </h2>
             <p className="section-body rv d2" style={{ maxWidth: 480, marginBottom: 44 }}>
-              Programme walkthroughs, our podcast, and interviews — everything to watch before the webinar.
+              Programme walkthroughs, our podcast and interviews.
             </p>
             <div className="md-grid-2" style={{ display: 'grid', gridTemplateColumns: 'repeat(2, 1fr)', gap: 14 }}>
               {VIDEOS.map((video, i) => (
@@ -520,7 +503,7 @@ export default function Home() {
               Bring every question. <strong>Leave with answers.</strong>
             </h2>
             <p className="section-body rv d2" style={{ textAlign: 'center', maxWidth: 480, margin: '0 auto 36px' }}>
-              No follow-up calls. No pressure. Every question answered — fees, timeline, flying school, results — with verifiable evidence.
+              No pressure. Fees, timeline, flying school and results, answered with evidence.
             </p>
             <div className="rv d3" style={{ display: 'flex', gap: 9, justifyContent: 'center', flexWrap: 'wrap', marginBottom: 40 }}>
               {['Fees & Timeline', 'Flying School', 'DGCA Results', 'Selection Process', 'Career Pathway'].map(feat => (

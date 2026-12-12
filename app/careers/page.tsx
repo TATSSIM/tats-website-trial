@@ -54,7 +54,7 @@ export default function Careers() {
           <span className="section-label rv">Open Position</span>
           <h2 className="section-title rv d1">Ground School<br /><strong>Pilot Training Instructor.</strong></h2>
           <p className="section-body rv d2">
-            As a Ground School Training Instructor specialising in pilot training, your primary role is to prepare students for their journey into the skies by providing comprehensive theoretical knowledge and practical insights — nurturing and shaping the next generation of aviators.
+            Prepare cadets for flying with strong theory and practical insight.
           </p>
 
           <div className="rv d3" style={{ marginTop: 32 }}>

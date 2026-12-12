@@ -40,7 +40,7 @@ export default function ATPLIntegrated() {
           <span className="section-label">Integrated Pathway</span>
           <h1 className="section-title" style={{ fontSize: 'clamp(2rem, 4vw, 3.6rem)', fontWeight: 300 }}>
             TATS 120 ATPL Integrated<br />
-            <strong>Theory Here. Flying There.</strong>
+            <strong>CPL Program – EASA</strong>
           </h1>
           <div style={{ marginTop: 20 }}>
             <a href={withBasePath('/brochures/TATS-120-ATPL-Integrated-Brochure.pdf')} download className="btn-ghost">
@@ -83,6 +83,26 @@ export default function ATPLIntegrated() {
         </div>
       </div>
 
+      {/* DGCA training comes first */}
+      <section className="page-section" style={{ minHeight: 'auto', paddingTop: 0 }}>
+        <div style={{ width: '100%', maxWidth: 1040, margin: '0 auto' }}>
+          <span className="section-label rv">First · In India</span>
+          <h2 className="section-title rv d1" style={{ marginBottom: 24 }}>Specialised DGCA Training<br /><strong>in 6 Months.</strong></h2>
+          <div className="diff-grid">
+            {[
+              { title: '20 hrs Simulator', desc: 'Sim training for hands-on experience.' },
+              { title: 'Psychological Training', desc: 'Mindfulness Based Cognitive Training (MBCT).' },
+              { title: 'English Proficiency', desc: 'English Language Proficiency training.' },
+            ].map((item, i) => (
+              <div key={item.title} className={`diff-card rv d${i + 1}`}>
+                <h3 style={{ fontSize: '.95rem', fontWeight: 600, marginBottom: 6 }}>{item.title}</h3>
+                <p style={{ fontSize: '.85rem', color: 'rgba(255,255,255,.7)', lineHeight: 1.6 }}>{item.desc}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* Overview */}
       <section className="page-section" style={{ minHeight: 'auto', paddingTop: 0 }}>
         <div className="md-grid-1" style={{ width: '100%', maxWidth: 1040, margin: '0 auto', display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 56, alignItems: 'start' }}>
@@ -90,13 +110,13 @@ export default function ATPLIntegrated() {
             <span className="section-label rv">What's Different</span>
             <h2 className="section-title rv d1">All 14 Subjects.<br /><strong>Completed in India.</strong></h2>
             <p className="section-body rv d2">
-              TATS 120 ATPL Integrated is built around an Integrated ATPL structure: <strong>the entire 960-hour EASA ATPL theory is completed in India</strong> while your visa is processed.
+              <strong>The full 960-hour EASA ATPL theory can be completed in India</strong> while your visa is processed.
             </p>
             <p className="section-body rv d3">
-              Cadets then depart for Poland with all 14 subjects done — ready to fly immediately upon arrival, with no theory sitting alongside flight training.
+              Then fly to Poland with all 14 subjects done.
             </p>
             <p className="section-body rv d4">
-              There are <strong>two ways to start</strong>, and both lead to the same licence: <strong>Option A</strong> completes 100% of the EASA ATPL theory in India before you depart, arriving in Poland in January; <strong>Option B</strong> completes 30% in India while your visa is processed, with the remaining 70% alongside early flying in Poland.
+              Two ways to start, same licence: <strong>Option A</strong>, 100% of the theory in India. <strong>Option B</strong>, 30% in India and 70% alongside early flying in Poland.
             </p>
           </div>
           <div className="rv d2">
@@ -125,6 +145,29 @@ export default function ATPLIntegrated() {
 
       <div className="gold-divider" />
 
+      {/* Polish CAA approval + Goldwings */}
+      <section className="page-section" style={{ minHeight: 'auto' }}>
+        <div style={{ width: '100%', maxWidth: 1040, margin: '0 auto' }}>
+          <span className="section-label rv">EASA Training From India</span>
+          <h2 className="section-title rv d1" style={{ marginBottom: 24 }}>Approved by the<br /><strong>Polish Civil Aviation Authority.</strong></h2>
+          <div className="diff-grid">
+            {[
+              { title: 'Special Approval', desc: 'For EASA classes in India, taken by Polish instructors.' },
+              { title: 'TATS Oversight', desc: 'TATS instructors oversee the whole training.' },
+              { title: '30% or 100% From India', desc: 'Finish EASA subjects here, so you lose less time to them in Poland.' },
+              { title: 'Flying With Goldwings', desc: 'Designed with our partner school: a championship record in aerobatic and precision flying, and 17+ years of training airline-ready pilots.' },
+            ].map((item, i) => (
+              <div key={item.title} className={`diff-card rv d${i + 1}`}>
+                <h3 style={{ fontSize: '.95rem', fontWeight: 600, marginBottom: 6 }}>{item.title}</h3>
+                <p style={{ fontSize: '.85rem', color: 'rgba(255,255,255,.7)', lineHeight: 1.6 }}>{item.desc}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <div className="gold-divider" />
+
       {/* Eligibility + how to apply */}
       <section className="page-section" style={{ minHeight: 'auto' }}>
         <div className="md-grid-1" style={{ width: '100%', maxWidth: 1040, margin: '0 auto', display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 56, alignItems: 'start' }}>
@@ -142,7 +185,7 @@ export default function ATPLIntegrated() {
                 </div>
               ))}
               <p style={{ fontSize: '.7rem', color: 'rgba(255,255,255,.42)', marginTop: 14, lineHeight: 1.7 }}>
-                On arrival in Poland you complete an EASA Class 1 medical, an English language proficiency test and a maths and physics skill test. TATS instructors prepare you for the skill test.
+                In Poland: EASA Class 1 medical, English test, and a maths and physics skill test. We prepare you for the skill test.
               </p>
             </div>
           </div>
@@ -152,9 +195,9 @@ export default function ATPLIntegrated() {
             <div className="rv d2" style={{ marginTop: 24 }}>
               {[
                 { t: 'Check eligibility', d: 'Plus Two with Physics and Maths, and ready to train in Poland.' },
-                { t: 'Apply and get screened', d: 'Our Student Coordinator contacts you within 2–3 working days to schedule your screening.' },
-                { t: 'Ground training in India', d: 'EASA ATPL theory classes while your visa is processed.' },
-                { t: 'Fly in Poland', d: 'Medical, English test and skill test on arrival, then flight training at Goldwings.' },
+                { t: 'Apply and get screened', d: 'Our Student Coordinator calls within 2–3 working days.' },
+                { t: 'Ground training in India', d: 'DGCA training, then EASA ATPL theory, while your visa is processed.' },
+                { t: 'Fly in Poland', d: 'Medical and tests on arrival, then flight training at Goldwings.' },
               ].map((st, i) => (
                 <div key={st.t} style={{ display: 'flex', gap: 14, padding: '12px 0', borderBottom: '1px solid rgba(255,255,255,.05)' }}>
                   <span style={{ fontFamily: 'var(--font-share-mono), monospace', fontSize: '.64rem', color: 'var(--gold)', opacity: .7, marginTop: 3 }}>0{i + 1}</span>
@@ -188,8 +231,8 @@ export default function ATPLIntegrated() {
               {
                 phase: 'Phase 1',
                 title: 'DGCA Ground Classes',
-                duration: '6–7 months in India',
-                items: ['Meteorology', 'Air Navigation', 'Air Regulations', 'RTR (A) preparation', 'Foundation Physics & Maths'],
+                duration: '6 months in India',
+                items: ['Meteorology', 'Air Navigation', 'Air Regulations', 'RTR (A) preparation', '20 hrs simulator training', 'Psychological training (MBCT)', 'English Language Proficiency'],
               },
               {
                 phase: 'Phase 2',
@@ -239,7 +282,7 @@ export default function ATPLIntegrated() {
                 Ready to start your pilot journey?
               </h3>
               <p style={{ fontSize: '.78rem', color: 'rgba(255,255,255,.43)', lineHeight: 1.7 }}>
-                Attend our free Friday webinar to understand the full programme, or go straight to screening. Admission is selective: we accept around 32% of applicants.
+                Join the free Friday webinar, or go straight to screening. About 32% of applicants get in.
               </p>
             </div>
             <a href="https://webinar.theaviatortraining.com/#webinar-registration" target="_blank" rel="noopener noreferrer" className="btn-primary">

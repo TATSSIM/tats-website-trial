@@ -12,7 +12,7 @@ import { ShieldCheck, Radio, Plane, Gauge, Award, Users, Snowflake, Wrench, Buil
 
 export const metadata: Metadata = {
   title: 'Goldwings Flight Academy & National Aviation Academy Vršac | TATS Flight Partners',
-  description: 'TATS is a direct flight-training partner — not an agent or commission-based intermediary — with Goldwings Flight Academy, Poland (primary) and the National Aviation Academy, Vršac, Serbia (Batch 1). No sub-agent, no intermediary, full oversight every week.',
+  description: 'TATS flight training partners: Goldwings Flight Academy, Poland, and the National Aviation Academy, Vršac, Serbia, with weekly oversight.',
   alternates: { canonical: '/flight-partners' },
 };
 
@@ -54,7 +54,7 @@ export default function FlightPartners() {
           </h1>
           <WordReveal
             style={{ fontSize: '.82rem', color: 'rgba(255,255,255,.55)', marginTop: 8, maxWidth: 560, lineHeight: 1.8 }}
-            text="TATS partners directly with both academies below — building and overseeing every relationship ourselves, with no agents or sub-contractors in between. That means weekly oversight via Flight Logger, from the first flight hour to the last."
+            text="We work with both academies ourselves and follow every cadet weekly on Flight Logger."
           />
         </div>
       </div>
@@ -68,10 +68,10 @@ export default function FlightPartners() {
             </span>
             <h2 className="section-title rv d1">Goldwings Flight Academy.<br /><strong>Poland.</strong></h2>
             <p className="section-body rv d2">
-              Goldwings Flight Academy is an <strong>EASA Approved Training Organisation (ATO)</strong> operating from Warsaw and Kraków. It is where TATS 120 ATPL Integrated and Fly Direct cadets complete their flight training — the main pathway for most TATS cadets.
+              An <strong>EASA Approved Training Organisation</strong> in Warsaw and Kraków, where our ATPL Integrated and Fly Direct cadets fly.
             </p>
             <p className="section-body rv d3">
-              The partnership is direct: no intermediary, no sub-agent, no third party between TATS and the flying school. Capt. Dragan Ivanovich — TATS&apos;s Board Advisor, an EASA Certified Flight Instructor and Class Rating Examiner — provides ongoing training quality oversight, with weekly visibility into every cadet&apos;s progress via Flight Logger.
+              Flight training designed together with Goldwings: a championship record in aerobatic and precision flying, and 17+ years of training airline-ready pilots. Capt. Dragan Ivanovich, our Board Advisor, oversees quality.
             </p>
             <div className="rv d4" style={{ marginTop: 28, display: 'flex', gap: 12, flexWrap: 'wrap' }}>
               <Link href="/programs/atpl-integrated" className="btn-ghost">TATS 120 ATPL Integrated →</Link>
@@ -141,19 +141,19 @@ export default function FlightPartners() {
               },
               {
                 Icon: Snowflake, title: 'Cold-Weather Flying',
-                desc: 'Poland’s winters mean TATS cadets get real FIKI (Flight Into Known Icing) exposure as part of training — conditions a Kerala-based academy simply cannot offer.',
+                desc: 'Real winter flying on aircraft certified for known icing (FIKI).',
               },
               {
                 Icon: Wrench, title: 'In-House Maintenance',
-                desc: 'Goldwings holds its own EASA Part-145 maintenance and CAMO (Continuing Airworthiness Management) approvals — the fleet is maintained in-house, not outsourced.',
+                desc: 'In-house EASA Part-145 maintenance and CAMO approvals.',
               },
               {
                 Icon: Award, title: 'AOC Holder',
-                desc: 'Goldwings also holds an Air Operator Certificate (AOC), placing it a tier above training-only schools in regulatory standing and operational maturity.',
+                desc: 'Holds an Air Operator Certificate as well.',
               },
               {
                 Icon: Users, title: '1,000+ Graduates',
-                desc: 'Goldwings alumni now fly for Ryanair, LOT Polish Airlines, Wizz Air, Enter Air, and Turkish Airlines — the career outcome TATS cadets are training toward.',
+                desc: 'Alumni fly for Ryanair, LOT, Wizz Air, Enter Air and Turkish Airlines.',
               },
             ].map((item, i) => (
               <div key={item.title} className={`diff-card tilt-card rv d${(i % 4) + 1}`}>
@@ -205,10 +205,10 @@ export default function FlightPartners() {
             </span>
             <h2 className="section-title rv d2">National Aviation Academy.<br /><strong>Vršac, Serbia.</strong></h2>
             <p className="section-body rv d3">
-              Vršac is where TATS&apos;s very first batch took to the sky. <strong>Batch 1 is currently flying at the National Aviation Academy, Vršac, Serbia</strong> — and every Batch 1 cadet completed their Solo in under 15 hours.
+              <strong>Batch 1 flies at the National Aviation Academy, Vršac, Serbia</strong>. Every cadet soloed in under 15 hours.
             </p>
             <p className="section-body rv d4">
-              As with Goldwings, TATS maintains direct weekly visibility into Batch 1&apos;s training progress through Flight Logger — the same evidence-first oversight standard applied across every flight-training partner.
+              Followed weekly on Flight Logger, like every TATS partner.
             </p>
             <div className="rv d5" style={{ marginTop: 28, display: 'flex', gap: 12, flexWrap: 'wrap' }}>
               <Link href="/journey" className="btn-ghost">Batch 1 Status →</Link>
@@ -279,7 +279,7 @@ export default function FlightPartners() {
                 Direct Partnerships. No Intermediary.
               </h3>
               <p style={{ fontSize: '.78rem', color: 'rgba(255,255,255,.43)', lineHeight: 1.7, maxWidth: 480 }}>
-                Attend our Friday webinar to see exactly how TATS oversees training quality at both academies, every single week.
+                See how we oversee training at our Friday webinar.
               </p>
             </div>
             <a href="https://webinar.theaviatortraining.com/#webinar-registration" target="_blank" rel="noopener noreferrer" className="btn-primary">

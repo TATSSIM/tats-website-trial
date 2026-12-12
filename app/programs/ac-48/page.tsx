@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { ApplyScreeningButton } from '@/components/ScreeningModal';
 import Link from 'next/link';
+import { JourneyTimeline, AC48_PHASES } from '@/components/ScrollStory';
 import InnerPageLayout from '@/components/InnerPageLayout';
 import { Plane } from 'lucide-react';
 import { withBasePath } from '@/lib/basePath';
@@ -51,7 +52,7 @@ export default function AC48() {
             <strong>PPL Training in Serbia.</strong>
           </h1>
           <p style={{ fontSize: '.82rem', color: 'rgba(255,255,255,.55)', marginTop: 8, maxWidth: 520, lineHeight: 1.8 }}>
-            Built for working professionals in the Middle East. Earn your Private Pilot Licence in Serbia — your first step towards a Commercial Pilot Licence.
+            For working professionals in the Middle East. Your first step towards a CPL.
           </p>
         </div>
       </div>
@@ -97,7 +98,7 @@ export default function AC48() {
               AC 48 is open to candidates who meet the minimum requirements below before applying.
             </p>
             <p className="section-body rv d3">
-              <strong>Training happens in Serbia.</strong> By joining, the candidate understands and agrees that they will be sent to Serbia to complete flight training and obtain their PPL.
+              <strong>Training happens in Serbia.</strong> By joining, you agree to travel there to complete your flying.
             </p>
           </div>
           <div className="rv d2">
@@ -133,7 +134,7 @@ export default function AC48() {
               <div style={{ fontFamily: 'var(--font-share-mono), monospace', fontSize: '.6rem', color: 'var(--gold)', opacity: .6, marginBottom: 8 }}>MODULE 1</div>
               <h3 style={{ fontFamily: 'var(--font-cormorant), Georgia, serif', fontSize: '1.2rem', fontWeight: 600, marginBottom: 6 }}>Evionica Online Training</h3>
               <p style={{ fontSize: '.76rem', color: 'rgba(255,255,255,.55)', lineHeight: 1.7, marginBottom: 14 }}>
-                Nine subjects, delivered as self-study with doubt-clearance sessions. Extra sessions are available on request.
+                Nine subjects, self-study with doubt clearing.
               </p>
               <ul style={{ listStyle: 'none', display: 'flex', flexDirection: 'column', gap: 6 }}>
                 {SUBJECTS.map((s, i) => (
@@ -148,7 +149,7 @@ export default function AC48() {
               <div style={{ fontFamily: 'var(--font-share-mono), monospace', fontSize: '.6rem', color: 'var(--gold)', opacity: .6, marginBottom: 8 }}>MODULE 2</div>
               <h3 style={{ fontFamily: 'var(--font-cormorant), Georgia, serif', fontSize: '1.2rem', fontWeight: 600, marginBottom: 6 }}>Simulator Training</h3>
               <p style={{ fontSize: '.76rem', color: 'rgba(255,255,255,.55)', lineHeight: 1.7 }}>
-                Ten hours of simulator training are included in the package and completed before you go for flight training.
+                10 hours, included, done before flight training.
               </p>
             </div>
           </div>
@@ -157,39 +158,8 @@ export default function AC48() {
 
       <div className="gold-divider" />
 
-      <section className="page-section" style={{ minHeight: 'auto' }}>
-        <div className="md-grid-1" style={{ width: '100%', maxWidth: 1040, margin: '0 auto', display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 56 }}>
-          <div>
-            <span className="section-label rv">Timeline</span>
-            <h2 className="section-title rv d1">When Training<br /><strong>Happens.</strong></h2>
-            <p className="section-body rv d2">
-              Flight training begins only after ground training has been completed.
-            </p>
-            <p className="section-body rv d3">
-              <strong>Best time to fly: April to September.</strong> Students choose three consecutive months from these options.
-            </p>
-          </div>
-          <div className="rv d2">
-            <div className="glass-panel" style={{ padding: '28px 24px' }}>
-              <h3 style={{ fontFamily: 'var(--font-cormorant), Georgia, serif', fontSize: '1.2rem', fontWeight: 600, marginBottom: 16, color: 'var(--gold)' }}>
-                Three Steps
-              </h3>
-              {[
-                { step: '01', title: 'PPL CAD Exam', desc: 'Complete the PPL ground examination.' },
-                { step: '02', title: 'Practical Training', desc: 'Flight training in Serbia across your chosen three-month window.' },
-                { step: '03', title: 'Final Checks', desc: 'Final checks to complete your Private Pilot Licence.' },
-              ].map(s => (
-                <div key={s.step} style={{ display: 'flex', gap: 12, padding: '10px 0', borderBottom: '1px solid rgba(255,255,255,.04)' }}>
-                  <span style={{ fontFamily: 'var(--font-share-mono), monospace', fontSize: '.6rem', color: 'var(--gold)', opacity: .5, flexShrink: 0, marginTop: 2 }}>{s.step}</span>
-                  <div>
-                    <div style={{ fontSize: '.76rem', fontWeight: 600, marginBottom: 2 }}>{s.title}</div>
-                    <div style={{ fontSize: '.7rem', color: 'rgba(255,255,255,.55)' }}>{s.desc}</div>
-                  </div>
-                </div>
-              ))}
-            </div>
-          </div>
-        </div>
+      <section className="page-section" style={{ minHeight: 'auto', flexDirection: 'column' }}>
+        <JourneyTimeline phases={AC48_PHASES} cta={null} />
       </section>
 
       <div className="gold-divider" />
@@ -203,7 +173,7 @@ export default function AC48() {
                 Ready to Enrol in AC 48?
               </h3>
               <p style={{ fontSize: '.78rem', color: 'rgba(255,255,255,.43)', lineHeight: 1.7, maxWidth: 520 }}>
-                Enrolment requires completing the Registration Document. Talk to our team — Monday to Saturday, 9:30 AM to 5:30 PM (IST) — or attend our Friday webinar for a full walkthrough.
+                Fill in the Registration Document. Call us Monday to Saturday, 9:30 AM to 5:30 PM IST, or join the Friday webinar.
               </p>
             </div>
             <div style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>

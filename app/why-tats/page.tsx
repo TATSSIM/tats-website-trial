@@ -17,65 +17,61 @@ const differentiators = [
     n: '01', Icon: TestTube,
     title: 'Tailored Assessment — ~32% Acceptance',
     summary: 'We select carefully. So every cadet who enters is genuinely ready.',
-    body: `Every prospective cadet undergoes a 3-layer assessment before acceptance. First, a psychological evaluation designed by our instructors and high performance psychologist, Wing Commander Dhanasree P V. Second, an academic assessment covering foundation physics, mathematics, and reasoning. Third, a direct interview with the MD.
+    body: `Three steps before you are accepted: a psychological evaluation, an academic assessment, and an interview with the MD.
 
-Our acceptance rate is approximately 32%. This is not a marketing figure — it reflects the genuine rigour of the selection process. We believe the right selection protects both the cadet and the programme's outcomes.`,
+About 32% get in. The right selection protects both you and your results.`,
   },
   {
     n: '02', Icon: BookOpen,
     title: '3–4 Hours Daily Offline Classes at Campus',
     summary: 'In-person, every day. Not recorded videos. Not occasional sessions.',
-    body: `Ground school at TATS is conducted offline, in-person, at our Trivandrum campus, daily. 3–4 hours per day. This is not a live-streamed session — it is a physical classroom with a dedicated faculty member present.
+    body: `In-person classes on our Trivandrum campus, 3–4 hours every day.
 
-The distinction matters: aviation theory is complex, and the depth required for DGCA and EASA standards cannot be achieved through passive watching. Daily offline instruction builds the kind of knowledge that holds up under examination pressure.`,
+DGCA and EASA theory needs that depth.`,
   },
   {
     n: '03', Icon: PlaneTakeoff,
     title: 'Cessna 172 FBS — 20 Hours Procedure Training',
     summary: 'Cadets fly a simulator before they fly a real aircraft. By design.',
-    body: `TATS operates a Cessna 172 Fixed-Base Simulator (FBS) on-site. Every cadet in the TATS 120 ATPL Integrated and Fly Direct programmes completes 20 hours of procedure training before departing for Poland.
+    body: `20 hours of Cessna 172 simulator procedure training before Poland.
 
-This is not a familiarisation exercise. It is structured procedure training — cockpit flows, radio calls, circuit work, emergency procedures. Cadets who arrive in Poland having already built this muscle memory progress significantly faster than those who haven't.`,
+Cockpit flows, radio calls, circuits and emergencies, so you progress faster.`,
   },
   {
     n: '04', Icon: Handshake,
     title: 'Direct Poland Partnership — Goldwings Flight Academy',
     summary: 'No intermediary. No sub-agent. Full oversight, every week.',
-    body: `TATS's partnership with Goldwings Flight Academy, Poland, is direct. There is no intermediary, no sub-agent, and no third party between us and the flying school. This is not common in Indian aviation training.
+    body: `Flight training designed together with our partner school, Goldwings.
 
-What direct means practically: TATS has weekly visibility into each cadet's flight training progress. Capt. Dragan Ivanovich — our Board Advisor, an EASA CFI and Class Rating Examiner — provides ongoing training quality oversight. When something needs to change, we can change it.`,
+A championship record in aerobatic and precision flying, 17+ years of training airline-ready pilots, and weekly progress oversight by TATS.`,
   },
   {
     n: '05', Icon: Brain,
     title: 'Monthly MBCT — Wing Cdr Dhanasree P V',
     summary: 'Mental resilience training. Unique in Kerala aviation.',
-    body: `Monthly Mindfulness-Based Cognitive Therapy (MBCT) sessions are conducted by Wing Commander Dhanasree P V (Retired IAF) — a qualified High Performance Psychologist with extensive experience in aviation psychology.
+    body: `Monthly Mindfulness Based Cognitive Training (MBCT) with Wing Commander Dhanasree P V (Retired IAF).
 
-This programme is unique in Kerala aviation training. The demands of flight training — especially abroad, separated from family, under the pressures of skill acquisition and examination — require a resilience infrastructure. MBCT sessions are part of the TATS programme, not an optional add-on.`,
+It builds the resilience flight training abroad demands.`,
   },
   {
     n: '06', Icon: Smartphone,
     title: 'Flight Logger — Family Updates from Poland',
     summary: "Families receive updates on their child's training progress.",
-    body: `TATS uses Flight Logger to provide families with regular updates on their cadet's training progress in Poland. Parents who have invested significantly — financially and emotionally — in their child's aviation journey should not be waiting months for information.
-
-Flight Logger provides structured visibility: training milestones, flight hours completed, and progress notes. This is not real-time tracking — it is meaningful, regular communication about how training is progressing.`,
+    body: `Flight Logger shows training milestones and flight hours, so families stay informed.`,
   },
   {
     n: '07', Icon: GraduationCap,
     title: 'DGCA Conversion + Airline Crew Orientation',
     summary: "The training doesn't end when you land back from Poland.",
-    body: `Completing flight training in Poland and returning to India with an EASA licence is not the end of the TATS pathway. We provide structured support for DGCA Licence Conversion — the process of converting an EASA CPL to a DGCA licence valid for operations in India.
+    body: `We help convert your EASA CPL to a DGCA licence.
 
-We also conduct Airline Crew Orientation sessions — preparing cadets for the interview process, assessment norms, and expectations of airline type rating selection. The TATS relationship continues through to employment.`,
+Airline Crew Orientation prepares you for interviews and type rating selection.`,
   },
   {
     n: '08', Icon: MessagesSquare,
     title: 'Aviation English — Twice Monthly',
     summary: 'ICAO Level 4 is not optional. We prepare for it.',
-    body: `Aviation English is a prerequisite for commercial pilot operations. ICAO Level 4 is the minimum standard required for international operations. TATS conducts Aviation English sessions twice monthly throughout the programme.
-
-These sessions focus on the specific register of aviation communication — ATC phraseology, crew coordination language, pilot reporting standards, and interview communication. Strong English is not an advantage. It is a requirement.`,
+    body: `ICAO Level 4 sessions twice a month: ATC phraseology, crew communication and interviews.`,
   },
 ];
 
@@ -98,7 +94,7 @@ export default function WhyTATS() {
           <WordReveal
             className="section-body"
             style={{ marginBottom: 48 }}
-            text="We could write a list of claims. Every aviation school does. Instead, we've documented each differentiator in full — what it means, why it matters, and why it's uncommon. Click any item to read the full context."
+            text="What each difference means and why it matters. Tap an item to read more."
           />
 
           <div className="diff-grid">
@@ -141,7 +137,7 @@ export default function WhyTATS() {
                 See the Evidence Yourself
               </h3>
               <p style={{ fontSize: '.82rem', color: 'rgba(255,255,255,.45)', lineHeight: 1.7, maxWidth: 480 }}>
-                Attend our Friday webinar. Bring your questions. We&apos;ll back every claim above with documentation.
+                Bring your questions to our Friday webinar.
               </p>
             </div>
             <a href="https://webinar.theaviatortraining.com/#webinar-registration" target="_blank" rel="noopener noreferrer" className="btn-primary">

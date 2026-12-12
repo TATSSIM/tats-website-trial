@@ -31,7 +31,7 @@ export default function Contact() {
             <span className="section-label rv">Free Weekly Webinar</span>
             <h2 className="section-title rv d1">No Pressure.<br /><strong>No Follow-Up Calls.</strong></h2>
             <p className="section-body rv d2">
-              Our webinar is not a sales pitch. It's an honest walkthrough of everything a prospective cadet and their family needs to know — fees, timeline, flying school, selection process, and results. We'll answer every question with documentation.
+              Fees, timeline, flying school, selection and results. Every Friday, 7 PM IST.
             </p>
             <div className="rv d3" style={{
               background: 'rgba(56,189,248,.055)',

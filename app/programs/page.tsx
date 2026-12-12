@@ -8,7 +8,7 @@ import { breadcrumbSchema } from '@/lib/seo';
 
 export const metadata: Metadata = {
   title: 'Programmes | The Aviator Training School',
-  description: 'Four pathways — TATS 120 ATPL Integrated, Fly Direct, TAPP 50, and AC 48, a PPL pathway in Serbia.',
+  description: 'Three pathways: TATS 120 ATPL Integrated, Fly Direct and AC 48, a PPL pathway in Serbia.',
   alternates: { canonical: '/programs' },
 };
 
@@ -24,7 +24,7 @@ const programs = [
     target: 'Beginners who prefer completing ATPL theory in India',
     outcomes: ['Full EASA ATPL theory (960 hrs) completed in India', '14 ATPL subjects completed before Poland', 'Depart and fly immediately upon arrival', 'DGCA Conversion Support', 'MCC Certificate'],
     img: withBasePath('/images/classroom-session.jpg'),
-    desc: 'New for 2026. Complete all 960 hours of EASA ATPL theory in India while your visa is processed, then depart for Poland ready to fly from day one.',
+    desc: 'CPL Program – EASA. All 960 theory hours in India, then fly in Poland.',
     brochure: '/brochures/TATS-120-ATPL-Integrated-Brochure.pdf',
   },
   {
@@ -38,22 +38,8 @@ const programs = [
     target: 'Candidates who have cleared Meteorology, Navigation and Regulation',
     outcomes: ['204 flight hrs + 41 simulator hrs', 'EASA CPL(A) + Multi-Engine IR', '100% EASA ATPL theory in India', '20 hrs simulator pre-training', 'EASA to DGCA licence conversion support'],
     img: withBasePath('/images/batch2-dispatch.jpg'),
-    desc: 'For candidates who have already cleared Meteorology, Navigation and Regulation. Complete 100% of your EASA ATPL theory in India while your visa is processed, then fly in Poland — 204 flight hours and 41 simulator hours across six stages.',
+    desc: 'CPL Program – EASA. Already cleared Met, Nav and Regulations? Theory in India, then fly in Poland.',
     brochure: '/brochures/Fly-Direct-Brochure.pdf',
-  },
-  {
-    id: 'tapp-50',
-    icon: '🎯',
-    badge: 'CPL Holders',
-    badgeStyle: { background: 'rgba(212,175,55,.08)', color: 'var(--gold)' },
-    name: 'TAPP 50',
-    subtitle: 'Flight Instructor Rating',
-    duration: 'Varies',
-    target: 'CPL holders seeking FI rating or airline preparation',
-    outcomes: ['240 total flight hours (2026)', 'Flight Instructor Rating', 'Airline Interview Preparation', 'Structured mentorship programme', 'Career pathway guidance'],
-    img: withBasePath('/images/ft-grp.jpg'),
-    desc: 'For commercial pilot licence holders seeking a Flight Instructor rating or structured pathway to airline employment. Includes mentorship and airline interview preparation.',
-    note: 'Only open when announced by our partner school.',
   },
   {
     id: 'ac-48',
@@ -66,7 +52,7 @@ const programs = [
     target: 'Working professionals, including those based in the Middle East',
     outcomes: ['Private Pilot Licence (PPL)', '9 subjects via Evionica online training', '10 hrs simulator training included', 'Flight training in Serbia (April–September)', 'First step towards a CPL'],
     img: withBasePath('/images/serbia.jpg'),
-    desc: 'A Private Pilot Licence pathway in Serbia, built for working professionals. Complete your ground subjects online, train on the simulator, then fly across three consecutive months of your choice.',
+    desc: 'A PPL for working professionals. Study online, fly in Serbia.',
   },
 ];
 
@@ -83,7 +69,7 @@ export default function ProgramsIndex() {
         <div>
           <span className="section-label">Our Programmes</span>
           <h1 className="section-title" style={{ fontSize: 'clamp(2.2rem, 4.5vw, 4rem)', fontWeight: 300 }}>
-            Four Pathways.<br />
+            Three Pathways.<br />
             <strong>One Standard.</strong>
           </h1>
         </div>
@@ -92,7 +78,7 @@ export default function ProgramsIndex() {
       <section className="page-section" style={{ minHeight: 'auto', paddingTop: 56, flexDirection: 'column' }}>
         <div style={{ width: '100%', maxWidth: 1040, margin: '0 auto' }}>
           <p className="section-body rv" style={{ maxWidth: 600, marginBottom: 40 }}>
-            Whether you're starting from zero or already hold a commercial licence, TATS has a structured, evidence-backed pathway for you. Our Poland pathways — TATS 120 ATPL Integrated and Fly Direct — are delivered in partnership with <strong>Goldwings Flight Academy, Poland</strong>, directly and with no intermediary.
+            Starting from zero or with DGCA papers cleared, there is a route for you. Poland training is with our partner school, <strong>Goldwings Flight Academy</strong>.
           </p>
 
           <div style={{ display: 'flex', flexDirection: 'column', gap: 20 }}>
@@ -128,11 +114,6 @@ export default function ProgramsIndex() {
                   <p style={{ fontSize: '.78rem', color: 'rgba(255,255,255,.5)', lineHeight: 1.7, marginBottom: 14 }}>
                     {prog.desc}
                   </p>
-                  {'note' in prog && prog.note && (
-                    <p style={{ fontSize: '.68rem', color: 'var(--sky)', fontWeight: 600, marginBottom: 14, marginTop: -8 }}>
-                      {prog.note}
-                    </p>
-                  )}
                   <div style={{ marginBottom: 18 }}>
                     <div style={{ fontSize: '.54rem', fontWeight: 700, letterSpacing: '2px', textTransform: 'uppercase', color: 'var(--gold)', marginBottom: 8 }}>
                       Outcomes
@@ -196,7 +177,7 @@ export default function ProgramsIndex() {
                 Not sure which programme is right for you?
               </h3>
               <p style={{ fontSize: '.78rem', color: 'rgba(255,255,255,.43)', lineHeight: 1.7, maxWidth: 480 }}>
-                Attend our free webinar — every Friday 7 PM IST. We'll walk through all pathways, answer every question, and help you decide based on your specific situation.
+                Join our free webinar, Fridays 7 PM IST. We’ll help you decide.
               </p>
             </div>
             <a href="https://webinar.theaviatortraining.com/#webinar-registration" target="_blank" rel="noopener noreferrer" className="btn-primary">

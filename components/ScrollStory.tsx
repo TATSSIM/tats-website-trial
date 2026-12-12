@@ -52,10 +52,10 @@ export function WordReveal({ text, className = '', style }: { text: string; clas
 
 /* ── Stacking stat cards with count-up ── */
 const STATS = [
-  { n: 204, pre: '', suf: '', label: 'Flight hours', note: 'Across six stages of flight training in Poland — from foundation VFR to multi-engine and cold-weather operations.', img: '/images/serbia.jpg', pos: 'center 55%' },
-  { n: 41, pre: '', suf: '', label: 'Simulator hours', note: 'Multi-engine FNPT II and Airbus A320 jet orientation, with loggable hours.', img: '/images/ft-grp.jpg', pos: 'center 50%' },
-  { n: 960, pre: '', suf: '', label: 'Hours of EASA ATPL theory', note: 'Delivered from India while your visa is processed, so you arrive in Poland ready to fly.', img: '/images/students-campus.jpg', pos: 'center 55%' },
-  { n: 32, pre: '~', suf: '%', label: 'Selection rate', note: 'A 3-layer assessment — psychological, academic, and an interview with the MD.', img: '/images/batch1-dispatch.jpg', pos: 'center 45%' },
+  { n: 204, pre: '', suf: '', label: 'Flight hours', note: 'Six training stages in Poland, from visual flying to multi-engine.', img: '/images/serbia.jpg', pos: 'center 55%' },
+  { n: 41, pre: '', suf: '', label: 'Simulator hours', note: 'Multi-engine simulator and A320 jet orientation.', img: '/images/ft-grp.jpg', pos: 'center 50%' },
+  { n: 960, pre: '', suf: '', label: 'Hours of EASA ATPL theory', note: 'Taught in India while your visa is processed.', img: '/images/students-campus.jpg', pos: 'center 55%' },
+  { n: 32, pre: '~', suf: '%', label: 'Selection rate', note: 'Psychology, academics and an interview with the MD.', img: '/images/batch1-dispatch.jpg', pos: 'center 45%' },
 ];
 
 export function StatStack() {
@@ -102,19 +102,32 @@ export function StatStack() {
 
 /* ── Training-journey timeline with a scroll-filled line ── */
 export const FLY_DIRECT_PHASES = [
-  { t: 'India Phase', d: '100% of your ATPL ground training and pre-training simulator work, completed before departure.' },
-  { t: 'Transition', d: 'Travel to Poland. ELP, EASA Class 1 medical and skill test, then induction into flight training at Goldwings.' },
-  { t: 'Poland Phase', d: 'VFR flying and time building, instrument-rating training alongside ATPL exams, cold-weather operations and multi-engine training.' },
-  { t: 'Completion', d: 'EASA CPL and Multi-Engine IR issued. MCC, Jet Orientation (A320) and UPRT completed.' },
-  { t: 'Return Home', d: 'Logbook alignment and documentation support for your DGCA India licence application, then back to India.' },
+  { t: 'Eligibility', d: 'Meteorology, Navigation and Regulations cleared. One RTR paper strongly recommended.' },
+  { t: 'Screening', d: 'Interview on your cleared subjects · psychological assessment · seat confirmation.' },
+  { t: 'Pre-training · 2–3 weeks', d: 'Principles of Flight · 20 hrs Cessna 172 simulator · solo check in the simulator.' },
+  { t: 'EASA ATPL Theory · India', d: '100% of the 960-hour theory · Polish and TATS instructors · visa processing.' },
+  { t: 'Flight Training · Poland', d: '204 flight hours · 41 simulator hours · six stages · cold-weather flying.' },
+  { t: 'Your Licence', d: 'EASA CPL + Multi-Engine IR · MCC · A320 jet orientation · UPRT · English and CAA exams.' },
+  { t: 'Back to India', d: 'DGCA licence conversion support · logbook alignment · documentation.' },
+];
+
+export const AC48_PHASES = [
+  { t: 'Eligibility', d: 'Plus Two with Maths and Physics · Class 2 EASA medical.' },
+  { t: 'Online Ground School', d: 'Nine subjects on Evionica, with doubt-clearing sessions.' },
+  { t: 'Simulator', d: '10 hours, included, before you travel.' },
+  { t: 'PPL CAD Exam', d: 'Complete the PPL ground examination.' },
+  { t: 'Flying in Serbia', d: 'Three months in a row, chosen between April and September.' },
+  { t: 'Your Licence', d: 'Final checks · Private Pilot Licence, your first step towards a CPL.' },
 ];
 
 const PHASES = [
-  { t: 'India Phase', d: 'ATPL ground training and academic preparation at our Trivandrum campus, while your visa is processed — foundation building before departure.' },
-  { t: 'Transition', d: 'Travel to Poland. ELP, EASA Class 1 medical and skill test, then induction into flight training at Goldwings.' },
-  { t: 'Poland Phase', d: 'VFR flying and time building, instrument-rating training alongside ATPL exams, cold-weather operations and multi-engine training.' },
-  { t: 'Completion', d: 'EASA CPL and Multi-Engine IR issued. MCC, Jet Orientation (A320) and UPRT completed.' },
-  { t: 'Return Home', d: 'Logbook alignment and documentation support for your DGCA India licence application, then back to India.' },
+  { t: 'Screening', d: 'Psychological evaluation · academic assessment · interview with the MD.' },
+  { t: 'DGCA Training · 6 months', d: 'Meteorology, Navigation, Regulations, RTR (A) · 20 hrs simulator · MBCT · English Language Proficiency.' },
+  { t: 'EASA ATPL Theory · India', d: 'All 14 subjects, 960 hours · Polish and TATS instructors · visa processing.' },
+  { t: 'Arrive in Poland', d: 'EASA Class 1 medical · English test · maths and physics skill test · induction at Goldwings.' },
+  { t: 'Flight Training', d: '204 flight hours · 41 simulator hours · instrument rating · cold-weather and multi-engine flying.' },
+  { t: 'Your Licence', d: 'EASA CPL(A) + Multi-Engine IR · MCC · A320 jet orientation · UPRT.' },
+  { t: 'Back to India', d: 'DGCA licence conversion support · logbook help · airline crew orientation.' },
 ];
 
 export function JourneyTimeline({ phases = PHASES, cta = { label: 'See the programme →', href: '/programs/atpl-integrated' } }: { phases?: { t: string; d: string }[]; cta?: { label: string; href: string } | null }) {
@@ -151,7 +164,7 @@ export function JourneyTimeline({ phases = PHASES, cta = { label: 'See the progr
       <div className="jt-side">
         <span className="section-label rv">Your Training Pathway</span>
         <h2 className="section-title rv d1" style={{ fontSize: 'clamp(2.2rem, 4.5vw, 3.4rem)', marginBottom: 20 }}>
-          Five phases. <strong>One continuous path.</strong>
+          {({ 5: 'Five', 6: 'Six', 7: 'Seven' } as Record<number, string>)[phases.length] ?? phases.length} phases. <strong>One continuous path.</strong>
         </h2>
         <div className="jt-count" aria-live="polite">
           <b>{String(active + 1).padStart(2, '0')}</b> / {String(phases.length).padStart(2, '0')}

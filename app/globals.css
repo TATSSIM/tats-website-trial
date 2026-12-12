@@ -990,7 +990,7 @@ details[open] > .accordion-summary::after { transform: translateY(-50%) rotate(4
   background: rgba(212,175,55,.12); border: 1px solid rgba(212,175,55,.3); color: var(--gold);
   font-family: var(--font-share-mono), monospace; font-size: .7rem;
 }
-.sm-next { padding-left: 20px; display: flex; flex-direction: column; gap: 8px; font-size: .8rem; line-height: 1.7; color: rgba(255,255,255,.62); }
+.sm-next { list-style: decimal; padding-left: 20px; display: flex; flex-direction: column; gap: 8px; font-size: .8rem; line-height: 1.7; color: rgba(255,255,255,.62); }
 .sm-note { margin-top: 12px; font-size: .72rem; color: rgba(255,255,255,.45); }
 .sm-actions { margin-top: 26px; display: flex; gap: 12px; flex-wrap: wrap; }
 @keyframes smFade { from { opacity: 0 } to { opacity: 1 } }

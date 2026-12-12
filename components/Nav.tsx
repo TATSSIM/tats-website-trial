@@ -54,7 +54,6 @@ export default function Nav() {
   const programs = [
     { href: '/programs/atpl-integrated', label: 'TATS 120 ATPL Integrated', badge: 'NEW' },
     { href: '/programs/fly-direct',      label: 'Fly Direct'                },
-    { href: '/programs/tapp-50',         label: 'TAPP 50'                   },
     { href: '/programs/ac-48',           label: 'AC 48 — PPL Serbia'        },
   ];
 

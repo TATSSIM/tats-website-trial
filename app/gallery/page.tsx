@@ -32,11 +32,6 @@ const VIDEOS = [
     platform: 'youtube' as const,
     ytId: 'Oj56YDQKrUs',
   },
-  {
-    title: 'TAPP 50 Explained',
-    desc: 'For existing CPL holders. FI Rating, 240 hours, and airline prep pathway.',
-    platform: 'coming-soon' as const,
-  },
 ];
 
 export default function Gallery() {
@@ -64,7 +59,7 @@ export default function Gallery() {
           <span className="section-label rv">Batch Dispatch Ceremonies</span>
           <h2 className="section-title rv d1">They Came. They Trained.<br /><strong>They Flew.</strong></h2>
           <p className="section-body rv d2" style={{ maxWidth: 480 }}>
-            Every TATS batch that completes ground training and is cleared for Poland is honoured at a formal dispatch ceremony. These are the moments the journey becomes real.
+            Every batch cleared for Poland gets a formal dispatch ceremony.
           </p>
 
           {/* Hero batch photo */}
@@ -113,7 +108,7 @@ export default function Gallery() {
           <span className="section-label rv">Classroom &amp; Campus</span>
           <h2 className="section-title rv d1">3–4 Hours Daily.<br /><strong>In-Person. Every Day.</strong></h2>
           <p className="section-body rv d2" style={{ maxWidth: 480 }}>
-            Our campus at Mall of Travancore is directly opposite Trivandrum International Airport. Cadets see real aircraft movements while studying — a constant reminder of what they are training for.
+            Our campus faces Trivandrum airport, so cadets watch real aircraft as they study.
           </p>
 
           <div className="md-grid-1" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 14, marginTop: 32 }}>
@@ -251,7 +246,7 @@ export default function Gallery() {
           <span className="section-label rv">Flight Training Phase</span>
           <h2 className="section-title rv d1">National Aviation Academy,<br /><strong>Serbia.</strong></h2>
           <p className="section-body rv d2" style={{ maxWidth: 500 }}>
-            Flight training at the National Aviation Academy, Serbia. Our cadets in active training, building hours towards their commercial pilot licence.
+            Our cadets in flight training at the National Aviation Academy, Serbia.
           </p>
 
           {/* Flight training photos */}
@@ -324,7 +319,7 @@ export default function Gallery() {
                 Want to See More?
               </h3>
               <p style={{ fontSize: '.78rem', color: 'rgba(255,255,255,.43)', lineHeight: 1.7, maxWidth: 480 }}>
-                Attend our Friday webinar and we will walk you through the full TATS journey — with photos, results, and certificates.
+                Join our Friday webinar to see the full journey.
               </p>
             </div>
             <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap' }}>

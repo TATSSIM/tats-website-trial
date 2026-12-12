@@ -34,13 +34,13 @@ export default function About() {
             <span className="section-label rv">The Beginning</span>
             <h2 className="section-title rv d1">November 2023.<br /><strong>Trivandrum.</strong></h2>
             <p className="section-body rv d2">
-              The Aviator Training School was founded in November 2023, located on the 3rd Floor of the Mall of Travancore — directly opposite Trivandrum International Airport, Kerala. Our founding premise was simple: <strong>every claim made to a prospective cadet must be backed by verifiable evidence.</strong>
+              Founded in November 2023, opposite Trivandrum International Airport. Our rule: <strong>every claim we make must be backed by evidence.</strong>
             </p>
             <p className="section-body rv d3">
-              Founded by <strong>Chintu Karthikeyan</strong>, TATS is located opposite Trivandrum International Airport — deliberate by design. Cadets see aircraft movements daily, reinforcing the reality of the profession they are preparing for.
+              Founded by <strong>Chintu Karthikeyan</strong>. Our cadets see aircraft movements every day.
             </p>
             <p className="section-body rv d4">
-              Since inception, our cadets have delivered <strong>strong results in every DGCA examination attempt</strong>. Batch 1 is currently flying at the National Aviation Academy, Vršac, Serbia — all cadets soloed in under 15 hours. Batch 2 departs for Goldwings Flight Academy, Poland (Warsaw &amp; Kraków bases) in June 2026.
+              <strong>Strong results in every DGCA attempt.</strong> Every Batch 1 cadet soloed in Vršac, Serbia in under 15 hours. Batch 2’s flight training is at Goldwings, Poland.
             </p>
           </div>
           <div className="rv d2">
@@ -82,25 +82,25 @@ export default function About() {
               {
                 name: 'Chintu Karthikeyan',
                 role: 'Managing Director',
-                bio: 'Founded TATS in November 2023 with a conviction that aviation training in Kerala needed a transparent, evidence-first approach. Personally involved in every cadet\'s journey — from the selection interviews through to their departure for Poland. Every claim TATS makes to a prospective cadet is one he insists must be verifiable at the campus.',
+                bio: 'Founded TATS to make aviation training open and evidence-first. Stays with every cadet, from selection to departure.',
                 img: '/images/team/chintu-karthikeyan.jpg',
               },
               {
                 name: 'Capt. Dragan Ivanovich',
                 role: 'Board Advisor',
-                bio: 'EASA Certified Flight Instructor and Class Rating Examiner. Brings international standards to TATS\'s Poland pathway and ensures training quality at Goldwings Flight Academy meets the highest benchmarks. Reviews cadet progress through Flight Logger and provides Board-level oversight on training quality throughout the Poland flight phase.',
+                bio: 'EASA Flight Instructor and Class Rating Examiner. Oversees training quality at Goldwings.',
                 img: '/images/team/dragan-ivanovich.jpg',
               },
               {
                 name: 'Capt. Sujith Subhash',
                 role: 'Head of Theoretical Training',
-                bio: 'Leads TATS\'s ground school and ATPL theory instruction, overseeing the academic preparation every cadet completes before departing for flight training. Responsible for the DGCA ground subjects — Meteorology, Navigation, and Air Regulations — alongside the EASA ATPL theory delivered through TATS\'s in-house classroom programme.',
+                bio: 'Leads ground school and ATPL theory: Meteorology, Navigation, Regulations and EASA ATPL.',
                 img: '/images/team/sujith-subhash.jpg',
               },
               {
                 name: 'Wing Commander Dhanasree P V (Retd)',
                 role: 'High Performance Psychologist',
-                bio: 'Retired Indian Air Force officer and psychologist specialising in MBCT (Mindfulness-Based Cognitive Therapy). Conducts monthly resilience sessions for TATS cadets — a programme unique in Kerala aviation training. Her sessions form part of TATS\'s tailored 3-layer aptitude and psychological screening for every incoming batch.',
+                bio: 'Retired IAF officer and psychologist. Runs monthly MBCT sessions and helps shape our screening.',
                 img: '/images/team/dhanasree.jpg',
               },
             ].map((person, i) => (
@@ -149,10 +149,10 @@ export default function About() {
             <span className="section-label rv">Our Facility</span>
             <h2 className="section-title rv d1">Opposite the<br /><strong>Airport. By Design.</strong></h2>
             <p className="section-body rv d2">
-              Our campus is located on the <strong>3rd Floor, Mall of Travancore</strong>, directly opposite Trivandrum International Airport (TRV). This is not coincidental — daily aircraft movements keep cadets connected to the profession throughout their ground training.
+              Our campus is on the <strong>3rd Floor, Mall of Travancore</strong>, opposite Trivandrum airport.
             </p>
             <p className="section-body rv d3">
-              Offline, in-person classes daily. Our simulator (Cessna 172 FBS) is on-site. Aptitude assessments, MBCT sessions, and Aviation English classes — all conducted at this facility.
+              Daily in-person classes, Cessna 172 simulator, MBCT and Aviation English, all on site.
             </p>
             <address className="rv d4" style={{
               fontStyle: 'normal', fontSize: '.78rem',
@@ -205,7 +205,7 @@ export default function About() {
                 Attend Our Friday Webinar
               </h3>
               <p style={{ fontSize: '.78rem', color: 'rgba(255,255,255,.43)', lineHeight: 1.7, maxWidth: 480 }}>
-                Every Friday 7 PM IST. No pressure. No follow-up calls. Just complete, evidence-backed answers.
+                Fridays 7 PM IST. No pressure.
               </p>
             </div>
             <a href="https://webinar.theaviatortraining.com/#webinar-registration" target="_blank" rel="noopener noreferrer" className="btn-primary">

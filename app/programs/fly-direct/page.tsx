@@ -35,7 +35,7 @@ export default function FlyDirect() {
           <span className="section-label">Integrated ATPL Pathway</span>
           <h1 className="section-title" style={{ fontSize: 'clamp(2.2rem, 4.5vw, 4rem)', fontWeight: 300 }}>
             Fly Direct<br />
-            <strong>For DGCA-Cleared Candidates.</strong>
+            <strong>CPL Program – EASA</strong>
           </h1>
           <div style={{ marginTop: 20 }}>
             <a href={withBasePath('/brochures/Fly-Direct-Brochure.pdf')} download className="btn-ghost">
@@ -83,13 +83,13 @@ export default function FlyDirect() {
             <span className="section-label rv">Who This Is For</span>
             <h2 className="section-title rv d1">Already Cleared<br /><strong>DGCA Ground?</strong></h2>
             <p className="section-body rv d2">
-              Fly Direct is TATS&apos;s Integrated ATPL airline pathway. If you have already cleared Meteorology, Navigation, and Regulation (with at least one RTR paper strongly recommended), you can join directly — <strong>100% of the 960-hour EASA ATPL theory is completed in India</strong> while your visa is processed, so you arrive in Poland academically ready to fly.
+              Cleared Meteorology, Navigation and Regulation (one RTR paper strongly recommended)? Join directly. <strong>100% of the 960-hour EASA ATPL theory is done in India</strong> while your visa is processed.
             </p>
             <p className="section-body rv d3">
-              Admission follows a structured screening process. Selected candidates then complete two to three weeks of mandatory pre-training — Principles of Flight and 20 hours of Cessna 172 simulator training — before departing for Poland.
+              After screening: 2–3 weeks of pre-training (Principles of Flight, 20 hrs Cessna 172 simulator), then Poland.
             </p>
             <p className="section-body rv d4" style={{ fontSize: '.78rem', color: 'rgba(255,255,255,.55)' }}>
-              Candidates who have not cleared Navigation but perform well in screening may be offered Navigation and RTR training as an add-on.
+              Not cleared Navigation? A good screening may earn you Navigation and RTR training as an add-on.
             </p>
           </div>
           <div className="rv d2">
@@ -98,12 +98,12 @@ export default function FlyDirect() {
                 Programme Pathway
               </h3>
               {[
-                { step: '01', title: 'Academic Eligibility', desc: 'Meteorology, Navigation and Regulation cleared. At least one RTR paper strongly recommended.' },
-                { step: '02', title: 'Screening Interview', desc: 'Technical understanding of the cleared subjects, plus attitude, intent and suitability through a psychological assessment.' },
-                { step: '03', title: 'Seat Reservation & LMS Access', desc: 'Selected candidates confirm their seat and gain access to the TATS Learning Management System.' },
-                { step: '04', title: 'Mandatory Pre-Training', desc: '2–3 weeks: Principles of Flight and 20 hours of Cessna 172 simulator — taxi, take-off, basic manoeuvres, landing, circuits and a solo check.' },
-                { step: '05', title: 'EASA ATPL Theory in India', desc: '100% of the 960-hour EASA ATPL theory completed in India while your visa is processed.' },
-                { step: '06', title: 'Flight Training in Poland', desc: 'Goldwings Flight Academy, Warsaw & Kraków. 204 flight hrs + 41 simulator hrs across six stages. EASA CPL + Multi-Engine IR.' },
+                { step: '01', title: 'Academic Eligibility', desc: 'Met, Nav and Regulations cleared. One RTR paper strongly recommended.' },
+                { step: '02', title: 'Screening Interview', desc: 'Your cleared subjects, plus a psychological assessment.' },
+                { step: '03', title: 'Seat Reservation & LMS Access', desc: 'Confirm your seat and get learning system access.' },
+                { step: '04', title: 'Mandatory Pre-Training', desc: '2–3 weeks: Principles of Flight and 20 hrs Cessna 172 simulator.' },
+                { step: '05', title: 'EASA ATPL Theory in India', desc: 'All 960 hours in India while your visa is processed.' },
+                { step: '06', title: 'Flight Training in Poland', desc: 'Goldwings, Warsaw & Kraków. 204 flight hrs + 41 simulator hrs.' },
               ].map(s => (
                 <div key={s.step} style={{ display: 'flex', gap: 12, padding: '10px 0', borderBottom: '1px solid rgba(255,255,255,.04)' }}>
                   <span style={{ fontFamily: 'var(--font-share-mono), monospace', fontSize: '.6rem', color: 'var(--gold)', opacity: .5, flexShrink: 0, marginTop: 2 }}>{s.step}</span>
@@ -114,6 +114,29 @@ export default function FlyDirect() {
                 </div>
               ))}
             </div>
+          </div>
+        </div>
+      </section>
+
+      <div className="gold-divider" />
+
+      {/* Polish CAA approval + Goldwings */}
+      <section className="page-section" style={{ minHeight: 'auto' }}>
+        <div style={{ width: '100%', maxWidth: 1040, margin: '0 auto' }}>
+          <span className="section-label rv">EASA Training From India</span>
+          <h2 className="section-title rv d1" style={{ marginBottom: 24 }}>Approved by the<br /><strong>Polish Civil Aviation Authority.</strong></h2>
+          <div className="diff-grid">
+            {[
+              { title: 'Special Approval', desc: 'For EASA classes in India, taken by Polish instructors.' },
+              { title: 'TATS Oversight', desc: 'TATS instructors oversee the whole training.' },
+              { title: '100% From India', desc: 'Finish all the theory here, then go to Poland to fly.' },
+              { title: 'Flying With Goldwings', desc: 'Designed with our partner school: a championship record in aerobatic and precision flying, and 17+ years of training airline-ready pilots.' },
+            ].map((item, i) => (
+              <div key={item.title} className={`diff-card rv d${i + 1}`}>
+                <h3 style={{ fontSize: '.95rem', fontWeight: 600, marginBottom: 6 }}>{item.title}</h3>
+                <p style={{ fontSize: '.85rem', color: 'rgba(255,255,255,.7)', lineHeight: 1.6 }}>{item.desc}</p>
+              </div>
+            ))}
           </div>
         </div>
       </section>
@@ -161,7 +184,7 @@ export default function FlyDirect() {
                 Ready to Fly Direct?
               </h3>
               <p style={{ fontSize: '.78rem', color: 'rgba(255,255,255,.43)', lineHeight: 1.7 }}>
-                Book our Friday webinar. Bring your DGCA clearance details. We'll map your exact pathway to EASA CPL.
+                Join the Friday webinar with your DGCA clearance details.
               </p>
             </div>
             <a href="https://webinar.theaviatortraining.com/#webinar-registration" target="_blank" rel="noopener noreferrer" className="btn-primary">

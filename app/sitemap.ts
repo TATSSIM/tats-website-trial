@@ -12,7 +12,6 @@ const routes = [
   { path: '/programs', priority: 0.9, changeFrequency: 'weekly' as const },
   { path: '/programs/atpl-integrated', priority: 0.9, changeFrequency: 'weekly' as const },
   { path: '/programs/fly-direct', priority: 0.9, changeFrequency: 'weekly' as const },
-  { path: '/programs/tapp-50', priority: 0.9, changeFrequency: 'weekly' as const },
   { path: '/programs/ac-48', priority: 0.9, changeFrequency: 'weekly' as const },
   { path: '/gallery', priority: 0.6, changeFrequency: 'monthly' as const },
   { path: '/blog', priority: 0.7, changeFrequency: 'weekly' as const },
