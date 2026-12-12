@@ -32,11 +32,6 @@ export default function ATPLIntegrated() {
       />
       <div className="page-hero">
         <div>
-          <div style={{ display: 'inline-flex', gap: 8, marginBottom: 14 }}>
-            <span style={{ fontSize: '.66rem', fontWeight: 700, letterSpacing: '2px', textTransform: 'uppercase', padding: '3px 10px', borderRadius: 4, background: 'var(--sky)', color: '#0a0e14' }}>
-              ⭐ NEW FOR 2026
-            </span>
-          </div>
           <span className="section-label">Integrated Pathway</span>
           <h1 className="section-title" style={{ fontSize: 'clamp(2rem, 4vw, 3.6rem)', fontWeight: 300 }}>
             TATS 120 ATPL Integrated<br />
