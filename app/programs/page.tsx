@@ -16,8 +16,6 @@ const programs = [
   {
     id: 'atpl-integrated',
     icon: '⭐',
-    badge: 'NEW · 2026',
-    badgeStyle: { background: 'var(--sky)', color: '#0a0e14' },
     name: 'TATS 120 ATPL Integrated',
     subtitle: '23 months · ATPL theory in India',
     duration: '23 months',
@@ -100,11 +98,13 @@ export default function ProgramsIndex() {
                 }} />
                 {/* Content */}
                 <div style={{ padding: '28px 28px' }}>
+                  {prog.badge && (
                   <div style={{ display: 'flex', gap: 8, marginBottom: 12, flexWrap: 'wrap' }}>
                     <span style={{ fontSize: '.66rem', fontWeight: 700, letterSpacing: '2px', textTransform: 'uppercase', padding: '2px 8px', borderRadius: 3, ...prog.badgeStyle }}>
                       {prog.badge}
                     </span>
                   </div>
+                  )}
                   <h2 style={{ fontFamily: 'var(--font-cormorant), Georgia, serif', fontSize: '1.40rem', fontWeight: 600, marginBottom: 4 }}>
                     {prog.name}
                   </h2>

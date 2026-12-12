@@ -52,7 +52,7 @@ export default function Nav() {
   ];
 
   const programs = [
-    { href: '/programs/atpl-integrated', label: 'TATS 120 ATPL Integrated', badge: 'NEW' },
+    { href: '/programs/atpl-integrated', label: 'TATS 120 ATPL Integrated' },
     { href: '/programs/fly-direct',      label: 'Fly Direct'                },
     { href: '/programs/ac-48',           label: 'AC 48 — PPL Serbia'        },
   ];
@@ -163,12 +163,6 @@ export default function Nav() {
                     >
                       <span style={{ width: 4, height: 4, borderRadius: '50%', background: pathname === p.href ? 'var(--gold)' : 'rgba(255,255,255,0.2)', flexShrink: 0 }} />
                       {p.label}
-                      {p.badge && (
-                        <span className="ml-auto text-[.44rem] font-bold tracking-wider px-1.5 py-0.5 rounded"
-                          style={{ background: 'var(--sky)', color: '#05080f' }}>
-                          {p.badge}
-                        </span>
-                      )}
                     </Link>
                   ))}
                 </div>

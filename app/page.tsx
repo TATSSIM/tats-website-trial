@@ -242,7 +242,6 @@ export default function Home() {
               {[
                 {
                   id: 'atpl-integrated',
-                  badge: { text: 'NEW — 2026', sky: true },
                   name: 'TATS 120 ATPL Integrated',
                   tag: 'CPL Program – EASA · 23 months',
                   bullets: ['Complete EASA ATPL theory in India', '960 hrs of ATPL theory', 'Arrive in Poland in January, fly immediately', 'EASA CPL(A) + Multi-Engine IR'],
@@ -264,6 +263,7 @@ export default function Home() {
                     <div className="program-card-img">
                       <Image src={prog.img} alt={prog.name} fill style={{ objectFit: 'cover', objectPosition: 'imgPosition' in prog ? prog.imgPosition : 'center' }} sizes="(max-width: 1040px) 100vw, 500px" />
                       <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(to bottom, transparent 62%, rgba(5,8,15,.92) 100%)' }} />
+                      {prog.badge && (
                       <span style={{
                         position: 'absolute', top: 12, left: 14,
                         fontSize: '.66rem', fontWeight: 800, letterSpacing: '2px', textTransform: 'uppercase',
@@ -275,6 +275,7 @@ export default function Home() {
                       }}>
                         {prog.badge.text}
                       </span>
+                      )}
                     </div>
                     <div className="program-card-body">
                       <h3 style={{ fontFamily: 'var(--font-cormorant), Georgia, serif', fontSize: '1.50rem', fontWeight: 700, marginBottom: 4 }}>{prog.name}</h3>
