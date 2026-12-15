@@ -322,9 +322,6 @@ export default function Home() {
                 <div key={item.title} className={`diff-card tilt-card rv d${(i % 4) + 1}`}>
                   <div className="diff-card-inner">
                     <div className="dm-text">
-                      <div style={{ width: 38, height: 38, borderRadius: 9, background: 'rgba(212,175,55,.055)', border: '1px solid rgba(212,175,55,.1)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'var(--gold)', marginBottom: 14 }}>
-                        <item.Icon size={18} strokeWidth={1.5} />
-                      </div>
                       <h3 style={{ fontSize: '.96rem', fontWeight: 700, marginBottom: 8, color: 'rgba(255,255,255,.88)' }}>{item.title}</h3>
                       <p style={{ fontSize: '.92rem', color: 'rgba(255,255,255,.80)', lineHeight: 1.7 }}>{item.desc}</p>
                     </div>

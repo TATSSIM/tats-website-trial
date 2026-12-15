@@ -1164,3 +1164,51 @@ details[open] > .accordion-summary::after { transform: translateY(-50%) rotate(4
 
 /* keep hero lettering readable over the runway lights */
 #hero p { text-shadow: 0 1px 12px rgba(2,6,16,.95), 0 0 3px rgba(2,6,16,.8); }
+
+/* ═══════════════════════════════════════
+   PHOTO-LED CARDS — 70% photograph / 30% words, square-cut like the buttons.
+   Photos keep their natural colour; only a narrow feather meets the card.
+═══════════════════════════════════════ */
+.glass-panel, .stat-card, .stat-strip, .diff-card, .diff-card-inner, .program-card-outer, .program-card,
+.testimonial-card-outer, .testimonial-card, .cta-banner, .ss-card { border-radius: 3px; }
+
+/* In-numbers cards */
+.ss-card { min-height: 300px; padding: 28px calc(70% + 26px) 28px 28px; }
+.ss-card-gold { background: linear-gradient(90deg, #e2c156, #d2ae44 30%, #d2ae44); }
+.ss-card-eyebrow { display: none; }
+.ss-card-num { font-size: clamp(3rem, 5vw, 4.6rem); letter-spacing: -1px; }
+.ss-card-label { font-size: 1rem; }
+.ss-card-note { font-size: .9rem; max-width: none; opacity: .88; }
+.ss-card-img { width: 70%; opacity: 1; }
+.ss-card-gold .ss-card-img::after { inset: 0 auto 0 0; width: 11%; background: linear-gradient(90deg, #d2ae44, rgba(210,174,68,0)); }
+.ss-card-dark .ss-card-img::after { inset: 0 auto 0 0; width: 11%; background: linear-gradient(90deg, #0d121b, rgba(13,18,27,0)); }
+
+/* Why Choose TATS tiles: photo on top (70%), words underneath (30%) */
+.diff-media .diff-card-inner { flex-direction: column; min-height: 0; }
+.dm-img { order: -1; flex: none; width: 100%; height: 240px; }
+.dm-text { flex: 1 1 auto; padding: 14px 18px 18px; }
+.dm-img::before { background: linear-gradient(0deg, rgba(5,8,15,.92) 0%, rgba(5,8,15,0) 18%); }
+.dm-img::after { display: none; }
+
+/* Programme cards (home): wide rows, photo 70% left, words 30% right */
+.program-grid { grid-template-columns: 1fr; gap: 20px; }
+.program-card-outer { padding: 0; background: none; }
+@media (min-width: 769px) {
+  .program-card { display: grid; grid-template-columns: 7fr 3fr; }
+  .program-card-img { height: auto; min-height: 400px; }
+  .program-card-img > div { background: linear-gradient(90deg, transparent 90%, rgba(5,8,15,.96) 100%) !important; }
+  .program-card-body { padding: 28px 26px; display: flex; flex-direction: column; justify-content: center; }
+}
+
+@media (max-width: 768px) {
+  .ss-card { min-height: 0; padding: 0 0 24px; justify-content: flex-start; }
+  .ss-card-gold { background: #d2ae44; }
+  .ss-card-img { position: relative !important; order: -1; flex: none; width: 100%; height: 210px; }
+  .ss-card-gold .ss-card-img::after, .ss-card-dark .ss-card-img::after { inset: auto 0 0 0; width: 100%; height: 16%; }
+  .ss-card-gold .ss-card-img::after { background: linear-gradient(0deg, #d2ae44, rgba(210,174,68,0)); }
+  .ss-card-dark .ss-card-img::after { background: linear-gradient(0deg, #0d121b, rgba(13,18,27,0)); }
+  .ss-card-num, .ss-card-label, .ss-card-note { padding: 0 22px; }
+  .ss-card-num { margin-top: 14px; font-size: 3.4rem; }
+  .diff-media .diff-card-inner { flex-direction: column; }
+  .dm-img { flex: none; height: 220px; }
+}

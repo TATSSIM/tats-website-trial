@@ -82,19 +82,20 @@ export default function ProgramsIndex() {
           <div style={{ display: 'flex', flexDirection: 'column', gap: 20 }}>
             {programs.map((prog, i) => (
               <div key={prog.id} className={`rv d${(i % 3) + 1} md-grid-1`} style={{
-                display: 'grid', gridTemplateColumns: '280px 1fr',
+                display: 'grid', gridTemplateColumns: '7fr 3fr',
                 background: 'rgba(10,14,20,.85)',
                 backdropFilter: 'blur(16px)',
                 WebkitBackdropFilter: 'blur(16px)',
                 border: '1px solid rgba(255,255,255,.045)',
-                borderRadius: 11, overflow: 'hidden',
+                borderRadius: 3, overflow: 'hidden',
                 transition: 'border-color .3s, transform .3s',
               }}>
                 {/* Image */}
                 <div style={{
                   backgroundImage: `url(${prog.img})`,
                   backgroundSize: 'cover', backgroundPosition: 'center',
-                  minHeight: 220,
+                  minHeight: 260,
+                  boxShadow: 'inset -40px 0 36px -26px rgba(10,14,20,.95)',
                 }} />
                 {/* Content */}
                 <div style={{ padding: '28px 28px' }}>
