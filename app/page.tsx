@@ -11,6 +11,7 @@ import {
   TextScramble, ScrollProgressBar,
 } from '@/components/PageClient';
 import { withBasePath } from '@/lib/basePath';
+import SectionBackdrop from '@/components/SectionBackdrop';
 import { WordReveal, StatStack, JourneyTimeline } from '@/components/ScrollStory';
 import {
   Microscope, Ruler, Eye, Target, TestTube, BookOpen, PlaneTakeoff,
@@ -187,6 +188,7 @@ export default function Home() {
 
         {/* ── WHO WE ARE ── */}
         <section id="about" className="page-section" style={{ position: 'relative', overflow: 'hidden' }}>
+          <SectionBackdrop name="bg-horizon" tone="dusk" position="center 30%" />
           <div className="md-grid-1" style={{ width: '100%', maxWidth: 1040, margin: '0 auto', display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 72, alignItems: 'center', position: 'relative', zIndex: 2 }}>
             <div>
               <h2 className="section-title rv-left d1" style={{ fontSize: 'clamp(2.2rem, 4.5vw, 3.8rem)' }}>
@@ -232,6 +234,7 @@ export default function Home() {
 
         {/* ── PROGRAMMES ── */}
         <section id="programs" className="page-section" style={{ flexDirection: 'column', alignItems: 'flex-start', position: 'relative', overflow: 'hidden' }}>
+          <SectionBackdrop name="bg-climb" tone="sky" position="center 45%" />
           <div style={{ width: '100%', maxWidth: 1040, margin: '0 auto', position: 'relative', zIndex: 2 }}>
             <span className="section-label rv">Our Programmes</span>
             <h2 className="section-title rv d1" style={{ fontSize: 'clamp(2.2rem, 4.5vw, 3.8rem)', marginBottom: 44, maxWidth: 640 }}>
@@ -303,6 +306,7 @@ export default function Home() {
 
         {/* ── WHY TATS ── */}
         <section id="why" className="page-section" style={{ flexDirection: 'column', alignItems: 'flex-start', position: 'relative', overflow: 'hidden' }}>
+          <SectionBackdrop name="bg-golden" tone="gold" position="center 55%" />
           <div style={{ width: '100%', maxWidth: 1040, margin: '0 auto', position: 'relative', zIndex: 2 }}>
             <span className="section-label rv">Why Choose TATS</span>
             <h2 className="section-title rv d1" style={{ fontSize: 'clamp(2.2rem, 4.5vw, 3.8rem)', marginBottom: 44, maxWidth: 620 }}>
@@ -352,6 +356,7 @@ export default function Home() {
 
         {/* ── TRAINING PATHWAY ── */}
         <section id="pathway" className="page-section" style={{ flexDirection: 'column', alignItems: 'flex-start', position: 'relative' }}>
+          <SectionBackdrop name="bg-dusk" tone="dusk" position="center 70%" />
           <JourneyTimeline />
         </section>
 
@@ -488,6 +493,7 @@ export default function Home() {
 
         {/* ── WEBINAR CTA ── */}
         <section id="contact" className="page-section" style={{ flexDirection: 'column', alignItems: 'center', textAlign: 'center' }}>
+          <SectionBackdrop name="bg-horizon" tone="dusk" position="center 30%" />
           <div style={{ maxWidth: 600, margin: '0 auto', position: 'relative', zIndex: 2 }}>
             <span
               className="eyebrow-pill rv"

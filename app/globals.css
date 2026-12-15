@@ -1212,3 +1212,39 @@ details[open] > .accordion-summary::after { transform: translateY(-50%) rotate(4
   .diff-media .diff-card-inner { flex-direction: column; }
   .dm-img { flex: none; height: 220px; }
 }
+
+/* ═══════════════════════════════════════
+   LIVING SECTION BACKGROUNDS — real footage that changes down the page
+   (dusk river aerial -> climb-out after takeoff -> golden-hour landing)
+═══════════════════════════════════════ */
+.sec-bg {
+  position: absolute; inset: 0; z-index: -1; overflow: hidden; pointer-events: none;
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 14%, #000 86%, transparent 100%);
+          mask-image: linear-gradient(to bottom, transparent 0, #000 14%, #000 86%, transparent 100%);
+}
+.sec-bg video { width: 100%; height: 100%; object-fit: cover; display: block; transform: scale(1.04); filter: saturate(1.25) contrast(1.05); }
+.sec-bg-tint { position: absolute; inset: 0; }
+.sec-bg-dusk .sec-bg-tint { background: linear-gradient(90deg, rgba(5,8,15,.62) 0%, rgba(5,8,15,.22) 62%, rgba(5,8,15,.12) 100%), linear-gradient(180deg, rgba(5,8,15,.18), rgba(5,8,15,.30)); }
+.sec-bg-sky  .sec-bg-tint { background: linear-gradient(90deg, rgba(5,10,18,.58) 0%, rgba(5,10,18,.20) 62%, rgba(5,10,18,.10) 100%), linear-gradient(180deg, rgba(5,10,18,.14), rgba(5,10,18,.28)); }
+.sec-bg-gold .sec-bg-tint { background: linear-gradient(90deg, rgba(12,8,4,.64) 0%, rgba(12,8,4,.24) 62%, rgba(12,8,4,.12) 100%), linear-gradient(180deg, rgba(12,8,4,.16), rgba(12,8,4,.30)); }
+@media (max-width: 768px) {
+  .sec-bg-dusk .sec-bg-tint, .sec-bg-sky .sec-bg-tint, .sec-bg-gold .sec-bg-tint { background: rgba(5,8,15,.52); }
+}
+@media (prefers-reduced-motion: reduce) { .sec-bg video { transform: none; } }
+
+/* Testimonials: equal-height cards, name row pinned to the bottom */
+.testimonial-grid { align-items: stretch; }
+.testimonial-card-outer { display: flex; }
+.testimonial-card { flex: 1 1 auto; min-width: 0; }
+
+/* Footer: footage band */
+.foot-band { position: relative; isolation: isolate; overflow: hidden; }
+.foot-cta { position: relative; z-index: 2; text-align: left; padding: 72px 0 56px; max-width: 760px; }
+.foot-cta h2 { font-family: var(--font-cormorant), Georgia, serif; font-size: clamp(2.2rem, 5.2vw, 3.8rem); line-height: 1.05; font-weight: 600; margin-bottom: 14px; text-shadow: 0 2px 24px rgba(0,0,0,.55); }
+.foot-cta h2 b { font-weight: 700; color: #f6dd7a; }
+.foot-cta p { font-size: 1.05rem; color: rgba(255,255,255,.88); margin-bottom: 26px; text-shadow: 0 1px 12px rgba(0,0,0,.6); }
+.foot-main { position: relative; z-index: 2; background: linear-gradient(180deg, rgba(5,8,15,0) 0, rgba(5,8,15,.82) 90px, rgba(5,8,15,.94)); }
+.foot-band .sec-bg { bottom: auto; height: 640px; -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 10%, #000 55%, transparent 100%); mask-image: linear-gradient(to bottom, transparent 0, #000 10%, #000 55%, transparent 100%); }
+.foot-band .sec-bg-tint { background: linear-gradient(90deg, rgba(5,8,15,.55) 0%, rgba(5,8,15,.12) 65%, rgba(5,8,15,0) 100%); }
+.foot-band .sec-bg video { filter: saturate(1.35) contrast(1.08) brightness(1.12); }
+.foot-main { background: linear-gradient(180deg, rgba(5,8,15,0) 0, rgba(5,8,15,.55) 60px, rgba(5,8,15,.9) 200px, rgba(5,8,15,.96)); }

@@ -2,6 +2,8 @@
 
 import Link from 'next/link';
 import { MapPin, Phone, Mail } from 'lucide-react';
+import SectionBackdrop from '@/components/SectionBackdrop';
+import { ApplyScreeningButton } from '@/components/ScreeningModal';
 
 const SOCIAL = [
   {
@@ -35,7 +37,19 @@ const SOCIAL = [
 
 export default function Footer() {
   return (
-    <footer className="relative z-10 py-12 px-[5%] border-t" style={{ background: 'rgba(0,0,0,.25)', borderColor: 'rgba(255,255,255,.04)' }}>
+    <footer className="relative z-10 foot-band" style={{ background: '#05080f' }}>
+      <SectionBackdrop name="bg-horizon" tone="dusk" position="center top" />
+      <div className="px-[5%]">
+        <div className="foot-cta">
+          <h2>Ready for <b>takeoff</b>?</h2>
+          <p>Join a free Friday webinar or apply for screening. Our team replies on WhatsApp the same day.</p>
+          <div style={{ display: 'flex', gap: 12, flexWrap: 'wrap' }}>
+            <a href="https://webinar.theaviatortraining.com/#webinar-registration" target="_blank" rel="noopener noreferrer" className="btn-primary">Book Free Webinar</a>
+            <ApplyScreeningButton />
+          </div>
+        </div>
+      </div>
+      <div className="foot-main py-12 px-[5%]">
       <div className="grid grid-cols-1 md:grid-cols-[2fr_1fr_1fr_1fr] gap-10 mb-10">
 
         {/* Brand */}
@@ -188,6 +202,7 @@ export default function Footer() {
         <p className="text-[.78rem]" style={{ fontFamily: 'var(--font-cormorant), Georgia, serif', fontStyle: 'italic', color: 'rgba(212,175,55,.24)' }}>
           Every Friday 7 PM IST — Free Webinar
         </p>
+      </div>
       </div>
     </footer>
   );
