@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Cormorant_Garamond, Space_Grotesk, Share_Tech_Mono } from "next/font/google";
 import SmoothScroll from "@/components/SmoothScroll";
+import EdgeLight from "@/components/EdgeLight";
 import JsonLd from "@/components/JsonLd";
 import { SITE_URL, organizationSchema, localBusinessSchema } from "@/lib/seo";
 import "./globals.css";
@@ -103,6 +104,7 @@ export default function RootLayout({
         <JsonLd data={[organizationSchema(), localBusinessSchema()]} />
         <SmoothScroll />
         {children}
+        <EdgeLight />
       </body>
     </html>
   );

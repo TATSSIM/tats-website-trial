@@ -341,26 +341,25 @@ body::after {
   mask-image: radial-gradient(ellipse 80% 75% at 50% 50%, rgba(0,0,0,.65) 35%, transparent 100%);
 }
 
-/* Dark + gradient overlay */
+/* Dark + gradient overlay (tuned for the night runway footage) */
 #bg-overlay {
   position: absolute; inset: 0; z-index: 4; pointer-events: none;
   background:
     linear-gradient(to bottom,
-      rgba(2,6,16,.35) 0%, rgba(3,8,20,.22) 30%,
-      rgba(4,10,22,.45) 55%, rgba(4,9,20,.78) 75%,
-      rgba(5,8,15,.96) 90%, #05080f 100%),
+      rgba(2,6,16,.55) 0%, rgba(3,8,20,.22) 24%,
+      rgba(4,10,22,.10) 55%, rgba(4,9,20,.38) 80%,
+      rgba(5,8,15,.82) 94%, #05080f 100%),
     linear-gradient(to right,
-      rgba(5,15,40,.22) 0%, transparent 45%,
-      transparent 55%, rgba(5,15,40,.14) 100%);
+      rgba(5,8,15,.55) 0%, transparent 55%);
 }
 #bg-vignette {
   position: absolute; inset: 0; z-index: 4; pointer-events: none;
-  background: radial-gradient(ellipse 120% 90% at 50% 40%, transparent 25%, rgba(0,0,0,.52) 100%);
+  background: radial-gradient(ellipse 120% 90% at 50% 45%, transparent 35%, rgba(0,0,0,.4) 100%);
 }
 #panel-fade {
   position: absolute; bottom: 0; left: 0; right: 0;
-  height: 42%; z-index: 5; pointer-events: none;
-  background: linear-gradient(to bottom, transparent 0%, rgba(5,8,15,.7) 55%, #05080f 100%);
+  height: 22%; z-index: 5; pointer-events: none;
+  background: linear-gradient(to bottom, transparent 0%, rgba(5,8,15,.6) 60%, #05080f 100%);
 }
 
 /* ═══════════════════════════════════════
@@ -844,43 +843,6 @@ details[open] > .accordion-summary::after { transform: translateY(-50%) rotate(4
     filter: none !important;
   }
   .inner-bg-video { opacity: .22; }
-  /* Landscape hero video into a tall portrait viewport: cover crops it
-     down to an unrecognisable sliver. Contain it instead, letterboxed,
-     so the aircraft stays visible — but on a ~0.46-aspect phone screen,
-     "contain" is width-bound and the video ends up only ~55% of its
-     width tall (e.g. 211px on a 375px-wide screen), stranded with huge
-     empty margins above/below. A mask fading that element's own box
-     edges is a no-op (the real content band sits nowhere near those
-     edges), and #bg-overlay's gradient — tuned for a near-full-bleed
-     video — never gets dark enough that high up to hide the hard
-     letterbox edge. Scale the video up (cropping its sides moderately,
-     same trade-off as any phone-width cover) so its content band covers
-     much more of the frame and actually reaches the overlay's darker
-     lower region, where the fade already works. */
-  #bg-video {
-    object-fit: contain; object-position: center 30%;
-    transform: scale(1.55);
-    transform-origin: center 38%;
-  }
-  /* The hero video is a 9+ second autoplaying clip (full approach to
-     touchdown) — its brightness varies a lot frame to frame (open bright
-     sky on approach vs. dark tarmac at touchdown). #bg-overlay's gradient
-     only gets reliably dark by ~90% down, tuned for a desktop full-bleed
-     video; on mobile the scaled/letterboxed video's visible edge lands
-     well above that, so a bright frame (sky, terminal buildings) can
-     still show a hard seam against the solid background below it.
-     Darken earlier and harder here so every frame — not just the dim
-     ones — blends out before the video's own edge. */
-  #bg-overlay {
-    background:
-      linear-gradient(to bottom,
-        rgba(2,6,16,.4) 0%, rgba(3,8,20,.38) 18%,
-        rgba(4,10,22,.62) 36%, rgba(4,9,20,.87) 52%,
-        rgba(5,8,15,.97) 66%, #05080f 80%, #05080f 100%),
-      linear-gradient(to right,
-        rgba(5,15,40,.22) 0%, transparent 45%,
-        transparent 55%, rgba(5,15,40,.14) 100%);
-  }
 }
 
 /* ═══════════════════════════════════════
@@ -1064,19 +1026,18 @@ details[open] > .accordion-summary::after { transform: translateY(-50%) rotate(4
 .sm-next { font-size: .92rem; color: rgba(255,255,255,.8); }
 .sm-note { font-size: .84rem; color: rgba(255,255,255,.72); }
 
-/* Brochure download and the CPL programmes button stand out */
-.btn-ghost.btn-brochure { color: var(--gold); border: 2px solid var(--gold); background: rgba(212,175,55,.14); padding: 14px 24px; font-size: .8rem !important; }
-.btn-ghost.btn-explore { order: -1; justify-content: center; padding: 20px 18px; font-size: .8rem; font-weight: 800; color: #05080f; background: var(--gold); border-color: var(--gold); }
-@media (max-width: 520px) { .btn-ghost.btn-explore { flex-basis: 100%; padding: 20px 28px; font-size: .95rem; } }
-.btn-ghost.btn-explore:hover { color: #05080f; background: var(--gold2); border-color: var(--gold2); }
 
-/* Phones: the hero footage starts at the very top of the screen and fades out below */
+/* Phones: the night footage fills the hero; the overlay keeps the text readable */
 @media (max-width: 520px) {
   #bg-video {
-    bottom: auto; height: 52%;
-    object-fit: cover; object-position: center top; transform: none;
-    -webkit-mask-image: linear-gradient(to bottom, #000 68%, transparent 100%);
-    mask-image: linear-gradient(to bottom, #000 68%, transparent 100%);
+    bottom: auto; height: 100%;
+    object-fit: cover; object-position: 50% 50%; transform: none;
+    -webkit-mask-image: none; mask-image: none;
+  }
+  #bg-overlay {
+    background: linear-gradient(to bottom,
+      rgba(2,6,16,.6) 0%, rgba(3,8,20,.45) 30%,
+      rgba(4,10,22,.5) 60%, rgba(5,8,15,.8) 88%, #05080f 100%);
   }
   .hero-school-label { font-size: .66rem; letter-spacing: 2px; color: var(--gold); }
   .stat-label, .eyebrow-pill, .ss-card-eyebrow { font-size: .72rem; }
@@ -1086,3 +1047,120 @@ details[open] > .accordion-summary::after { transform: translateY(-50%) rotate(4
 
 /* Keep the hero's top line clear of the menu on laptop screens */
 @media (min-width: 769px) { #hero { padding-top: 64px; } }
+
+/* ═══════════════════════════════════════
+   EDGE-LIT BUTTONS
+   Square-cut buttons whose edge is lit by light:
+   - every button: corner brackets, and the edge glows as the cursor nears it
+     (script: components/EdgeLight.tsx; a quick flash on tap for phones)
+   - .btn-bleed (Explore CPL Programs): light keeps travelling round the edge
+═══════════════════════════════════════ */
+@property --glow   { syntax: '<number>'; inherits: true;  initial-value: 0; }
+@property --edge-a { syntax: '<angle>';  inherits: true;  initial-value: 0deg; }
+
+.btn-primary, .btn-ghost {
+  --mx: 50%; --my: 50%; --edge-rgb: 212,175,55;
+  position: relative; isolation: isolate;
+  border: 0; border-radius: 2px;
+  transition: --glow .22s ease-out, color .3s, background-color .3s, transform .3s;
+}
+.btn-ghost[href*="wa.me"] { --edge-rgb: 37,211,102; }
+
+/* the lit edge: faint line everywhere, bright where the cursor is */
+.btn-primary::before, .btn-ghost::before {
+  content: ''; position: absolute; inset: 0; padding: 1px; border-radius: inherit;
+  pointer-events: none; z-index: 1;
+  background:
+    radial-gradient(130px circle at var(--mx) var(--my), rgba(var(--ring-rgb, var(--edge-rgb)), var(--glow)), transparent 72%),
+    linear-gradient(var(--ring-base, rgba(255,255,255,.2)), var(--ring-base, rgba(255,255,255,.2)));
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor; mask-composite: exclude;
+}
+/* corner brackets that stand just outside the button */
+.btn-primary::after, .btn-ghost::after {
+  content: ''; position: absolute; inset: -5px; pointer-events: none;
+  opacity: calc(.45 + var(--glow) * .55);
+  --c: rgb(var(--edge-rgb));
+  background:
+    linear-gradient(var(--c), var(--c)) 0 0 / 11px 1px no-repeat,
+    linear-gradient(var(--c), var(--c)) 0 0 / 1px 11px no-repeat,
+    linear-gradient(var(--c), var(--c)) 100% 0 / 11px 1px no-repeat,
+    linear-gradient(var(--c), var(--c)) 100% 0 / 1px 11px no-repeat,
+    linear-gradient(var(--c), var(--c)) 0 100% / 11px 1px no-repeat,
+    linear-gradient(var(--c), var(--c)) 0 100% / 1px 11px no-repeat,
+    linear-gradient(var(--c), var(--c)) 100% 100% / 11px 1px no-repeat,
+    linear-gradient(var(--c), var(--c)) 100% 100% / 1px 11px no-repeat;
+}
+
+/* dark glass buttons */
+.btn-ghost {
+  color: rgba(255,255,255,.92);
+  background:
+    radial-gradient(150px circle at var(--mx) var(--my), rgba(var(--edge-rgb), calc(var(--glow) * .2)), transparent 70%),
+    rgba(6,10,20,.6);
+  box-shadow: 0 0 calc(var(--glow) * 26px) rgba(var(--edge-rgb), calc(var(--glow) * .3));
+}
+.btn-ghost:hover {
+  color: rgb(var(--edge-rgb)); transform: none;
+  background:
+    radial-gradient(150px circle at var(--mx) var(--my), rgba(var(--edge-rgb), calc(var(--glow) * .2)), transparent 70%),
+    rgba(6,10,20,.6);
+}
+.btn-ghost[href*="wa.me"]:hover { color: rgba(37,211,102,1); }
+
+/* gold buttons */
+.btn-primary {
+  --ring-rgb: 255,244,205; --ring-base: rgba(255,255,255,0);
+  background:
+    radial-gradient(150px circle at var(--mx) var(--my), rgba(255,255,255,calc(var(--glow) * .38)), transparent 70%),
+    var(--gold);
+  box-shadow: 0 0 calc(var(--glow) * 30px) rgba(212,175,55, calc(var(--glow) * .5));
+}
+.btn-primary:hover {
+  background:
+    radial-gradient(150px circle at var(--mx) var(--my), rgba(255,255,255,calc(var(--glow) * .38)), transparent 70%),
+    var(--gold2);
+  box-shadow: 0 0 calc(var(--glow) * 30px) rgba(212,175,55, calc(var(--glow) * .5));
+}
+.btn-primary .btn-icon { border-radius: 2px; }
+
+/* brochure download: gold lettering and a gold edge */
+.btn-ghost.btn-brochure {
+  color: var(--gold); --ring-base: rgba(212,175,55,.75);
+  padding: 15px 24px; font-size: .8rem !important;
+  background:
+    radial-gradient(150px circle at var(--mx) var(--my), rgba(var(--edge-rgb), calc(var(--glow) * .22)), transparent 70%),
+    rgba(212,175,55,.12);
+}
+.btn-ghost.btn-brochure:hover { color: var(--gold2); }
+
+/* Explore CPL Programs: big, with light travelling round the edge */
+.btn-ghost.btn-bleed {
+  order: -1; justify-content: center; padding: 20px 18px;
+  font-size: .8rem; font-weight: 800; letter-spacing: 2px;
+  color: #fff3c4; border: 2px solid transparent;
+  background: conic-gradient(from var(--edge-a), rgba(212,175,55,.38) 0deg, rgba(212,175,55,.38) 150deg,
+      rgba(236,196,80,.95) 250deg, #ffe9a6 315deg, #ffffff 347deg, rgba(212,175,55,.38) 360deg) border-box;
+  box-shadow: none;
+  animation: edge-spin 3.8s linear infinite;
+}
+.btn-ghost.btn-bleed:hover { color: #fff; background: conic-gradient(from var(--edge-a), rgba(212,175,55,.38) 0deg, rgba(212,175,55,.38) 150deg, rgba(236,196,80,.95) 250deg, #ffe9a6 315deg, #ffffff 347deg, rgba(212,175,55,.38) 360deg) border-box; }
+.btn-ghost.btn-bleed::before {          /* the dark fill inside the edge */
+  inset: 0; padding: 0; z-index: -1; border-radius: 0; -webkit-mask: none; mask: none;
+  background: linear-gradient(180deg, rgba(13,20,36,.95), rgba(7,11,20,.96));
+}
+.btn-ghost.btn-bleed::after {           /* light bleeding out through the edge */
+  inset: -5px; z-index: -2; opacity: 1; border-radius: 6px; filter: blur(9px);
+  background: conic-gradient(from var(--edge-a), transparent 0deg, transparent 170deg,
+    rgba(212,175,55,.8) 270deg, rgba(255,226,140,1) 330deg, rgba(255,255,255,.9) 350deg, transparent 360deg);
+}
+@keyframes edge-spin { to { --edge-a: 360deg; } }
+@media (max-width: 520px) {
+  .btn-ghost.btn-bleed { flex-basis: 100%; padding: 22px 28px; font-size: .98rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .btn-ghost.btn-bleed { animation: none; --edge-a: 40deg; }
+}
+
+/* keep hero lettering readable over the runway lights */
+#hero p { text-shadow: 0 1px 12px rgba(2,6,16,.95), 0 0 3px rgba(2,6,16,.8); }
