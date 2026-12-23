@@ -9,21 +9,21 @@ export default function NotFound() {
       padding: '0 5%',
     }}>
       <span style={{
-        fontFamily: 'var(--font-cormorant), Georgia, serif',
+        fontFamily: 'var(--font-display), sans-serif',
         fontSize: '6rem', fontWeight: 300, lineHeight: 1,
         color: 'rgba(212,175,55,0.2)',
       }}>404</span>
       <h1 style={{
-        fontFamily: 'var(--font-cormorant), Georgia, serif',
+        fontFamily: 'var(--font-display), sans-serif',
         fontSize: 'clamp(1.8rem, 4vw, 3rem)', fontWeight: 300,
         marginTop: 16, marginBottom: 12,
       }}>
         Page Not Found
       </h1>
-      <p style={{ fontSize: '.96rem', color: 'rgba(255,255,255,.80)', marginBottom: 32 }}>
+      <p style={{ fontSize: '1.04rem', color: 'rgba(255,255,255,.80)', marginBottom: 32 }}>
         The page you&apos;re looking for doesn&apos;t exist.
       </p>
-      <Link href="/" className="btn-primary">Return Home →</Link>
+      <Link href="/" className="btn-primary">Return Home</Link>
     </div>
   );
 }

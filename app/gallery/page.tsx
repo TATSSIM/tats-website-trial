@@ -8,7 +8,7 @@ import JsonLd from '@/components/JsonLd';
 import { breadcrumbSchema } from '@/lib/seo';
 
 export const metadata: Metadata = {
-  title: 'Gallery | Life at TATS | The Aviator Training School',
+  title: 'Gallery | Life at TATS',
   description: 'Real cadets. Real classrooms. Real results. See life at The Aviator Training School — batch dispatch ceremonies, classroom sessions, and the journey to Poland.',
   alternates: { canonical: '/gallery' },
 };
@@ -43,11 +43,11 @@ export default function Gallery() {
       <div className="page-hero">
         <div>
           <span className="section-label">Life at TATS</span>
-          <h1 className="section-title" style={{ fontSize: 'clamp(2.2rem, 4.5vw, 4rem)', fontWeight: 300 }}>
+          <h1 className="section-title">
             Our People.<br />
             <strong>Our Journey.</strong>
           </h1>
-          <p style={{ fontSize: '.96rem', color: 'rgba(255,255,255,.70)', marginTop: 8, maxWidth: 420 }}>
+          <p style={{ fontSize: '1.04rem', color: 'rgba(255,255,255,.70)', marginTop: 8, maxWidth: 420 }}>
             From the classroom in Trivandrum to the cockpit in Poland — every step documented.
           </p>
         </div>
@@ -63,7 +63,7 @@ export default function Gallery() {
           </p>
 
           {/* Hero batch photo */}
-          <div className="rv d2" style={{ borderRadius: 12, overflow: 'hidden', marginTop: 32, marginBottom: 8, border: '1px solid rgba(255,255,255,.045)' }}>
+          <div className="rv d2" style={{ borderRadius: 0, overflow: 'hidden', marginTop: 32, marginBottom: 8, border: '1px solid rgba(255,255,255,.14)' }}>
             <Image
               src={withBasePath("/images/batch1-dispatch.jpg")}
               alt="Epaulette Ceremony of Winglet — TATS Trivandrum"
@@ -72,7 +72,7 @@ export default function Gallery() {
               style={{ width: '100%', height: 480, objectFit: 'cover', objectPosition: 'center 20%', display: 'block' }}
             />
           </div>
-          <p style={{ fontSize: '.78rem', color: 'rgba(255,255,255,.80)', letterSpacing: '2.5px', textTransform: 'uppercase', marginBottom: 20 }}>
+          <p style={{ fontSize: '0.94rem', color: 'rgba(255,255,255,.80)', marginBottom: 20 }}>
             Epaulette Ceremony of Winglet
           </p>
 
@@ -83,7 +83,7 @@ export default function Gallery() {
               { src: '/images/batch3-dispatch.jpg', caption: 'Aileron, Rudder Epaulette Ceremony' },
               { src: '/images/batch-rooftop.jpg',   caption: 'Capt. Rajat Ahuja' },
             ].map((photo, i) => (
-              <div key={i} className={`rv d${i + 1}`} style={{ borderRadius: 9, overflow: 'hidden', border: '1px solid rgba(255,255,255,.04)' }}>
+              <div key={i} className={`rv d${i + 1}`} style={{ borderRadius: 0, overflow: 'hidden', border: '1px solid rgba(255,255,255,.14)' }}>
                 <Image
                   src={photo.src}
                   alt={photo.caption}
@@ -91,8 +91,8 @@ export default function Gallery() {
                   height={260}
                   style={{ width: '100%', height: 220, objectFit: 'cover', display: 'block' }}
                 />
-                <div style={{ padding: '8px 12px', background: 'rgba(10,14,20,.85)' }}>
-                  <p style={{ fontSize: '.72rem', color: 'rgba(255,255,255,.80)', letterSpacing: '1px' }}>{photo.caption}</p>
+                <div style={{ padding: '8px 12px', background: '#17191d' }}>
+                  <p style={{ fontSize: '0.94rem', color: 'rgba(255,255,255,.80)', }}>{photo.caption}</p>
                 </div>
               </div>
             ))}
@@ -112,7 +112,7 @@ export default function Gallery() {
           </p>
 
           <div className="md-grid-1" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 14, marginTop: 32 }}>
-            <div className="rv d2" style={{ borderRadius: 9, overflow: 'hidden', border: '1px solid rgba(255,255,255,.04)' }}>
+            <div className="rv d2" style={{ borderRadius: 0, overflow: 'hidden', border: '1px solid rgba(255,255,255,.14)' }}>
               <Image
                 src={withBasePath("/images/classroom-session.jpg")}
                 alt="Monthly MBCT session with Wing Cdr Dhanasree P V"
@@ -120,12 +120,12 @@ export default function Gallery() {
                 height={360}
                 style={{ width: '100%', height: 320, objectFit: 'cover', display: 'block' }}
               />
-              <div style={{ padding: '10px 16px 14px', background: 'rgba(10,14,20,.9)' }}>
-                <p style={{ fontSize: '.86rem', fontWeight: 600, marginBottom: 3 }}>Monthly MBCT Session</p>
-                <p style={{ fontSize: '.78rem', color: 'rgba(255,255,255,.80)' }}>Wing Cdr Dhanasree P V (Retd IAF) · High Performance Psychologist</p>
+              <div style={{ padding: '10px 16px 14px', background: '#17191d' }}>
+                <p style={{ fontSize: '0.94rem', fontWeight: 600, marginBottom: 3 }}>Monthly MBCT Session</p>
+                <p style={{ fontSize: '0.94rem', color: 'rgba(255,255,255,.80)' }}>Wing Cdr Dhanasree P V (Retd IAF) · High Performance Psychologist</p>
               </div>
             </div>
-            <div className="rv d3" style={{ borderRadius: 9, overflow: 'hidden', border: '1px solid rgba(255,255,255,.04)' }}>
+            <div className="rv d3" style={{ borderRadius: 0, overflow: 'hidden', border: '1px solid rgba(255,255,255,.14)' }}>
               <Image
                 src={withBasePath("/images/students-campus.jpg")}
                 alt="TATS cadets at Mall of Travancore campus"
@@ -133,15 +133,15 @@ export default function Gallery() {
                 height={360}
                 style={{ width: '100%', height: 320, objectFit: 'cover', display: 'block' }}
               />
-              <div style={{ padding: '10px 16px 14px', background: 'rgba(10,14,20,.9)' }}>
-                <p style={{ fontSize: '.86rem', fontWeight: 600, marginBottom: 3 }}>TATS Campus — Trivandrum</p>
-                <p style={{ fontSize: '.78rem', color: 'rgba(255,255,255,.80)' }}>3rd Floor, Mall of Travancore · Opposite TRV International Airport</p>
+              <div style={{ padding: '10px 16px 14px', background: '#17191d' }}>
+                <p style={{ fontSize: '0.94rem', fontWeight: 600, marginBottom: 3 }}>TATS Campus — Trivandrum</p>
+                <p style={{ fontSize: '0.94rem', color: 'rgba(255,255,255,.80)' }}>3rd Floor, Mall of Travancore · Opposite TRV International Airport</p>
               </div>
             </div>
           </div>
 
           {/* Staff team */}
-          <div className="rv" style={{ marginTop: 14, borderRadius: 9, overflow: 'hidden', border: '1px solid rgba(255,255,255,.04)' }}>
+          <div className="rv" style={{ marginTop: 14, borderRadius: 0, overflow: 'hidden', border: '1px solid rgba(255,255,255,.14)' }}>
             <Image
               src={withBasePath("/images/staff-team.jpg")}
               alt="TATS faculty and staff team"
@@ -149,9 +149,9 @@ export default function Gallery() {
               height={400}
               style={{ width: '100%', height: 340, objectFit: 'cover', objectPosition: 'center 30%', display: 'block' }}
             />
-            <div style={{ padding: '10px 16px 14px', background: 'rgba(10,14,20,.9)' }}>
-              <p style={{ fontSize: '.86rem', fontWeight: 600, marginBottom: 3 }}>The TATS Team</p>
-              <p style={{ fontSize: '.78rem', color: 'rgba(255,255,255,.80)' }}>Faculty, counsellors, and support staff — the people behind every cadet journey</p>
+            <div style={{ padding: '10px 16px 14px', background: '#17191d' }}>
+              <p style={{ fontSize: '0.94rem', fontWeight: 600, marginBottom: 3 }}>The TATS Team</p>
+              <p style={{ fontSize: '0.94rem', color: 'rgba(255,255,255,.80)' }}>Faculty, counsellors, and support staff — the people behind every cadet journey</p>
             </div>
           </div>
         </div>
@@ -173,9 +173,9 @@ export default function Gallery() {
             {VIDEOS.map((video, i) => (
               <div key={video.title} className={`rv d${i + 1}`}>
                 <div style={{
-                  background: 'rgba(10,14,20,.85)',
-                  border: '1px solid rgba(255,255,255,.05)',
-                  borderRadius: 11, overflow: 'hidden',
+                  background: '#17191d',
+                  border: '1px solid rgba(255,255,255,.14)',
+                  borderRadius: 0, overflow: 'hidden',
                 }}>
                   {video.platform === 'youtube' && 'ytId' in video && video.ytId ? (
                     <iframe
@@ -188,32 +188,25 @@ export default function Gallery() {
                   ) : video.platform === 'instagram' && 'igUrl' in video ? (
                     <div style={{
                       height: 210,
-                      background: 'linear-gradient(135deg, rgba(131,58,180,.08), rgba(253,29,29,.06), rgba(252,176,69,.06))',
+                      background: '#1c1f24',
                       display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center',
-                      gap: 14, borderBottom: '1px solid rgba(255,255,255,.04)',
+                      gap: 14, borderBottom: '1px solid rgba(255,255,255,.14)',
                     }}>
-                      <div style={{
-                        width: 52, height: 52, borderRadius: '50%',
-                        background: 'linear-gradient(135deg, #833ab4, #fd1d1d, #fcb045)',
-                        display: 'flex', alignItems: 'center', justifyContent: 'center',
-                      }}>
-                        <span style={{ color: '#fff', fontSize: '1.30rem' }}>📷</span>
-                      </div>
                       <a
                         href={video.igUrl}
                         target="_blank"
                         rel="noopener noreferrer"
                         className="btn-ghost"
-                        style={{ fontSize: '.78rem', padding: '7px 16px' }}
+                        style={{ fontSize: '0.94rem', padding: '7px 16px' }}
                       >
-                        Watch on Instagram ↗
+                        Watch on Instagram
                       </a>
                     </div>
                   ) : (
                     <div style={{
                       height: 210, background: 'rgba(212,175,55,.03)',
                       display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center',
-                      gap: 10, borderBottom: '1px solid rgba(255,255,255,.04)',
+                      gap: 10, borderBottom: '1px solid rgba(255,255,255,.14)',
                     }}>
                       <div style={{
                         width: 52, height: 52, borderRadius: '50%',
@@ -222,14 +215,14 @@ export default function Gallery() {
                       }}>
                         <span style={{ color: 'var(--gold)', fontSize: '1.10rem', marginLeft: 4 }}>▶</span>
                       </div>
-                      <span style={{ fontSize: '.72rem', color: 'rgba(255,255,255,.80)', letterSpacing: '2px', textTransform: 'uppercase' }}>
+                      <span style={{ fontSize: '0.94rem', color: 'rgba(255,255,255,.80)', }}>
                         Video Coming Soon
                       </span>
                     </div>
                   )}
                   <div style={{ padding: '14px 18px 18px' }}>
-                    <h4 style={{ fontSize: '.96rem', fontWeight: 600, marginBottom: 5 }}>{video.title}</h4>
-                    <p style={{ fontSize: '.86rem', color: 'rgba(255,255,255,.80)', lineHeight: 1.6 }}>{video.desc}</p>
+                    <h4 style={{ fontSize: '1.04rem', fontWeight: 600, marginBottom: 5 }}>{video.title}</h4>
+                    <p style={{ fontSize: '0.94rem', color: 'rgba(255,255,255,.80)', lineHeight: 1.6 }}>{video.desc}</p>
                   </div>
                 </div>
               </div>
@@ -251,7 +244,7 @@ export default function Gallery() {
 
           {/* Flight training photos */}
           <div className="md-grid-1" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 14, marginTop: 36 }}>
-            <div className="rv d1" style={{ borderRadius: 9, overflow: 'hidden', border: '1px solid rgba(255,255,255,.04)' }}>
+            <div className="rv d1" style={{ borderRadius: 0, overflow: 'hidden', border: '1px solid rgba(255,255,255,.14)' }}>
               <Image
                 src={withBasePath("/images/ft-grp.jpg")}
                 alt="TATS cadets — Flight Training Serbia"
@@ -259,13 +252,13 @@ export default function Gallery() {
                 height={360}
                 style={{ width: '100%', height: 320, objectFit: 'cover', display: 'block' }}
               />
-              <div style={{ padding: '10px 16px 14px', background: 'rgba(10,14,20,.9)' }}>
-                <p style={{ fontSize: '.86rem', fontWeight: 600, marginBottom: 3 }}>Flight Training Serbia</p>
-                <p style={{ fontSize: '.78rem', color: 'rgba(255,255,255,.80)' }}>National Aviation Academy - Serbia</p>
+              <div style={{ padding: '10px 16px 14px', background: '#17191d' }}>
+                <p style={{ fontSize: '0.94rem', fontWeight: 600, marginBottom: 3 }}>Flight Training Serbia</p>
+                <p style={{ fontSize: '0.94rem', color: 'rgba(255,255,255,.80)' }}>National Aviation Academy - Serbia</p>
               </div>
             </div>
             <div className="rv d2" style={{ display: 'grid', gridTemplateColumns: '1fr', gap: 14 }}>
-              <div style={{ borderRadius: 9, overflow: 'hidden', border: '1px solid rgba(255,255,255,.04)' }}>
+              <div style={{ borderRadius: 0, overflow: 'hidden', border: '1px solid rgba(255,255,255,.14)' }}>
                 <Image
                   src={withBasePath("/images/serbia-grp.jpg")}
                   alt="TATS cadet group — international training"
@@ -273,11 +266,11 @@ export default function Gallery() {
                   height={200}
                   style={{ width: '100%', height: 152, objectFit: 'cover', display: 'block' }}
                 />
-                <div style={{ padding: '8px 12px 12px', background: 'rgba(10,14,20,.9)' }}>
-                  <p style={{ fontSize: '.78rem', color: 'rgba(255,255,255,.80)' }}>International training cohort</p>
+                <div style={{ padding: '8px 12px 12px', background: '#17191d' }}>
+                  <p style={{ fontSize: '0.94rem', color: 'rgba(255,255,255,.80)' }}>International training cohort</p>
                 </div>
               </div>
-              <div style={{ borderRadius: 9, overflow: 'hidden', border: '1px solid rgba(255,255,255,.04)' }}>
+              <div style={{ borderRadius: 0, overflow: 'hidden', border: '1px solid rgba(255,255,255,.14)' }}>
                 <Image
                   src={withBasePath("/images/serbia.jpg")}
                   alt="TATS cadets — flight training phase"
@@ -285,8 +278,8 @@ export default function Gallery() {
                   height={200}
                   style={{ width: '100%', height: 152, objectFit: 'cover', display: 'block' }}
                 />
-                <div style={{ padding: '8px 12px 12px', background: 'rgba(10,14,20,.9)' }}>
-                  <p style={{ fontSize: '.78rem', color: 'rgba(255,255,255,.80)' }}>Ready for the skies</p>
+                <div style={{ padding: '8px 12px 12px', background: '#17191d' }}>
+                  <p style={{ fontSize: '0.94rem', color: 'rgba(255,255,255,.80)' }}>Ready for the skies</p>
                 </div>
               </div>
             </div>
@@ -294,11 +287,11 @@ export default function Gallery() {
 
           <div className="rv" style={{ marginTop: 36 }}>
             <div style={{
-              background: 'rgba(56,189,248,.04)',
-              border: '1px solid rgba(56,189,248,.12)',
-              borderRadius: 9, padding: '16px 20px',
+              background: 'rgba(212,175,55,.04)',
+              border: '1px solid rgba(212,175,55,.12)',
+              borderRadius: 0, padding: '16px 20px',
               display: 'flex', alignItems: 'center', gap: 12,
-              fontSize: '.92rem', color: 'rgba(56,189,248,.7)',
+              fontSize: '1rem', color: 'rgba(212,175,55,.7)',
             }}>
               <span style={{ fontSize: '1.10rem', flexShrink: 0 }}>ℹ️</span>
               <span>Batch 1 cadets are currently flying at the National Aviation Academy, Vršac, Serbia — all cadets soloed in under 15 hours. Live flight training updates are shared via <strong style={{ color: 'var(--sky)' }}>Flight Logger</strong> — accessible to enrolled families.</span>
@@ -313,21 +306,20 @@ export default function Gallery() {
       <section className="page-section" style={{ paddingBottom: 80 }}>
         <div style={{ width: '100%', maxWidth: 1040, margin: '0 auto' }}>
           <div className="cta-banner rv">
-            <span style={{ fontSize: '2.40rem' }}>📸</span>
             <div style={{ flex: 1 }}>
-              <h3 style={{ fontFamily: 'var(--font-cormorant), Georgia, serif', fontSize: '1.50rem', fontWeight: 600, color: 'var(--gold)', marginBottom: 5 }}>
+              <h3 style={{ fontFamily: 'var(--font-display), sans-serif', fontSize: '1.23rem', fontWeight: 600, color: 'var(--gold)', marginBottom: 5 }}>
                 Want to See More?
               </h3>
-              <p style={{ fontSize: '.92rem', color: 'rgba(255,255,255,.70)', lineHeight: 1.7, maxWidth: 480 }}>
+              <p style={{ fontSize: '1rem', color: 'rgba(255,255,255,.70)', lineHeight: 1.7, maxWidth: 480 }}>
                 Join our Friday webinar to see the full journey.
               </p>
             </div>
             <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap' }}>
               <a href="https://webinar.theaviatortraining.com/#webinar-registration" target="_blank" rel="noopener noreferrer" className="btn-primary">
-                Book Webinar ↗
+                Book Webinar
               </a>
 <ApplyScreeningButton />
-              <Link href="/journey" className="btn-ghost">View Our Journey →</Link>
+              <Link href="/journey" className="btn-ghost">View Our Journey</Link>
             </div>
           </div>
         </div>

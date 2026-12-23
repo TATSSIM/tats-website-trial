@@ -17,9 +17,9 @@ const config: Config = {
         sky2: "#7dd3fc",
       },
       fontFamily: {
-        heading: ["var(--font-cormorant)", "Georgia", "serif"],
-        body: ["var(--font-space)", "system-ui", "sans-serif"],
-        mono: ["var(--font-share-mono)", "monospace"],
+        heading: ["var(--font-display)", "system-ui", "sans-serif"],
+        body: ["var(--font-body)", "system-ui", "sans-serif"],
+        mono: ["var(--font-body)", "sans-serif"],
       },
     },
   },

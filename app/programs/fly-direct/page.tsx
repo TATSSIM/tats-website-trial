@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import Image from 'next/image';
 import { ApplyScreeningButton } from '@/components/ScreeningModal';
 import { JourneyTimeline, FLY_DIRECT_PHASES } from '@/components/ScrollStory';
 import InnerPageLayout from '@/components/InnerPageLayout';
@@ -7,7 +8,7 @@ import { withBasePath } from '@/lib/basePath';
 import { breadcrumbSchema, courseSchema } from '@/lib/seo';
 
 export const metadata: Metadata = {
-  title: 'Fly Direct | For DGCA-Cleared Candidates | The Aviator Training School',
+  title: 'Fly Direct | For DGCA-Cleared Candidates',
   description: 'An Integrated ATPL pathway for candidates who have already cleared Meteorology, Navigation and Regulation. 100% of EASA ATPL theory in India, then flight training in Poland — 15 months to EASA CPL and Multi-Engine IR.',
   alternates: { canonical: '/programs/fly-direct' },
 };
@@ -33,13 +34,13 @@ export default function FlyDirect() {
       <div className="page-hero">
         <div>
           <span className="section-label">Integrated ATPL Pathway</span>
-          <h1 className="section-title" style={{ fontSize: 'clamp(2.2rem, 4.5vw, 4rem)', fontWeight: 300 }}>
+          <h1 className="section-title">
             Fly Direct<br />
             <strong>CPL Program – EASA</strong>
           </h1>
           <div style={{ marginTop: 20 }}>
             <a href={withBasePath('/brochures/Fly-Direct-Brochure.pdf')} download className="btn-ghost btn-brochure">
-              Download Brochure (PDF) ↓
+              Download Brochure (PDF)
             </a>
           </div>
         </div>
@@ -55,7 +56,7 @@ export default function FlyDirect() {
               { n: '21', suf: '', label: 'Jet Orientation (A320)' },
             ].map(s => (
               <div key={s.label} className="stat-item">
-                <span className="stat-number"><span data-count={s.n}>0</span>{s.suf}</span>
+                <span className="stat-number">{s.n}{s.suf}</span>
                 <span className="stat-label">{s.label}</span>
               </div>
             ))}
@@ -64,18 +65,10 @@ export default function FlyDirect() {
       </div>
 
       {/* Photo banner */}
-      <div className="rv" style={{ padding: '0 5.5% 56px', position: 'relative', zIndex: 10 }}>
-        <div style={{
-          maxWidth: 1040, margin: '0 auto', borderRadius: 11, overflow: 'hidden',
-          backgroundImage: `url(${withBasePath('/images/batch2-dispatch.jpg')})`,
-          backgroundSize: 'cover', backgroundPosition: 'center', height: 340,
-          display: 'flex', alignItems: 'flex-end', border: '1px solid rgba(255,255,255,.045)',
-        }}>
-          <div style={{ padding: '18px 24px', background: 'linear-gradient(to top, rgba(0,0,0,.75), transparent)', width: '100%' }}>
-            <p style={{ fontSize: '.86rem', color: 'rgba(255,255,255,.75)' }}>A Fly Direct cohort, ready to depart for Poland</p>
-          </div>
-        </div>
-      </div>
+      <figure className="photo-banner rv">
+        <div><Image src="/images/batch2-dispatch.jpg" alt="" fill sizes="(max-width: 1100px) 100vw, 1040px" /></div>
+        <figcaption>A Fly Direct cohort, ready to depart for Poland</figcaption>
+      </figure>
 
       <section className="page-section" style={{ minHeight: 'auto', paddingTop: 0 }}>
         <div className="md-grid-1" style={{ width: '100%', maxWidth: 1040, margin: '0 auto', display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 56 }}>
@@ -88,13 +81,13 @@ export default function FlyDirect() {
             <p className="section-body rv d3">
               After screening: 2–3 weeks of pre-training (Principles of Flight, 20 hrs Cessna 172 simulator), then Poland.
             </p>
-            <p className="section-body rv d4" style={{ fontSize: '.92rem', color: 'rgba(255,255,255,.80)' }}>
+            <p className="section-body rv d4" style={{ fontSize: '1rem', color: 'rgba(255,255,255,.80)' }}>
               Not cleared Navigation? A good screening may earn you Navigation and RTR training as an add-on.
             </p>
           </div>
           <div className="rv d2">
             <div className="glass-panel" style={{ padding: '28px 24px' }}>
-              <h3 style={{ fontFamily: 'var(--font-cormorant), Georgia, serif', fontSize: '1.20rem', fontWeight: 600, marginBottom: 16, color: 'var(--gold)' }}>
+              <h3 style={{ fontFamily: 'var(--font-display), sans-serif', fontSize: '1.04rem', fontWeight: 600, marginBottom: 16, color: 'var(--gold)' }}>
                 Programme Pathway
               </h3>
               {[
@@ -105,11 +98,11 @@ export default function FlyDirect() {
                 { step: '05', title: 'EASA ATPL Theory in India', desc: 'All 960 hours in India while your visa is processed.' },
                 { step: '06', title: 'Flight Training in Poland', desc: 'Goldwings, Warsaw & Kraków. 204 flight hrs + 41 simulator hrs.' },
               ].map(s => (
-                <div key={s.step} style={{ display: 'flex', gap: 12, padding: '10px 0', borderBottom: '1px solid rgba(255,255,255,.04)' }}>
-                  <span style={{ fontFamily: 'var(--font-share-mono), monospace', fontSize: '.72rem', color: 'var(--gold)', opacity: .5, flexShrink: 0, marginTop: 2 }}>{s.step}</span>
+                <div key={s.step} style={{ display: 'flex', gap: 12, padding: '10px 0', borderBottom: '1px solid rgba(255,255,255,.14)' }}>
+                  <span style={{ fontFamily: 'var(--font-body), sans-serif', fontSize: '0.94rem', color: 'var(--gold)', opacity: .5, flexShrink: 0, marginTop: 2 }}>{s.step}</span>
                   <div>
-                    <div style={{ fontSize: '.92rem', fontWeight: 600, marginBottom: 2 }}>{s.title}</div>
-                    <div style={{ fontSize: '.86rem', color: 'rgba(255,255,255,.80)' }}>{s.desc}</div>
+                    <div style={{ fontSize: '1rem', fontWeight: 600, marginBottom: 2 }}>{s.title}</div>
+                    <div style={{ fontSize: '0.94rem', color: 'rgba(255,255,255,.80)' }}>{s.desc}</div>
                   </div>
                 </div>
               ))}
@@ -125,19 +118,17 @@ export default function FlyDirect() {
         <div style={{ width: '100%', maxWidth: 1040, margin: '0 auto' }}>
           <span className="section-label rv">EASA Training From India</span>
           <h2 className="section-title rv d1" style={{ marginBottom: 24 }}>Approved by the<br /><strong>Polish Civil Aviation Authority.</strong></h2>
-          <div className="diff-grid">
+          <div className="facts">
             {[
               { title: 'Special Approval', desc: 'For EASA classes in India, taken by Polish instructors.' },
               { title: 'TATS Oversight', desc: 'TATS instructors oversee the whole training.' },
               { title: '100% From India', desc: 'Finish all the theory here, then go to Poland to fly.' },
               { title: 'Flying With Goldwings', desc: 'Designed with our partner school: a championship record in aerobatic and precision flying, and 17+ years of training airline-ready pilots.' },
-            ].map((item, i) => (
-              <div key={item.title} className={`diff-card rv d${i + 1}`}>
-                <div className="diff-card-inner">
-                <h3 style={{ fontSize: '.95rem', fontWeight: 600, marginBottom: 6 }}>{item.title}</h3>
-                <p style={{ fontSize: '.96rem', color: 'rgba(255,255,255,.70)', lineHeight: 1.6 }}>{item.desc}</p>
-                </div>
-              </div>
+            ].map(item => (
+              <article key={item.title} className="rv">
+                <h3>{item.title}</h3>
+                <p>{item.desc}</p>
+              </article>
             ))}
           </div>
         </div>
@@ -149,7 +140,7 @@ export default function FlyDirect() {
         <div style={{ width: '100%', maxWidth: 1040, margin: '0 auto' }}>
           <span className="section-label rv">On Completion</span>
           <h2 className="section-title rv d1" style={{ marginBottom: 24 }}>What You Leave<br /><strong>Poland With.</strong></h2>
-          <div className="diff-grid">
+          <div className="facts">
             {[
               { title: 'EASA CPL + Multi-Engine IR', desc: 'Commercial Pilot Licence with Multi-Engine Instrument Rating.' },
               { title: 'A-UPRT', desc: 'Airplane Upset Prevention & Recovery Training.' },
@@ -159,11 +150,11 @@ export default function FlyDirect() {
               { title: 'LOFT', desc: 'Line Oriented Flight Training. Terms and conditions may apply at the signing of the Flight Training Agreement.' },
               { title: 'ELP & CAA Exams', desc: 'English Language Proficiency and CAA examinations cleared as part of the programme.' },
               { title: 'DGCA India Support', desc: 'Logbook alignment and documentation support for your DGCA India licence application on return.' },
-            ].map((item, i) => (
-              <div key={item.title} className={`diff-card rv d${(i % 4) + 1}`}>
-                <h3 style={{ fontSize: '.96rem', fontWeight: 600, marginBottom: 5 }}>{item.title}</h3>
-                <p style={{ fontSize: '.86rem', color: 'rgba(255,255,255,.80)', lineHeight: 1.6 }}>{item.desc}</p>
-              </div>
+            ].map(item => (
+              <article key={item.title} className="rv">
+                <h3>{item.title}</h3>
+                <p>{item.desc}</p>
+              </article>
             ))}
           </div>
         </div>
@@ -180,17 +171,16 @@ export default function FlyDirect() {
       <section className="page-section" style={{ minHeight: 'auto', paddingBottom: 80 }}>
         <div style={{ width: '100%', maxWidth: 1040, margin: '0 auto' }}>
           <div className="cta-banner rv">
-            <span style={{ fontSize: '2.40rem' }}>⚡</span>
             <div style={{ flex: 1 }}>
-              <h3 style={{ fontFamily: 'var(--font-cormorant), Georgia, serif', fontSize: '1.50rem', fontWeight: 600, color: 'var(--gold)', marginBottom: 5 }}>
+              <h3 style={{ fontFamily: 'var(--font-display), sans-serif', fontSize: '1.23rem', fontWeight: 600, color: 'var(--gold)', marginBottom: 5 }}>
                 Ready to Fly Direct?
               </h3>
-              <p style={{ fontSize: '.92rem', color: 'rgba(255,255,255,.70)', lineHeight: 1.7 }}>
+              <p style={{ fontSize: '1rem', color: 'rgba(255,255,255,.70)', lineHeight: 1.7 }}>
                 Join the Friday webinar with your DGCA clearance details.
               </p>
             </div>
             <a href="https://webinar.theaviatortraining.com/#webinar-registration" target="_blank" rel="noopener noreferrer" className="btn-primary">
-              Book Webinar ↗
+              Book Webinar
             </a>
 <ApplyScreeningButton course="flydirect" />
           </div>

@@ -5,7 +5,7 @@ import JsonLd from '@/components/JsonLd';
 import { breadcrumbSchema } from '@/lib/seo';
 
 export const metadata: Metadata = {
-  title: 'Blog | The Aviator Training School',
+  title: 'Blog',
   description: 'Insights on commercial pilot training, DGCA examinations, EASA pathways, and life at The Aviator Training School in Trivandrum.',
   alternates: { canonical: '/blog' },
 };

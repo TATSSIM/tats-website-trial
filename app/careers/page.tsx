@@ -5,7 +5,7 @@ import JsonLd from '@/components/JsonLd';
 import { breadcrumbSchema } from '@/lib/seo';
 
 export const metadata: Metadata = {
-  title: 'Careers | The Aviator Training School',
+  title: 'Careers',
   description: 'Join The Aviator Training School. Current opening: Ground School Pilot Training Instructor, Trivandrum, Kerala.',
   alternates: { canonical: '/careers' },
 };
@@ -39,11 +39,11 @@ export default function Careers() {
       <div className="page-hero">
         <div>
           <span className="section-label">Join The Team</span>
-          <h1 className="section-title" style={{ fontSize: 'clamp(2.2rem, 4.5vw, 4rem)', fontWeight: 300 }}>
+          <h1 className="section-title">
             Shape the Next<br />
             <strong>Generation of Aviators.</strong>
           </h1>
-          <p style={{ fontSize: '.96rem', color: 'rgba(255,255,255,.70)', marginTop: 8, maxWidth: 460 }}>
+          <p style={{ fontSize: '1.04rem', color: 'rgba(255,255,255,.70)', marginTop: 8, maxWidth: 460 }}>
             Current openings at The Aviator Training School, Trivandrum.
           </p>
         </div>
@@ -58,27 +58,27 @@ export default function Careers() {
           </p>
 
           <div className="rv d3" style={{ marginTop: 32 }}>
-            <h3 style={{ fontFamily: 'var(--font-cormorant), Georgia, serif', fontSize: '1.20rem', fontWeight: 600, color: 'var(--gold)', marginBottom: 16 }}>
+            <h3 style={{ fontFamily: 'var(--font-display), sans-serif', fontSize: '1.04rem', fontWeight: 600, color: 'var(--gold)', marginBottom: 16 }}>
               Key Responsibilities
             </h3>
             <div style={{ display: 'flex', flexDirection: 'column', gap: 0 }}>
               {RESPONSIBILITIES.map((r, i) => (
-                <div key={r.title} style={{ padding: '16px 0', borderBottom: i < RESPONSIBILITIES.length - 1 ? '1px solid rgba(255,255,255,.05)' : 'none' }}>
-                  <div style={{ fontSize: '.96rem', fontWeight: 600, marginBottom: 4, color: 'rgba(255,255,255,.85)' }}>{r.title}</div>
-                  <div style={{ fontSize: '.92rem', color: 'rgba(255,255,255,.70)', lineHeight: 1.7 }}>{r.desc}</div>
+                <div key={r.title} style={{ padding: '16px 0', borderBottom: i < RESPONSIBILITIES.length - 1 ? '1px solid rgba(255,255,255,.14)' : 'none' }}>
+                  <div style={{ fontSize: '1.04rem', fontWeight: 600, marginBottom: 4, color: 'rgba(255,255,255,.85)' }}>{r.title}</div>
+                  <div style={{ fontSize: '1rem', color: 'rgba(255,255,255,.70)', lineHeight: 1.7 }}>{r.desc}</div>
                 </div>
               ))}
             </div>
           </div>
 
           <div className="rv d4" style={{ marginTop: 36 }}>
-            <h3 style={{ fontFamily: 'var(--font-cormorant), Georgia, serif', fontSize: '1.20rem', fontWeight: 600, color: 'var(--gold)', marginBottom: 16 }}>
+            <h3 style={{ fontFamily: 'var(--font-display), sans-serif', fontSize: '1.04rem', fontWeight: 600, color: 'var(--gold)', marginBottom: 16 }}>
               Qualifications &amp; Skills
             </h3>
             <ul style={{ listStyle: 'none', display: 'flex', flexDirection: 'column', gap: 10 }}>
               {QUALIFICATIONS.map(q => (
-                <li key={q} style={{ fontSize: '.92rem', color: 'rgba(255,255,255,.80)', display: 'flex', gap: 10, alignItems: 'flex-start' }}>
-                  <span style={{ color: 'var(--gold)', flexShrink: 0, marginTop: 1, fontSize: '.86rem' }}>—</span>{q}
+                <li key={q} style={{ fontSize: '1rem', color: 'rgba(255,255,255,.80)', display: 'flex', gap: 10, alignItems: 'flex-start' }}>
+                  <span style={{ color: 'var(--gold)', flexShrink: 0, marginTop: 1, fontSize: '0.94rem' }}>—</span>{q}
                 </li>
               ))}
             </ul>
@@ -93,15 +93,15 @@ export default function Careers() {
           <div className="cta-banner rv">
             <span style={{ color: 'var(--gold)' }}><Plane size={38} strokeWidth={1.25} /></span>
             <div style={{ flex: 1 }}>
-              <h3 style={{ fontFamily: 'var(--font-cormorant), Georgia, serif', fontSize: '1.50rem', fontWeight: 600, color: 'var(--gold)', marginBottom: 5 }}>
+              <h3 style={{ fontFamily: 'var(--font-display), sans-serif', fontSize: '1.23rem', fontWeight: 600, color: 'var(--gold)', marginBottom: 5 }}>
                 Apply Now
               </h3>
-              <p style={{ fontSize: '.92rem', color: 'rgba(255,255,255,.70)', lineHeight: 1.7, maxWidth: 480 }}>
+              <p style={{ fontSize: '1rem', color: 'rgba(255,255,255,.70)', lineHeight: 1.7, maxWidth: 480 }}>
                 Join us in shaping the future of aviation. Send your CV and cover letter to our team.
               </p>
             </div>
             <a href="mailto:info@theaviatortraining.com?subject=Application%3A%20Ground%20School%20Pilot%20Training%20Instructor" className="btn-primary">
-              Apply via Email ↗
+              Apply via Email
             </a>
           </div>
         </div>

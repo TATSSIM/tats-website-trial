@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { ApplyScreeningButton } from '@/components/ScreeningModal';
 import Link from 'next/link';
+import Image from 'next/image';
 import { JourneyTimeline, AC48_PHASES } from '@/components/ScrollStory';
 import InnerPageLayout from '@/components/InnerPageLayout';
 import { Plane } from 'lucide-react';
@@ -9,7 +10,7 @@ import JsonLd from '@/components/JsonLd';
 import { breadcrumbSchema, courseSchema } from '@/lib/seo';
 
 export const metadata: Metadata = {
-  title: 'AC 48 | PPL Training Pathway in Serbia | The Aviator Training School',
+  title: 'AC 48 | PPL Training Pathway in Serbia',
   description: 'AC 48 is a Private Pilot Licence pathway in Serbia, built for working professionals in the Middle East — your first step towards a Commercial Pilot Licence.',
   alternates: { canonical: '/programs/ac-48' },
 };
@@ -47,11 +48,11 @@ export default function AC48() {
       <div className="page-hero">
         <div>
           <span className="section-label">PPL Pathway for Working Professionals</span>
-          <h1 className="section-title" style={{ fontSize: 'clamp(2.2rem, 4.5vw, 4rem)', fontWeight: 300 }}>
+          <h1 className="section-title">
             AC 48<br />
             <strong>PPL Training in Serbia.</strong>
           </h1>
-          <p style={{ fontSize: '.96rem', color: 'rgba(255,255,255,.80)', marginTop: 8, maxWidth: 520, lineHeight: 1.8 }}>
+          <p style={{ fontSize: '1.04rem', color: 'rgba(255,255,255,.80)', marginTop: 8, maxWidth: 520, lineHeight: 1.8 }}>
             For working professionals in the Middle East. Your first step towards a CPL.
           </p>
         </div>
@@ -67,7 +68,7 @@ export default function AC48() {
               { n: '3', suf: ' steps', label: 'CAD Exam to Final Checks' },
             ].map(s => (
               <div key={s.label} className="stat-item">
-                <span className="stat-number"><span data-count={s.n}>0</span>{s.suf}</span>
+                <span className="stat-number">{s.n}{s.suf}</span>
                 <span className="stat-label">{s.label}</span>
               </div>
             ))}
@@ -76,18 +77,10 @@ export default function AC48() {
       </div>
 
       {/* Photo banner */}
-      <div className="rv" style={{ padding: '0 5.5% 56px', position: 'relative', zIndex: 10 }}>
-        <div style={{
-          maxWidth: 1040, margin: '0 auto', borderRadius: 11, overflow: 'hidden',
-          backgroundImage: `url(${withBasePath('/images/serbia-grp.jpg')})`,
-          backgroundSize: 'cover', backgroundPosition: 'center', height: 340,
-          display: 'flex', alignItems: 'flex-end', border: '1px solid rgba(255,255,255,.045)',
-        }}>
-          <div style={{ padding: '18px 24px', background: 'linear-gradient(to top, rgba(0,0,0,.75), transparent)', width: '100%' }}>
-            <p style={{ fontSize: '.86rem', color: 'rgba(255,255,255,.75)' }}>AC 48 cadets on the flight line in Serbia</p>
-          </div>
-        </div>
-      </div>
+      <figure className="photo-banner rv">
+        <div><Image src="/images/serbia-grp.jpg" alt="" fill sizes="(max-width: 1100px) 100vw, 1040px" /></div>
+        <figcaption>AC 48 cadets on the flight line in Serbia</figcaption>
+      </figure>
 
       <section className="page-section" style={{ minHeight: 'auto', paddingTop: 0 }}>
         <div className="md-grid-1" style={{ width: '100%', maxWidth: 1040, margin: '0 auto', display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 56 }}>
@@ -103,18 +96,18 @@ export default function AC48() {
           </div>
           <div className="rv d2">
             <div className="glass-panel" style={{ padding: '28px 24px' }}>
-              <h3 style={{ fontFamily: 'var(--font-cormorant), Georgia, serif', fontSize: '1.20rem', fontWeight: 600, marginBottom: 16, color: 'var(--gold)' }}>
+              <h3 style={{ fontFamily: 'var(--font-display), sans-serif', fontSize: '1.04rem', fontWeight: 600, marginBottom: 16, color: 'var(--gold)' }}>
                 Minimum Requirements
               </h3>
               {[
                 { step: '01', title: 'Academic Qualification', desc: 'Plus Two (12th) certificate with Maths & Physics.' },
                 { step: '02', title: 'Medical Fitness', desc: 'A Class 2 EASA Medical.' },
               ].map(s => (
-                <div key={s.step} style={{ display: 'flex', gap: 12, padding: '10px 0', borderBottom: '1px solid rgba(255,255,255,.04)' }}>
-                  <span style={{ fontFamily: 'var(--font-share-mono), monospace', fontSize: '.72rem', color: 'var(--gold)', opacity: .5, flexShrink: 0, marginTop: 2 }}>{s.step}</span>
+                <div key={s.step} style={{ display: 'flex', gap: 12, padding: '10px 0', borderBottom: '1px solid rgba(255,255,255,.14)' }}>
+                  <span style={{ fontFamily: 'var(--font-body), sans-serif', fontSize: '0.94rem', color: 'var(--gold)', opacity: .5, flexShrink: 0, marginTop: 2 }}>{s.step}</span>
                   <div>
-                    <div style={{ fontSize: '.92rem', fontWeight: 600, marginBottom: 2 }}>{s.title}</div>
-                    <div style={{ fontSize: '.86rem', color: 'rgba(255,255,255,.80)' }}>{s.desc}</div>
+                    <div style={{ fontSize: '1rem', fontWeight: 600, marginBottom: 2 }}>{s.title}</div>
+                    <div style={{ fontSize: '0.94rem', color: 'rgba(255,255,255,.80)' }}>{s.desc}</div>
                   </div>
                 </div>
               ))}
@@ -131,24 +124,24 @@ export default function AC48() {
           <h2 className="section-title rv d1" style={{ marginBottom: 24 }}>Ground &amp; Simulator<br /><strong>Preparation.</strong></h2>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: 16 }}>
             <div className="glass-panel rv d1" style={{ padding: '26px 24px' }}>
-              <div style={{ fontFamily: 'var(--font-share-mono), monospace', fontSize: '.72rem', color: 'var(--gold)', opacity: .6, marginBottom: 8 }}>MODULE 1</div>
-              <h3 style={{ fontFamily: 'var(--font-cormorant), Georgia, serif', fontSize: '1.20rem', fontWeight: 600, marginBottom: 6 }}>Evionica Online Training</h3>
-              <p style={{ fontSize: '.92rem', color: 'rgba(255,255,255,.80)', lineHeight: 1.7, marginBottom: 14 }}>
+              <div style={{ fontFamily: 'var(--font-body), sans-serif', fontSize: '0.94rem', color: 'var(--gold)', opacity: .6, marginBottom: 8 }}>MODULE 1</div>
+              <h3 style={{ fontFamily: 'var(--font-display), sans-serif', fontSize: '1.04rem', fontWeight: 600, marginBottom: 6 }}>Evionica Online Training</h3>
+              <p style={{ fontSize: '1rem', color: 'rgba(255,255,255,.80)', lineHeight: 1.7, marginBottom: 14 }}>
                 Nine subjects, self-study with doubt clearing.
               </p>
               <ul style={{ listStyle: 'none', display: 'flex', flexDirection: 'column', gap: 6 }}>
                 {SUBJECTS.map((s, i) => (
-                  <li key={s} style={{ fontSize: '.92rem', color: 'rgba(255,255,255,.80)', display: 'flex', gap: 10 }}>
-                    <span style={{ fontFamily: 'var(--font-share-mono), monospace', fontSize: '.72rem', color: 'var(--gold)', opacity: .5, marginTop: 2 }}>{String(i + 1).padStart(2, '0')}</span>
+                  <li key={s} style={{ fontSize: '1rem', color: 'rgba(255,255,255,.80)', display: 'flex', gap: 10 }}>
+                    <span style={{ fontFamily: 'var(--font-body), sans-serif', fontSize: '0.94rem', color: 'var(--gold)', opacity: .5, marginTop: 2 }}>{String(i + 1).padStart(2, '0')}</span>
                     {s}
                   </li>
                 ))}
               </ul>
             </div>
             <div className="glass-panel rv d2" style={{ padding: '26px 24px' }}>
-              <div style={{ fontFamily: 'var(--font-share-mono), monospace', fontSize: '.72rem', color: 'var(--gold)', opacity: .6, marginBottom: 8 }}>MODULE 2</div>
-              <h3 style={{ fontFamily: 'var(--font-cormorant), Georgia, serif', fontSize: '1.20rem', fontWeight: 600, marginBottom: 6 }}>Simulator Training</h3>
-              <p style={{ fontSize: '.92rem', color: 'rgba(255,255,255,.80)', lineHeight: 1.7 }}>
+              <div style={{ fontFamily: 'var(--font-body), sans-serif', fontSize: '0.94rem', color: 'var(--gold)', opacity: .6, marginBottom: 8 }}>MODULE 2</div>
+              <h3 style={{ fontFamily: 'var(--font-display), sans-serif', fontSize: '1.04rem', fontWeight: 600, marginBottom: 6 }}>Simulator Training</h3>
+              <p style={{ fontSize: '1rem', color: 'rgba(255,255,255,.80)', lineHeight: 1.7 }}>
                 10 hours, included, done before flight training.
               </p>
             </div>
@@ -169,16 +162,16 @@ export default function AC48() {
           <div className="cta-banner rv">
             <span style={{ flexShrink: 0, color: 'var(--gold)' }}><Plane size={38} strokeWidth={1.25} /></span>
             <div style={{ flex: 1 }}>
-              <h3 style={{ fontFamily: 'var(--font-cormorant), Georgia, serif', fontSize: '1.50rem', fontWeight: 600, color: 'var(--gold)', marginBottom: 5 }}>
+              <h3 style={{ fontFamily: 'var(--font-display), sans-serif', fontSize: '1.23rem', fontWeight: 600, color: 'var(--gold)', marginBottom: 5 }}>
                 Ready to Enrol in AC 48?
               </h3>
-              <p style={{ fontSize: '.92rem', color: 'rgba(255,255,255,.70)', lineHeight: 1.7, maxWidth: 520 }}>
+              <p style={{ fontSize: '1rem', color: 'rgba(255,255,255,.70)', lineHeight: 1.7, maxWidth: 520 }}>
                 Fill in the Registration Document. Call us Monday to Saturday, 9:30 AM to 5:30 PM IST, or join the Friday webinar.
               </p>
             </div>
             <div style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
               <a href="https://webinar.theaviatortraining.com/#webinar-registration" target="_blank" rel="noopener noreferrer" className="btn-primary">
-                Book Webinar ↗
+                Book Webinar
               </a>
 <ApplyScreeningButton course="ac48" />
               <Link href="/contact" className="btn-ghost" style={{ textAlign: 'center' }}>

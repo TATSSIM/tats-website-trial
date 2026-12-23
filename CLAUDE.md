@@ -10,10 +10,15 @@ Next.js static export (`output: 'export'`). Open only the file you need.
 | Programme pages | `app/programs/{atpl-integrated,fly-direct,ac-48}/page.tsx`, list in `app/programs/page.tsx` |
 | Other pages | `app/{about,why-tats,flight-partners,journey,gallery,careers,contact}/page.tsx`, `app/blog/BlogContent.tsx` |
 | Menu / footer | `components/Nav.tsx` / `components/Footer.tsx` |
-| Styles (one file) | `app/globals.css` |
+| Styles (one file) | `app/globals.css`: the section "A FLYING DAY" onwards is the current look |
+| Background footage per section / page | `components/SectionBackdrop.tsx`, page list in `components/InnerPageLayout.tsx` |
+| Phone bar with Apply and WhatsApp, scroll reveal | `components/PageClient.tsx` |
+| Photos | put the JPG in `public/images`, run `python scripts/optimize-images.py`, use `next/image` (WebP copies are served by `lib/imageLoader.ts`) |
 
 ## Rules
-- Content requests mean words only: keep the design, animations and images as they are.
+- Home runs like a flying day: night runway, first light, daylight, golden hour, dusk, night. Keep that order.
+- Requests about words change words only. Design changes need the user to ask for them.
+- Square corners, natural photo colour, sentence case, no emoji icons, no count-up numbers. Each photo once on the home page.
 - No course prices on the website. No TAPP 50.
 - Partners are partners; never describe TATS as an agent.
 - Claims (hours, months, approvals) must match the brochures.

@@ -8,7 +8,7 @@ import JsonLd from '@/components/JsonLd';
 import { breadcrumbSchema } from '@/lib/seo';
 
 export const metadata: Metadata = {
-  title: 'Journey | Milestones | The Aviator Training School',
+  title: 'Journey | Milestones',
   description: 'The TATS journey since November 2023 — milestones, batch status, and student life at The Aviator Training School, Trivandrum.',
   alternates: { canonical: '/journey' },
 };
@@ -37,11 +37,11 @@ export default function Journey() {
       <div className="page-hero">
         <div>
           <span className="section-label">Our Journey</span>
-          <h1 className="section-title" style={{ fontSize: 'clamp(2.2rem, 4.5vw, 4rem)', fontWeight: 300 }}>
+          <h1 className="section-title">
             From Trivandrum<br />
             <strong>To The Skies Over Europe.</strong>
           </h1>
-          <p style={{ fontSize: '.96rem', color: 'rgba(255,255,255,.70)', marginTop: 8, maxWidth: 460 }}>
+          <p style={{ fontSize: '1.04rem', color: 'rgba(255,255,255,.70)', marginTop: 8, maxWidth: 460 }}>
             Every milestone since November 2023 — and the people who lived it.
           </p>
         </div>
@@ -61,47 +61,43 @@ export default function Journey() {
                 status: 'Flying in Vršac, Serbia',
                 statusColor: 'rgba(0,220,80,.8)',
                 desc: 'Batch 1 is in flight training at Vršac, Serbia. All soloed in under 15 hours.',
-                icon: '✈️',
               },
               {
                 batch: 'Batch 2',
                 status: 'Deploying — June 2026',
                 statusColor: 'var(--sky)',
                 desc: 'Batch 2’s flight training is at Goldwings Flight Academy, Poland (Warsaw & Kraków).',
-                icon: '🛫',
               },
             ].map((b, i) => (
-              <div key={b.batch} className={`diff-card tilt-card rv d${i + 1}`}>
+              <div key={b.batch} className={`batch-card rv d${i + 1}`}>
                 <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: 12 }}>
-                  <span style={{ fontSize: '2rem' }}>{b.icon}</span>
                   <span style={{
-                    fontSize: '.72rem', fontWeight: 700, letterSpacing: '1.5px', textTransform: 'uppercase',
-                    padding: '3px 8px', borderRadius: 3,
+                    fontSize: '0.94rem', fontWeight: 700,
+                    padding: '3px 8px', borderRadius: 0,
                     background: 'rgba(0,0,0,.3)', color: b.statusColor,
-                    border: `1px solid ${b.statusColor}33`,
                   }}>
                     {b.status}
                   </span>
                 </div>
-                <h3 style={{ fontFamily: 'var(--font-cormorant), Georgia, serif', fontSize: '1.30rem', fontWeight: 600, marginBottom: 8 }}>
+                <h3 style={{ fontFamily: 'var(--font-display), sans-serif', fontSize: '1.07rem', fontWeight: 600, marginBottom: 8 }}>
                   {b.batch}
                 </h3>
-                <p style={{ fontSize: '.92rem', color: 'rgba(255,255,255,.80)', lineHeight: 1.7 }}>{b.desc}</p>
+                <p style={{ fontSize: '1rem', color: 'rgba(255,255,255,.80)', lineHeight: 1.7 }}>{b.desc}</p>
               </div>
             ))}
           </div>
 
           {/* Solo flight videos */}
           <div className="rv d3" style={{ marginTop: 40 }}>
-            <h3 style={{ fontFamily: 'var(--font-cormorant), Georgia, serif', fontSize: '1.15rem', fontWeight: 600, marginBottom: 4, color: 'var(--gold)' }}>
+            <h3 style={{ fontFamily: 'var(--font-display), sans-serif', fontSize: '1.04rem', fontWeight: 600, marginBottom: 4, color: 'var(--gold)' }}>
               Batch 1 — Solo Flight
             </h3>
-            <p style={{ fontSize: '.92rem', color: 'rgba(255,255,255,.70)', marginBottom: 20, maxWidth: 520 }}>
+            <p style={{ fontSize: '1rem', color: 'rgba(255,255,255,.70)', marginBottom: 20, maxWidth: 520 }}>
               Real footage from Batch 1 cadets&apos; solo flights at Vršac, Serbia.
             </p>
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: 16 }}>
               {['/videos/solo-flight-1.mp4', '/videos/solo-flight-2.mp4'].map((src, i) => (
-                <div key={src} style={{ borderRadius: 11, overflow: 'hidden', border: '1px solid rgba(255,255,255,.06)', background: '#000' }}>
+                <div key={src} style={{ borderRadius: 0, overflow: 'hidden', border: '1px solid rgba(255,255,255,.14)', background: '#000' }}>
                   {/* eslint-disable-next-line jsx-a11y/media-has-caption */}
                   <video
                     controls
@@ -134,11 +130,11 @@ export default function Journey() {
                   width: 14, height: 14, borderRadius: '50%',
                   background: 'var(--bg)', border: '2px solid var(--gold)',
                 }} />
-                <div style={{ fontSize: '.72rem', fontFamily: 'var(--font-share-mono), monospace', color: 'rgba(212,175,55,.5)', letterSpacing: '2px', textTransform: 'uppercase', marginBottom: 4 }}>
+                <div style={{ fontSize: '0.94rem', fontFamily: 'var(--font-body), sans-serif', color: 'rgba(212,175,55,.5)', marginBottom: 4 }}>
                   {m.date}
                 </div>
-                <h3 style={{ fontSize: '.96rem', fontWeight: 600, marginBottom: 4 }}>{m.event}</h3>
-                <p style={{ fontSize: '.92rem', color: 'rgba(255,255,255,.70)', lineHeight: 1.65 }}>{m.desc}</p>
+                <h3 style={{ fontSize: '1.04rem', fontWeight: 600, marginBottom: 4 }}>{m.event}</h3>
+                <p style={{ fontSize: '1rem', color: 'rgba(255,255,255,.70)', lineHeight: 1.65 }}>{m.desc}</p>
               </div>
             ))}
           </div>
@@ -158,7 +154,7 @@ export default function Journey() {
 
           <div className="md-grid-2" style={{ display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: 12, marginTop: 32 }}>
             {studentLifePhotos.map((photo, i) => (
-              <div key={photo.src} className={`rv d${i + 1}`} style={{ borderRadius: 9, overflow: 'hidden', border: '1px solid rgba(255,255,255,.04)' }}>
+              <div key={photo.src} className={`rv d${i + 1}`} style={{ borderRadius: 0, overflow: 'hidden', border: '1px solid rgba(255,255,255,.14)' }}>
                 <Image
                   src={withBasePath(photo.src)}
                   alt={photo.caption}
@@ -166,15 +162,15 @@ export default function Journey() {
                   height={220}
                   style={{ width: '100%', height: 180, objectFit: 'cover', display: 'block' }}
                 />
-                <div style={{ padding: '8px 10px', background: 'rgba(10,14,20,.85)' }}>
-                  <p style={{ fontSize: '.72rem', color: 'rgba(255,255,255,.80)', letterSpacing: '.5px' }}>{photo.caption}</p>
+                <div style={{ padding: '8px 10px', background: '#17191d' }}>
+                  <p style={{ fontSize: '0.94rem', color: 'rgba(255,255,255,.80)', }}>{photo.caption}</p>
                 </div>
               </div>
             ))}
           </div>
 
           <div className="rv d5" style={{ marginTop: 28 }}>
-            <Link href="/gallery" className="btn-ghost">View Full Gallery →</Link>
+            <Link href="/gallery" className="btn-ghost">View Full Gallery</Link>
           </div>
         </div>
       </section>
@@ -184,17 +180,16 @@ export default function Journey() {
       <section className="page-section" style={{ minHeight: 'auto', paddingBottom: 80 }}>
         <div style={{ width: '100%', maxWidth: 1040, margin: '0 auto' }}>
           <div className="cta-banner rv">
-            <span style={{ fontSize: '2.40rem' }}>✈️</span>
             <div style={{ flex: 1 }}>
-              <h3 style={{ fontFamily: 'var(--font-cormorant), Georgia, serif', fontSize: '1.50rem', fontWeight: 600, color: 'var(--gold)', marginBottom: 5 }}>
+              <h3 style={{ fontFamily: 'var(--font-display), sans-serif', fontSize: '1.23rem', fontWeight: 600, color: 'var(--gold)', marginBottom: 5 }}>
                 See the Journey in Person
               </h3>
-              <p style={{ fontSize: '.92rem', color: 'rgba(255,255,255,.70)', lineHeight: 1.7, maxWidth: 480 }}>
+              <p style={{ fontSize: '1rem', color: 'rgba(255,255,255,.70)', lineHeight: 1.7, maxWidth: 480 }}>
                 DGCA mark sheets are open to view at our campus.
               </p>
             </div>
             <a href="https://webinar.theaviatortraining.com/#webinar-registration" target="_blank" rel="noopener noreferrer" className="btn-primary">
-              Book Free Webinar ↗
+              Book Free Webinar
             </a>
 <ApplyScreeningButton />
           </div>

@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
-import { withBasePath } from '@/lib/basePath';
+import Image from 'next/image';
 
 const clamp = (n: number, a = 0, b = 1) => Math.min(b, Math.max(a, n));
 const reduced = () =>
@@ -22,78 +22,32 @@ function onScrollFrame(fn: () => void) {
   };
 }
 
-/* ── Word-by-word reveal, scrubbed by scroll ── */
-export function WordReveal({ text, className = '', style }: { text: string; className?: string; style?: React.CSSProperties }) {
-  const ref = useRef<HTMLParagraphElement>(null);
-  const words = text.split(' ');
-
-  useEffect(() => {
-    const el = ref.current;
-    if (!el || reduced()) return;
-    const spans = Array.from(el.querySelectorAll<HTMLElement>('.wr-w'));
-    el.classList.add('wr-js');
-    return onScrollFrame(() => {
-      const r = el.getBoundingClientRect();
-      const vh = window.innerHeight;
-      const p = clamp((vh * 0.9 - r.top) / (vh * 0.45));
-      const lit = p * spans.length;
-      spans.forEach((s, i) => { s.style.opacity = String(clamp(0.16 + (lit - i) * 0.84, 0.16, 1)); });
-    });
-  }, []);
-
-  return (
-    <p ref={ref} className={className} style={style}>
-      {words.map((w, i) => (
-        <span key={i} className="wr-w">{w}{i < words.length - 1 ? ' ' : ''}</span>
-      ))}
-    </p>
-  );
-}
-
-/* ── Stacking stat cards with count-up ── */
+/* ── Stacking stat cards ── */
 const STATS = [
-  { n: 204, pre: '', suf: '', label: 'Flight hours', note: 'Six training stages in Poland, from visual flying to multi-engine.', img: '/images/serbia.jpg', pos: 'center 55%' },
-  { n: 41, pre: '', suf: '', label: 'Simulator hours', note: 'Multi-engine simulator and A320 jet orientation.', img: '/images/ft-grp.jpg', pos: 'center 50%' },
-  { n: 960, pre: '', suf: '', label: 'Hours of EASA ATPL theory', note: 'Taught in India while your visa is processed.', img: '/images/students-campus.jpg', pos: 'center 55%' },
-  { n: 32, pre: '~', suf: '%', label: 'Selection rate', note: 'Psychology, academics and an interview with the MD.', img: '/images/batch1-dispatch.jpg', pos: 'center 45%' },
+  { n: 204, pre: '', suf: '', label: 'Flight hours', note: 'Six training stages in Poland, from visual flying to multi-engine.', img: '/images/serbia.jpg', pos: 'center 48%' },
+  { n: 41, pre: '', suf: '', label: 'Simulator hours', note: 'Multi-engine simulator and A320 jet orientation.', img: '/images/cockpit-golden.jpg', pos: 'center 40%' },
+  { n: 960, pre: '', suf: '', label: 'Hours of EASA ATPL theory', note: 'Taught in India while your visa is processed.', img: '/images/students-campus.jpg', pos: 'center 60%' },
+  { n: 32, pre: '~', suf: '%', label: 'Selection rate', note: 'Psychology, academics and an interview with the MD.', img: '', pos: '' },
 ];
 
 export function StatStack() {
-  const refs = useRef<(HTMLSpanElement | null)[]>([]);
-
-  useEffect(() => {
-    const els = refs.current.filter(Boolean) as HTMLSpanElement[];
-    if (reduced()) { els.forEach((el, i) => { el.textContent = String(STATS[i].n); }); return; }
-    const obs = new IntersectionObserver(entries => {
-      entries.forEach(e => {
-        if (!e.isIntersecting) return;
-        obs.unobserve(e.target);
-        const el = e.target as HTMLSpanElement;
-        const target = Number(el.dataset.n);
-        const t0 = performance.now();
-        const step = (now: number) => {
-          const p = Math.min((now - t0) / 1400, 1);
-          el.textContent = String(Math.round((1 - Math.pow(1 - p, 3)) * target));
-          if (p < 1) requestAnimationFrame(step);
-        };
-        requestAnimationFrame(step);
-      });
-    }, { threshold: 0.5 });
-    els.forEach(el => { el.textContent = '0'; obs.observe(el); });
-    return () => obs.disconnect();
-  }, []);
-
   return (
     <div className="ss-stack">
       {STATS.map((s, i) => (
         <div key={s.label} className={`ss-card ss-card-${i % 2 ? 'dark' : 'gold'}`} style={{ top: `calc(84px + ${i * 14}px)` }}>
-          <div className="ss-card-img" aria-hidden="true" style={{ backgroundImage: `url(${withBasePath(s.img)})`, backgroundPosition: s.pos }} />
-          <span className="ss-card-eyebrow">0{i + 1} / 0{STATS.length}</span>
+          <div className="ss-card-img" aria-hidden="true">
+            {s.img
+              ? <Image src={s.img} alt="" fill sizes="(max-width: 760px) 100vw, 800px" style={{ objectFit: 'cover', objectPosition: s.pos }} />
+              /* 100 applicants, 32 selected */
+              : <div className="ss-dots">{Array.from({ length: 100 }, (_, d) => <i key={d} className={d < 32 ? 'in' : undefined} />)}</div>}
+          </div>
+          <div className="ss-card-text">
           <div className="ss-card-num">
-            {s.pre}<span ref={el => { refs.current[i] = el; }} data-n={s.n}>{s.n}</span>{s.suf}
+            {s.pre}{s.n}{s.suf}
           </div>
           <div className="ss-card-label">{s.label}</div>
           <p className="ss-card-note">{s.note}</p>
+          </div>
         </div>
       ))}
     </div>
@@ -130,7 +84,7 @@ const PHASES = [
   { t: 'Back to India', d: 'DGCA licence conversion support · logbook help · airline crew orientation.' },
 ];
 
-export function JourneyTimeline({ phases = PHASES, cta = { label: 'See the programme →', href: '/programs/atpl-integrated' } }: { phases?: { t: string; d: string }[]; cta?: { label: string; href: string } | null }) {
+export function JourneyTimeline({ phases = PHASES, cta = { label: 'See the programme', href: '/programs/atpl-integrated' } }: { phases?: { t: string; d: string }[]; cta?: { label: string; href: string } | null }) {
   const trackRef = useRef<HTMLDivElement>(null);
   const [active, setActive] = useState(0);
 
@@ -162,15 +116,11 @@ export function JourneyTimeline({ phases = PHASES, cta = { label: 'See the progr
   return (
     <div className="jt">
       <div className="jt-side">
-        <span className="section-label rv">Your Training Pathway</span>
-        <h2 className="section-title rv d1" style={{ fontSize: 'clamp(2.2rem, 4.5vw, 3.4rem)', marginBottom: 20 }}>
-          {({ 5: 'Five', 6: 'Six', 7: 'Seven' } as Record<number, string>)[phases.length] ?? phases.length} phases. <strong>One continuous path.</strong>
+        <h2 className="rv">
+          {({ 5: 'Five', 6: 'Six', 7: 'Seven' } as Record<number, string>)[phases.length] ?? phases.length} phases. One continuous path.
         </h2>
-        <div className="jt-count" aria-live="polite">
-          <b>{String(active + 1).padStart(2, '0')}</b> / {String(phases.length).padStart(2, '0')}
-        </div>
-        <p className="jt-now">{phases[active].t}</p>
-        {cta && <Link href={cta.href} className="btn-ghost" style={{ marginTop: 22 }}>{cta.label}</Link>}
+        <p className="jt-now" aria-live="polite">{phases[active].t}</p>
+        {cta && <Link href={cta.href} className="btn-ghost">{cta.label}</Link>}
       </div>
       <div className="jt-track" ref={trackRef}>
         <div className="jt-line"><div className="jt-fill" /></div>

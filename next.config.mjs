@@ -5,10 +5,10 @@ const nextConfig = {
     NEXT_PUBLIC_BASE_PATH: '',
   },
   images: {
-    unoptimized: true,
-    remotePatterns: [
-      { protocol: 'https', hostname: 'images.unsplash.com' },
-    ],
+    loader: 'custom',
+    loaderFile: './lib/imageLoader.ts',
+    deviceSizes: [640, 1280, 1920],
+    imageSizes: [320],
   },
 };
 

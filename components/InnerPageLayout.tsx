@@ -1,46 +1,36 @@
+'use client';
+
+import { usePathname } from 'next/navigation';
 import Nav from './Nav';
 import Footer from './Footer';
-import { ScrollReveal, CounterAnimate, CardTilt, FloatingWhatsApp, BackToTop, MagneticButtons } from './PageClient';
-import { withBasePath } from '@/lib/basePath';
+import SectionBackdrop, { type Scene } from './SectionBackdrop';
+import { ScrollReveal, QuickContact, BackToTop } from './PageClient';
 
-interface Props {
-  children: React.ReactNode;
-}
+/* Each page flies in its own light. */
+const SCENES: [string, Scene][] = [
+  ['/programs', 'bg-climb'],
+  ['/why-tats', 'bg-golden'],
+  ['/flight-partners', 'bg-dusk'],
+  ['/journey', 'bg-golden'],
+  ['/gallery', 'bg-climb'],
+  ['/contact', 'hero-night'],
+];
 
-export default function InnerPageLayout({ children }: Props) {
+export default function InnerPageLayout({ children }: { children: React.ReactNode }) {
+  const path = usePathname();
+  const scene = SCENES.find(([p]) => path.startsWith(p))?.[1] ?? 'bg-horizon';
+
   return (
     <>
       <ScrollReveal />
-      <CounterAnimate />
-      <CardTilt />
-      <MagneticButtons />
-      <FloatingWhatsApp />
+      <QuickContact />
       <BackToTop />
-
-      {/* ── Full-screen video background ── */}
-      <div className="inner-bg">
-        {/* eslint-disable-next-line jsx-a11y/media-has-caption */}
-        <video
-          className="inner-bg-video"
-          autoPlay
-          muted
-          loop
-          playsInline
-          aria-hidden="true"
-        >
-          <source src={withBasePath("/videos/hero-runway.mp4")} type="video/mp4" />
-        </video>
-        {/* Overlay layers */}
-        <div className="inner-bg-overlay" />
-        <div className="inner-bg-vignette" />
-      </div>
-
+      <SectionBackdrop key={scene} name={scene} className="inner-scene" />
       <Nav />
-
-      <div className="page-enter" style={{ position: 'relative', zIndex: 10 }}>
+      <main className="inner-main">
         {children}
         <Footer />
-      </div>
+      </main>
     </>
   );
 }

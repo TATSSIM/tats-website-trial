@@ -1,32 +1,14 @@
 import type { Metadata, Viewport } from "next";
-import { Cormorant_Garamond, Space_Grotesk, Share_Tech_Mono } from "next/font/google";
+import { Archivo, B612 } from "next/font/google";
 import SmoothScroll from "@/components/SmoothScroll";
 import EdgeLight from "@/components/EdgeLight";
 import JsonLd from "@/components/JsonLd";
 import { SITE_URL, organizationSchema, localBusinessSchema } from "@/lib/seo";
 import "./globals.css";
 
-const cormorant = Cormorant_Garamond({
-  subsets: ["latin"],
-  weight: ["300", "400", "600"],
-  style: ["normal", "italic"],
-  variable: "--font-cormorant",
-  display: "swap",
-});
-
-const spaceGrotesk = Space_Grotesk({
-  subsets: ["latin"],
-  weight: ["300", "400", "500", "600", "700"],
-  variable: "--font-space",
-  display: "swap",
-});
-
-const shareTechMono = Share_Tech_Mono({
-  subsets: ["latin"],
-  weight: "400",
-  variable: "--font-share-mono",
-  display: "swap",
-});
+/* Archivo for headings; B612 for reading, the typeface Airbus commissioned for cockpit screens. */
+const display = Archivo({ subsets: ["latin"], axes: ["wdth"], variable: "--font-display", display: "swap" });
+const body = B612({ subsets: ["latin"], weight: ["400", "700"], variable: "--font-body", display: "swap" });
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -88,7 +70,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#05080f",
+  themeColor: "#0c0d10",
   width: "device-width",
   initialScale: 1,
 };
@@ -99,7 +81,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${cormorant.variable} ${spaceGrotesk.variable} ${shareTechMono.variable}`}>
+    <html lang="en" className={`${display.variable} ${body.variable}`}>
       <body className="antialiased">
         <JsonLd data={[organizationSchema(), localBusinessSchema()]} />
         <SmoothScroll />

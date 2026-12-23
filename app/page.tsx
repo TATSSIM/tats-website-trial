@@ -1,57 +1,86 @@
 import type { Metadata } from 'next';
-import { ApplyScreeningButton } from '@/components/ScreeningModal';
 import Link from 'next/link';
 import Image from 'next/image';
 import Nav from '@/components/Nav';
 import Footer from '@/components/Footer';
 import YouTubeFacade from '@/components/YouTubeFacade';
-import {
-  ScrollReveal, CounterAnimate, CardTilt, NavDots,
-  FloatingWhatsApp, BackToTop, MagneticButtons,
-  TextScramble, ScrollProgressBar,
-} from '@/components/PageClient';
-import { withBasePath } from '@/lib/basePath';
 import SectionBackdrop from '@/components/SectionBackdrop';
-import { WordReveal, StatStack, JourneyTimeline } from '@/components/ScrollStory';
-import {
-  Microscope, Ruler, Eye, Target, TestTube, BookOpen, PlaneTakeoff,
-  Handshake, Brain, Smartphone, GraduationCap, MessagesSquare, Plane,
-  Camera, Play, Check, ArrowUpRight,
-} from 'lucide-react';
+import { ApplyScreeningButton } from '@/components/ScreeningModal';
+import { ScrollReveal, QuickContact, BackToTop } from '@/components/PageClient';
+import { StatStack, JourneyTimeline } from '@/components/ScrollStory';
+import { withBasePath } from '@/lib/basePath';
 
 export const metadata: Metadata = {
-  title: 'The Aviator Training School | Beyond Pilots. Shaping Aviators. | Trivandrum',
+  title: { absolute: 'The Aviator Training School | Beyond Pilots. Shaping Aviators. | Trivandrum' },
   description: 'Evidence-first aviation training. EASA CPL pathway. Trivandrum, Kerala. Founded Nov 2023.',
   alternates: { canonical: '/' },
 };
 
-const NAV_SECTIONS = [
-  { id: 'hero',     label: 'Home'     },
-  { id: 'about',    label: 'About'    },
-  { id: 'programs', label: 'Programs' },
-  { id: 'why',      label: 'Why TATS' },
-  { id: 'journey',  label: 'Journey'  },
-  { id: 'contact',  label: 'Contact'  },
+/* The page follows a flying day: night runway, first light, full daylight,
+   golden hour, dusk, and back to the night runway. */
+
+const WEBINAR = 'https://webinar.theaviatortraining.com/#webinar-registration';
+const WHATSAPP = 'https://wa.me/916282585548?text=Hi%2C%20I%27m%20interested%20in%20TATS%20programmes';
+
+const PRINCIPLES = [
+  { title: 'Evidence over reputation', desc: 'Aerocredit tracks attendance, exams and discipline.' },
+  { title: 'Depth over shortcuts', desc: 'Every class has revision, exams and doubt clearing.' },
+  { title: 'Transparency over marketing', desc: 'Fees, timeline and flying school, all disclosed upfront.' },
+  { title: 'Mentorship, not instruction', desc: 'Our MD stays with you all the way.' },
 ];
 
-const TESTIMONIALS = [
+const PROGRAMS = [
   {
-    name: 'Delbin Mathew',
-    role: 'Batch 1 — Currently Flying, Vršac, Serbia',
-    quote: 'TATS does not let you settle for approximations. Every question is answered with evidence. I have cleared all subjects before leaving India, and felt the difference from day one in the cockpit.',
-    initial: 'D',
+    id: 'atpl-integrated',
+    name: 'TATS 120 ATPL Integrated',
+    who: 'Starting from the beginning',
+    months: '23',
+    points: ['Complete EASA ATPL theory in India', '960 hrs of ATPL theory', 'Arrive in Poland in January, fly immediately', 'EASA CPL(A) + Multi-Engine IR'],
+    img: '/images/batch1-dispatch.jpg',
+    alt: 'A TATS batch in uniform with their instructors',
+    pos: 'center 60%',
   },
   {
+    id: 'fly-direct',
+    name: 'Fly Direct',
+    who: 'Met, Nav and Regs already cleared',
+    months: '15',
+    points: ['20 hrs simulator pre-training', '204 flight hrs + 41 simulator hrs', 'EASA CPL + Multi-Engine IR', 'EASA to DGCA licence conversion support'],
+    img: '/images/batch2-dispatch.jpg',
+    alt: 'TATS Batch 2 cadets in uniform',
+    pos: 'center 45%',
+  },
+];
+
+const WHY = [
+  { title: 'Tailored assessment', desc: 'About 32% get in, after a 3-layer screening.', img: '/images/serbia-grp.jpg', pos: 'center 38%' },
+  { title: '3–4 hours a day, in person', desc: 'Every day, on our campus.', img: '/images/staff-team.jpg', pos: 'center 40%' },
+  { title: 'Cessna 172 FBS + visual training', desc: '20 hrs of procedure training before Poland.', img: '/images/ft-grp.jpg', pos: 'center 62%' },
+  { title: 'Direct Poland partnership', desc: 'Goldwings: championship aerobatic flyers, 17+ years of training airline-ready pilots.', img: '/images/goldwings-logo.jpg', logo: true },
+  { title: 'Monthly MBCT', desc: 'Mindfulness training with Wing Cdr Dhanasree P V (Retd IAF).', img: '/images/classroom-session.jpg', pos: 'center 55%' },
+  { title: 'Flight Logger access', desc: 'Families get regular progress updates.', img: '/images/vrsac-cessna.jpg', pos: 'center 60%' },
+  { title: 'CPL conversion support', desc: 'Airline crew orientation and guidance included.', img: '/images/batch3-dispatch.jpg', pos: 'center 55%' },
+  { title: 'Aviation English', desc: 'ICAO Level 4 sessions, twice a month.', img: '/images/batch-rooftop.jpg', pos: 'center 65%' },
+];
+
+const VOICES = [
+  {
     name: 'Jebin Georgy Koshy',
-    role: 'Batch 1 — Currently Flying, Vršac, Serbia',
+    batch: 'Batch 1',
+    where: 'Currently flying · Vršac, Serbia',
     quote: 'I am 35 years old, and the selection process was still tough — three rounds, a psychologist interview, an MD conversation. That rigour is exactly why I chose TATS. You trust people who scrutinised you that carefully.',
-    initial: 'J',
+  },
+  {
+    name: 'Delbin Mathew',
+    batch: 'Batch 1',
+    where: 'Currently flying · Vršac, Serbia',
+    quote: 'TATS does not let you settle for approximations. Every question is answered with evidence. I have cleared all subjects before leaving India, and felt the difference from day one in the cockpit.',
   },
   {
     name: 'Shahana',
-    role: 'Batch 2',
+    batch: 'Batch 2',
+    where: 'Flight sim training complete',
     quote: 'I have completed my Flight Sim Training and I am fully confident as well as excited for my first flight in Poland.',
-    initial: 'S',
   },
 ];
 
@@ -82,469 +111,171 @@ const VIDEOS = [
 export default function Home() {
   return (
     <>
-      {/* ── Client-side effects ── */}
       <ScrollReveal />
-      <CounterAnimate />
-      <CardTilt />
-      <MagneticButtons />
-      <FloatingWhatsApp />
+      <QuickContact />
       <BackToTop />
-      <TextScramble />
-      <ScrollProgressBar />
-      <NavDots sections={NAV_SECTIONS} />
-
       <Nav />
 
-      {/* ════════════════════════════════════
-          HERO — background scoped inside section
-      ════════════════════════════════════ */}
-      <section id="hero">
-        <div id="cockpit-scene">
-          {/* eslint-disable-next-line jsx-a11y/media-has-caption */}
-          <video id="bg-video" autoPlay muted loop playsInline preload="auto" poster={withBasePath("/images/hero-night-poster.jpg")} aria-hidden="true">
-            <source src={withBasePath("/videos/hero-night.mp4")} type="video/mp4" />
-          </video>
-          <div id="hero-grid" />
-          <div id="bg-overlay" />
-          <div id="bg-vignette" />
-          <div id="panel-fade" />
-        </div>
-
-        <div style={{ maxWidth: 860, position: 'relative', zIndex: 10 }}>
-          <span className="hero-school-label hero-el">
-            The Aviator Training School · Trivandrum
-          </span>
-
-          <div>
-            <span className="hero-tagline-1 hero-el d1">BEYOND</span>
+      <main className="home">
+        {/* ── NIGHT: hero ── */}
+        <section id="hero" className="hero">
+          <div className="hero-scene" aria-hidden="true">
+            {/* eslint-disable-next-line jsx-a11y/media-has-caption */}
+            <video autoPlay muted loop playsInline preload="auto">
+              <source media="(max-width: 760px)" src={withBasePath('/videos/hero-night-phone.mp4')} type="video/mp4" />
+              <source src={withBasePath('/videos/hero-night.mp4')} type="video/mp4" />
+            </video>
           </div>
-
-          <div style={{ marginTop: '-.04em' }}>
-            <span className="hero-tagline-1 hero-el d2">PILOTS</span>
+          <h1 className="hero-title">
+            <span>Beyond Pilots</span>
+            <span className="hero-gold">Shaping Aviators</span>
+          </h1>
+          <div className="hero-foot">
+            <p>Verified DGCA results, a direct EASA pathway and a 32% selection rate. In Trivandrum, opposite the airport.</p>
+            <div className="hero-actions">
+              <Link href="/programs" className="btn-ghost btn-bleed">Explore CPL Programs</Link>
+              <a href={WEBINAR} target="_blank" rel="noopener noreferrer" className="btn-primary">Book free webinar</a>
+              <ApplyScreeningButton />
+            </div>
           </div>
+        </section>
 
-          <div className="hero-rule hero-el d3" style={{ maxWidth: 520 }}>
-            <div className="hero-rule-line" />
-            <span className="hero-rule-diamond">◆</span>
-            <div style={{ flex: 1, height: 1, background: 'linear-gradient(to right, rgba(212,175,55,.55), rgba(212,175,55,.12))', maxWidth: 240 }} />
+        {/* ── FIRST LIGHT: who we are ── */}
+        <section id="about" className="band dawn">
+          <SectionBackdrop name="bg-horizon" position="center 20%" />
+          <div className="wrap dawn-grid">
+            <div className="rv">
+              <h2>Most academies ask you to take their word for it.</h2>
+              <p className="lead">We started in November 2023, opposite Trivandrum airport, on one belief: aviation training should be open and backed by evidence.</p>
+              <p>Our cadets clear DGCA theory with strong results, then fly in Europe: Serbia for Batch 1, Goldwings in Poland for the batches after. We follow every cadet weekly on Flight Logger.</p>
+              <Link href="/about" className="btn-ghost">Our full story</Link>
+            </div>
+            <dl className="principles rv">
+              {PRINCIPLES.map(p => (
+                <div key={p.title}><dt>{p.title}</dt><dd>{p.desc}</dd></div>
+              ))}
+            </dl>
           </div>
+        </section>
 
-          <div>
-            <span className="hero-tagline-2 hero-el d4">Shaping Aviators</span>
-          </div>
-
-          <p className="hero-el d5" style={{
-            fontSize: '.96rem', color: 'rgba(255,255,255,.80)',
-            marginTop: '2.8vh', marginBottom: '3.5vh',
-            maxWidth: 460, lineHeight: 1.8, letterSpacing: '.3px',
-          }}>
-            Verified DGCA results, a direct EASA pathway
-            and a 32% selection rate.
-          </p>
-
-          <div className="hero-el d6" style={{ display: 'flex', gap: 12, flexWrap: 'wrap', alignItems: 'center' }}>
-            <a href="https://webinar.theaviatortraining.com/#webinar-registration" target="_blank" rel="noopener noreferrer" className="btn-primary">
-              Book Free Webinar
-              <span className="btn-icon">↗</span>
-            </a>
-<ApplyScreeningButton />
-            <a
-              href="https://wa.me/916282585548?text=Hi%2C%20I%27m%20interested%20in%20TATS%20programmes"
-              target="_blank" rel="noopener noreferrer"
-              className="btn-ghost"
-              style={{ borderColor: 'rgba(37,211,102,.35)', color: 'rgba(37,211,102,.82)' }}
-            >
-              WhatsApp Us ↗
-            </a>
-            <Link href="/programs" className="btn-ghost btn-bleed">Explore CPL Programs →</Link>
-          </div>
-
-          <div className="hero-el d7" style={{
-            marginTop: '3vh',
-            display: 'inline-flex', alignItems: 'center', gap: 9,
-            fontSize: '.6rem', fontWeight: 700, letterSpacing: 1.5,
-            textTransform: 'uppercase', color: 'rgba(212,175,55,.55)',
-            border: '1px solid rgba(212,175,55,.18)', padding: '5px 14px',
-            borderRadius: 100, background: 'rgba(212,175,55,.03)',
-          }}>
-            <span style={{ position: 'relative', width: 7, height: 7, flexShrink: 0 }}>
-              <span style={{ position: 'absolute', inset: 0, borderRadius: '50%', background: 'var(--gold)', animation: 'pulse-ring 1.9s ease-out infinite' }} />
-              <span style={{ position: 'absolute', inset: '1px', borderRadius: '50%', background: 'var(--gold)', animation: 'blink 1.5s infinite' }} />
-            </span>
-            Every Friday · 7 PM IST · Free Webinar
-          </div>
-        </div>
-
-        <div className="scroll-indicator">
-          <div className="scroll-mouse" />
-          <span className="scroll-indicator-label">Scroll</span>
-        </div>
-      </section>
-
-      {/* ════════════════════════════════════
-          PAGE CONTENT
-      ════════════════════════════════════ */}
-      <div style={{ position: 'relative', zIndex: 10, background: 'var(--bg)' }}>
-
-        {/* ── WHO WE ARE ── */}
-        <section id="about" className="page-section" style={{ position: 'relative', overflow: 'hidden' }}>
-          <SectionBackdrop name="bg-horizon" tone="dusk" position="center 30%" />
-          <div className="md-grid-1" style={{ width: '100%', maxWidth: 1040, margin: '0 auto', display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 72, alignItems: 'center', position: 'relative', zIndex: 2 }}>
-            <div>
-              <h2 className="section-title rv-left d1" style={{ fontSize: 'clamp(2.2rem, 4.5vw, 3.8rem)' }}>
-                Most academies ask you to <strong>take their word for it.</strong>
-              </h2>
-              <WordReveal
-                className="section-body"
-                text="We started in November 2023, opposite Trivandrum airport, on one belief: aviation training should be open and backed by evidence."
-              />
-              <p className="section-body rv d4">
-                Our cadets clear DGCA theory with <strong>strong results</strong>, then fly in Europe: Serbia for Batch 1, Goldwings in Poland for the batches after. We follow every cadet weekly on Flight Logger.
-              </p>
-              <div className="rv d5" style={{ marginTop: 32 }}>
-                <Link href="/about" className="btn-ghost">Our Full Story →</Link>
+        {/* ── DAYLIGHT: programmes, reasons, cadets ── */}
+        <div className="day">
+          <section id="programs">
+            <div className="day-sky">
+              <SectionBackdrop name="bg-climb" position="center 40%" />
+              <div className="wrap">
+                <h2>Two ways to an EASA CPL. Pick the one that fits where you’re starting from.</h2>
               </div>
             </div>
-
-            <div className="rv-right d1">
-              <div className="glass-panel" style={{ padding: '38px 30px' }}>
-                <p style={{ fontFamily: 'var(--font-share-mono), monospace', fontSize: '.66rem', letterSpacing: '3px', color: 'rgba(212,175,55,.42)', textTransform: 'uppercase', marginBottom: 24 }}>
-                  CORE IDEOLOGY
-                </p>
-                {[
-                  { Icon: Microscope, title: 'Evidence Over Reputation',    desc: 'Aerocredit tracks attendance, exams and discipline.' },
-                  { Icon: Ruler,      title: 'Depth Over Shortcuts',        desc: 'Every class has revision, exams and doubt clearing.' },
-                  { Icon: Eye,        title: 'Transparency Over Marketing', desc: 'Fees, timeline, flying school — all disclosed upfront.' },
-                  { Icon: Target,     title: 'Mentorship, Not Instruction', desc: 'Our MD stays with you all the way.' },
-                ].map((item, i) => (
-                  <div key={item.title} style={{ display: 'flex', gap: 16, padding: '18px 0', borderBottom: i < 3 ? '1px solid rgba(255,255,255,.05)' : 'none' }}>
-                    <span style={{ flexShrink: 0, marginTop: 2, color: 'var(--gold)' }}><item.Icon size={19} strokeWidth={1.5} /></span>
-                    <div>
-                      <div style={{ fontSize: '.96rem', fontWeight: 600, marginBottom: 4, color: 'rgba(255,255,255,.88)' }}>{item.title}</div>
-                      <div style={{ fontSize: '.86rem', color: 'rgba(255,255,255,.80)', lineHeight: 1.65 }}>{item.desc}</div>
-                    </div>
+            <div className="wrap routes">
+              {PROGRAMS.map(p => (
+                <article key={p.id} className="route rv">
+                  <div className="route-photo">
+                    <Image src={p.img} alt={p.alt} fill sizes="(max-width: 760px) 100vw, 800px" style={{ objectFit: 'cover', objectPosition: p.pos }} />
                   </div>
-                ))}
-              </div>
+                  <div className="route-text">
+                    <p className="route-who">{p.who}</p>
+                    <h3>{p.name}</h3>
+                    <p className="route-months"><b>{p.months}</b> months</p>
+                    <ul>{p.points.map(b => <li key={b}>{b}</li>)}</ul>
+                    <Link href={`/programs/${p.id}`} className="btn-ghost">See {p.name === 'Fly Direct' ? 'Fly Direct' : 'the programme'}</Link>
+                  </div>
+                </article>
+              ))}
+              <p className="routes-more rv">Only want a Private Pilot Licence? <Link href="/programs/ac-48">AC 48 is a PPL in Serbia</Link>.</p>
             </div>
-          </div>
-        </section>
+          </section>
 
-        <div className="gold-divider" />
-
-        {/* ── PROGRAMMES ── */}
-        <section id="programs" className="page-section" style={{ flexDirection: 'column', alignItems: 'flex-start', position: 'relative', overflow: 'hidden' }}>
-          <SectionBackdrop name="bg-climb" tone="sky" position="center 45%" />
-          <div style={{ width: '100%', maxWidth: 1040, margin: '0 auto', position: 'relative', zIndex: 2 }}>
-            <span className="section-label rv">Our Programmes</span>
-            <h2 className="section-title rv d1" style={{ fontSize: 'clamp(2.2rem, 4.5vw, 3.8rem)', marginBottom: 44, maxWidth: 640 }}>
-              CPL Program – EASA. <strong>Pick the route that fits where you’re starting from.</strong>
-            </h2>
-
-            <div className="program-grid">
-              {[
-                {
-                  id: 'atpl-integrated',
-                  name: 'TATS 120 ATPL Integrated',
-                  tag: 'CPL Program – EASA · 23 months',
-                  bullets: ['Complete EASA ATPL theory in India', '960 hrs of ATPL theory', 'Arrive in Poland in January, fly immediately', 'EASA CPL(A) + Multi-Engine IR'],
-                  img: '/images/classroom-session.jpg',
-                  imgPosition: 'center 30%',
-                },
-                {
-                  id: 'fly-direct',
-                  badge: { text: 'DGCA-Cleared', sky: false },
-                  name: 'Fly Direct',
-                  tag: 'CPL Program – EASA · 15 months',
-                  bullets: ['For cadets who cleared Met, Nav & Regs', '20 hrs simulator pre-training', '204 flight hrs + 41 simulator hrs', 'EASA to DGCA licence conversion support'],
-                  img: '/images/batch2-dispatch.jpg',
-                  imgPosition: 'center 38%',
-                },
-              ].map((prog, i) => (
-                <div key={prog.id} className={`program-card-outer rv-3d d${i + 1}`}>
-                  <div className={`program-card ${prog.id === 'atpl-integrated' ? 'featured' : ''}`}>
-                    <div className="program-card-img">
-                      <Image src={prog.img} alt={prog.name} fill style={{ objectFit: 'cover', objectPosition: 'imgPosition' in prog ? prog.imgPosition : 'center' }} sizes="(max-width: 1040px) 100vw, 500px" />
-                      <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(to bottom, transparent 62%, rgba(5,8,15,.92) 100%)' }} />
-                      {prog.badge && (
-                      <span style={{
-                        position: 'absolute', top: 12, left: 14,
-                        fontSize: '.66rem', fontWeight: 800, letterSpacing: '2px', textTransform: 'uppercase',
-                        padding: '3px 9px', borderRadius: 100,
-                        background: prog.badge.sky ? 'var(--sky)' : 'rgba(5,8,15,.85)',
-                        color: prog.badge.sky ? '#05080f' : 'var(--gold)',
-                        border: prog.badge.sky ? 'none' : '1px solid rgba(212,175,55,.28)',
-                        backdropFilter: 'blur(8px)',
-                      }}>
-                        {prog.badge.text}
-                      </span>
-                      )}
-                    </div>
-                    <div className="program-card-body">
-                      <h3 style={{ fontFamily: 'var(--font-cormorant), Georgia, serif', fontSize: '1.50rem', fontWeight: 700, marginBottom: 4 }}>{prog.name}</h3>
-                      <p style={{ fontSize: '.72rem', color: 'rgba(255,255,255,.80)', letterSpacing: '1px', textTransform: 'uppercase', marginBottom: 16 }}>{prog.tag}</p>
-                      <ul style={{ listStyle: 'none', display: 'flex', flexDirection: 'column', gap: 9, marginBottom: 22 }}>
-                        {prog.bullets.map(b => (
-                          <li key={b} style={{ fontSize: '.92rem', color: 'rgba(255,255,255,.80)', display: 'flex', gap: 10, alignItems: 'flex-start' }}>
-                            <span style={{ color: 'var(--gold)', flexShrink: 0, marginTop: 1, fontSize: '.86rem' }}>—</span>{b}
-                          </li>
-                        ))}
-                      </ul>
-                      <Link href={`/programs/${prog.id}`} className="btn-ghost" style={{ fontSize: '.78rem', padding: '8px 18px' }}>Learn More →</Link>
-                    </div>
+          <section id="why" className="wrap why">
+            <h2 className="rv">What actually happens differently, batch after batch.</h2>
+            <div className="tiles">
+              {WHY.map(w => (
+                <article key={w.title} className="tile rv">
+                  <div className={`tile-photo${w.logo ? ' tile-logo' : ''}`}>
+                    <Image src={w.img} alt="" fill sizes="(max-width: 760px) 80vw, 560px" style={{ objectFit: w.logo ? 'contain' : 'cover', objectPosition: w.pos ?? 'center' }} />
                   </div>
-                </div>
+                  <h3>{w.title}</h3>
+                  <p>{w.desc}</p>
+                </article>
               ))}
             </div>
-            <div className="rv" style={{ textAlign: 'center', marginTop: 38 }}>
-              <Link href="/programs" className="btn-ghost">View All Programmes →</Link>
-            </div>
-          </div>
-        </section>
+          </section>
 
-        <div className="gold-divider" />
-
-        {/* ── WHY TATS ── */}
-        <section id="why" className="page-section" style={{ flexDirection: 'column', alignItems: 'flex-start', position: 'relative', overflow: 'hidden' }}>
-          <SectionBackdrop name="bg-golden" tone="gold" position="center 55%" />
-          <div style={{ width: '100%', maxWidth: 1040, margin: '0 auto', position: 'relative', zIndex: 2 }}>
-            <span className="section-label rv">Why Choose TATS</span>
-            <h2 className="section-title rv d1" style={{ fontSize: 'clamp(2.2rem, 4.5vw, 3.8rem)', marginBottom: 44, maxWidth: 620 }}>
-              What actually happens differently, <strong>batch after batch.</strong>
-            </h2>
-            <div className="diff-grid diff-media">
-              {[
-                { Icon: TestTube,      title: 'Tailored Assessment',       desc: 'About 32% get in, after a 3-layer screening.', img: '/images/students-campus.jpg' },
-                { Icon: BookOpen,      title: '3–4 hrs Daily Offline',     desc: 'In person, every day, on our campus.', img: '/images/staff-team.jpg' },
-                { Icon: PlaneTakeoff,  title: 'Cessna 172 FBS + Visual Training', desc: '20 hrs of procedure training before Poland.', img: '/images/ft-grp.jpg' },
-                { Icon: Handshake,     title: 'Direct Poland Partnership', desc: 'Goldwings: championship aerobatic flyers, 17+ years of training airline-ready pilots.', img: '/images/goldwings-logo.jpg', logo: true },
-                { Icon: Brain,         title: 'Monthly MBCT',              desc: 'Mindfulness training with Wing Cdr Dhanasree P V (Retd IAF).', img: '/images/classroom-session.jpg' },
-                { Icon: Smartphone,    title: 'Flight Logger Access',      desc: 'Families get regular progress updates.', img: '/images/serbia.jpg' },
-                { Icon: GraduationCap, title: 'CPL Conversion Support',    desc: 'Airline crew orientation and guidance included.', img: '/images/batch3-dispatch.jpg' },
-                { Icon: MessagesSquare,title: 'Aviation English',          desc: 'ICAO Level 4 sessions, twice a month.', img: '/images/batch-rooftop.jpg' },
-              ].map((item, i) => (
-                <div key={item.title} className={`diff-card tilt-card rv d${(i % 4) + 1}`}>
-                  <div className="diff-card-inner">
-                    <div className="dm-text">
-                      <h3 style={{ fontSize: '.96rem', fontWeight: 700, marginBottom: 8, color: 'rgba(255,255,255,.88)' }}>{item.title}</h3>
-                      <p style={{ fontSize: '.92rem', color: 'rgba(255,255,255,.80)', lineHeight: 1.7 }}>{item.desc}</p>
-                    </div>
-                    <div className="dm-img" aria-hidden="true">
-                      <div className={`dm-img-bg${item.logo ? ' dm-logo' : ''}`} style={{ backgroundImage: `url(${withBasePath(item.img)})` }} />
-                    </div>
-                  </div>
-                </div>
+          <section id="voices" className="wrap voices">
+            <h2 className="rv">What our cadets say.</h2>
+            <div className="voices-grid">
+              {VOICES.map(v => (
+                <figure key={v.name} className="voice rv">
+                  <blockquote>{v.quote}</blockquote>
+                  {/* a pilot's name badge */}
+                  <figcaption className="badge">
+                    <Image src={withBasePath('/images/icon-192.png')} alt="" width={40} height={40} />
+                    <span><b>{v.name}</b>{v.batch}</span>
+                  </figcaption>
+                  <p className="voice-where">{v.where}</p>
+                </figure>
               ))}
             </div>
-          </div>
-        </section>
+            <Link href="/journey" className="btn-ghost rv">Every milestone since Nov 2023</Link>
+          </section>
+        </div>
 
-        <div className="gold-divider" />
-
-        {/* ── IN NUMBERS ── */}
-        <section className="page-section" style={{ flexDirection: 'column', alignItems: 'flex-start', position: 'relative' }}>
-          <div className="ss-wrap">
-            <span className="section-label rv">TATS In Numbers</span>
-            <h2 className="section-title rv d1" style={{ fontSize: 'clamp(2.2rem, 4.5vw, 3.8rem)', marginBottom: 40, maxWidth: 620 }}>
-              The training behind <strong>every cadet.</strong>
-            </h2>
+        {/* ── GOLDEN HOUR: the training in numbers ── */}
+        <section id="numbers" className="band golden">
+          <SectionBackdrop name="bg-golden" position="center 60%" />
+          <div className="wrap">
+            <h2 className="rv">The training behind every cadet.</h2>
             <StatStack />
           </div>
         </section>
 
-        <div className="gold-divider" />
-
-        {/* ── TRAINING PATHWAY ── */}
-        <section id="pathway" className="page-section" style={{ flexDirection: 'column', alignItems: 'flex-start', position: 'relative' }}>
-          <SectionBackdrop name="bg-dusk" tone="dusk" position="center 70%" />
+        {/* ── DUSK: the pathway ── */}
+        <section id="pathway" className="band dusk">
+          <SectionBackdrop name="bg-dusk" position="center 40%" />
           <JourneyTimeline />
         </section>
 
-        <div className="gold-divider" />
-
-        {/* ── JOURNEY ── */}
-        <section id="journey" className="page-section" style={{ flexDirection: 'column', alignItems: 'flex-start', position: 'relative', overflow: 'hidden', padding: '72px 5.5%' }}>
-          <div style={{ width: '100%', maxWidth: 1040, margin: '0 auto', position: 'relative', zIndex: 2 }}>
-            <div className="cta-banner rv-3d d2">
-              <span style={{ flexShrink: 0, color: 'var(--gold)' }}><Plane size={44} strokeWidth={1.25} /></span>
-              <div>
-                <h3 style={{ fontFamily: 'var(--font-cormorant), Georgia, serif', fontSize: '1.60rem', fontWeight: 700, color: 'var(--gold)', marginBottom: 8 }}>
-                  Every Milestone Since Nov 2023
-                </h3>
-                <p style={{ fontSize: '.96rem', color: 'rgba(255,255,255,.70)', lineHeight: 1.82, maxWidth: 500 }}>
-                  From opening our campus to Batch 1 flying in Serbia. See the timeline.
-                </p>
-              </div>
-            </div>
-            <div className="rv d3" style={{ marginTop: 28 }}>
-              <Link href="/journey" className="btn-ghost" style={{ borderRadius: 6 }}>View Our Journey →</Link>
-            </div>
+        {/* ── NIGHT: watch, then join ── */}
+        <section id="watch" className="wrap watch">
+          <div className="watch-head rv">
+            <h2>Before the webinar, see it for yourself.</h2>
+            <Link href="/gallery" className="btn-ghost">Gallery and media</Link>
+          </div>
+          <div className="watch-grid">
+            {VIDEOS.map(v => (
+              <article key={v.title} className="watch-card rv">
+                {v.platform === 'youtube' ? (
+                  <YouTubeFacade ytId={v.ytId} title={v.title} thumb={v.thumb} />
+                ) : (
+                  <a href={v.igUrl} target="_blank" rel="noopener noreferrer" className="watch-ig" aria-label={`Watch ${v.title} on Instagram`}>
+                    <Image src={v.thumb} alt="" fill sizes="(max-width: 760px) 100vw, 400px" style={{ objectFit: 'cover', objectPosition: 'center 28%' }} />
+                    <span className="play" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" /></svg></span>
+                  </a>
+                )}
+                <h3>{v.title}</h3>
+                <p>{v.desc}</p>
+              </article>
+            ))}
           </div>
         </section>
 
-        <div className="gold-divider" />
-
-        {/* ── TESTIMONIALS ── */}
-        <section className="page-section" style={{ flexDirection: 'column', alignItems: 'flex-start', position: 'relative', overflow: 'hidden' }}>
-          <div style={{ width: '100%', maxWidth: 1040, margin: '0 auto', position: 'relative', zIndex: 2 }}>
-            <span className="section-label rv">Cadet Voices</span>
-            <h2 className="section-title rv d1" style={{ fontSize: 'clamp(2.2rem, 4.5vw, 3.8rem)', marginBottom: 44 }}>
-              What cadets say <strong>once they&apos;re actually flying.</strong>
-            </h2>
-            <div className="testimonial-grid">
-              {TESTIMONIALS.map((t, i) => (
-                <div key={t.name} className={`testimonial-card-outer tilt-card rv-3d d${i + 1}`}>
-                <div className="testimonial-card">
-                  <div style={{
-                    fontFamily: 'var(--font-cormorant), Georgia, serif',
-                    fontSize: '4.20rem', lineHeight: .7, color: 'rgba(212,175,55,.16)',
-                    fontWeight: 700, userSelect: 'none',
-                  }}>&ldquo;</div>
-                  <p style={{ fontSize: '.96rem', color: 'rgba(255,255,255,.80)', lineHeight: 1.84, flex: 1 }}>
-                    {t.quote}
-                  </p>
-                  <div style={{ display: 'flex', alignItems: 'center', gap: 14, borderTop: '1px solid rgba(255,255,255,.05)', paddingTop: 18 }}>
-                    <div style={{
-                      width: 42, height: 42, borderRadius: '50%', flexShrink: 0,
-                      background: 'linear-gradient(135deg, rgba(212,175,55,.28), rgba(212,175,55,.08))',
-                      border: '1px solid rgba(212,175,55,.22)',
-                      display: 'flex', alignItems: 'center', justifyContent: 'center',
-                      fontSize: '.95rem', fontWeight: 700, color: 'var(--gold)',
-                      fontFamily: 'var(--font-cormorant), Georgia, serif',
-                    }}>
-                      {t.initial}
-                    </div>
-                    <div>
-                      <div style={{ fontSize: '.96rem', fontWeight: 700, marginBottom: 3, color: 'rgba(255,255,255,.88)' }}>{t.name}</div>
-                      <div style={{ fontSize: '.72rem', color: 'var(--gold)', letterSpacing: '1.5px', textTransform: 'uppercase' }}>{t.role}</div>
-                    </div>
-                  </div>
-                </div>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        <div className="gold-divider" />
-
-        {/* ── WATCH & LEARN ── */}
-        <section style={{ padding: '88px 5.5%', position: 'relative', zIndex: 10, overflow: 'hidden' }}>
-          <div style={{ width: '100%', maxWidth: 1040, margin: '0 auto', position: 'relative', zIndex: 2 }}>
-            <span className="section-label rv">Watch &amp; Learn</span>
-            <h2 className="section-title rv d1" style={{ fontSize: 'clamp(2.2rem, 4.5vw, 3.8rem)', marginBottom: 12 }}>
-              Before the webinar, <strong>see it for yourself.</strong>
-            </h2>
-            <p className="section-body rv d2" style={{ maxWidth: 480, marginBottom: 44 }}>
-              Programme walkthroughs, our podcast and interviews.
-            </p>
-            <div className="md-grid-2" style={{ display: 'grid', gridTemplateColumns: 'repeat(2, 1fr)', gap: 14 }}>
-              {VIDEOS.map((video, i) => (
-                <div key={video.title} className={`rv-3d d${i + 1}`}>
-                  <div className="video-card" style={{
-                    background: 'rgba(5,8,15,.92)', border: '1px solid rgba(255,255,255,.055)',
-                    borderRadius: 12, overflow: 'hidden',
-                  }}>
-                    {video.platform === 'youtube' && 'ytId' in video && video.ytId ? (
-                      <YouTubeFacade ytId={video.ytId} title={video.title} thumb={'thumb' in video ? video.thumb as string : undefined} />
-                    ) : video.platform === 'instagram' && 'igUrl' in video ? (
-                      <a
-                        href={video.igUrl} target="_blank" rel="noopener noreferrer"
-                        style={{
-                          height: 210, position: 'relative', display: 'block',
-                          borderBottom: '1px solid rgba(255,255,255,.04)', overflow: 'hidden',
-                        }}
-                      >
-                        {'thumb' in video && video.thumb && (
-                          <Image src={video.thumb as string} alt={video.title} fill style={{ objectFit: 'cover', objectPosition: 'center 22%' }} sizes="500px" />
-                        )}
-                        <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(to bottom, rgba(5,8,15,.15), rgba(5,8,15,.65))', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', gap: 14 }}>
-                          <div style={{ width: 52, height: 52, borderRadius: '50%', background: 'linear-gradient(135deg, #833ab4, #fd1d1d, #fcb045)', display: 'flex', alignItems: 'center', justifyContent: 'center', boxShadow: '0 4px 20px rgba(0,0,0,.4)' }}>
-                            <Camera size={22} color="#fff" strokeWidth={1.75} />
-                          </div>
-                          <span className="btn-ghost" style={{ fontSize: '.78rem', padding: '7px 18px', display: 'inline-flex', alignItems: 'center', gap: 6, background: 'rgba(5,8,15,.6)' }}>
-                            Watch on Instagram <ArrowUpRight size={13} strokeWidth={2} />
-                          </span>
-                        </div>
-                      </a>
-                    ) : (
-                      <div style={{ height: 210, background: 'rgba(212,175,55,.02)', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', gap: 10, borderBottom: '1px solid rgba(255,255,255,.04)' }}>
-                        <div style={{ width: 56, height: 56, borderRadius: '50%', border: '1.5px solid rgba(212,175,55,.28)', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-                          <Play size={18} color="var(--gold)" strokeWidth={1.75} style={{ marginLeft: 3 }} fill="var(--gold)" />
-                        </div>
-                        <span style={{ fontSize: '.72rem', color: 'rgba(255,255,255,.80)', letterSpacing: '2.5px', textTransform: 'uppercase' }}>Coming Soon</span>
-                      </div>
-                    )}
-                    <div style={{ padding: '16px 20px 20px' }}>
-                      <h4 style={{ fontSize: '.96rem', fontWeight: 700, marginBottom: 6, color: 'rgba(255,255,255,.90)' }}>{video.title}</h4>
-                      <p style={{ fontSize: '.86rem', color: 'rgba(255,255,255,.80)', lineHeight: 1.65 }}>{video.desc}</p>
-                    </div>
-                  </div>
-                </div>
-              ))}
-            </div>
-            <div className="rv" style={{ textAlign: 'center', marginTop: 34 }}>
-              <Link href="/gallery" className="btn-ghost">Visit Gallery &amp; Media →</Link>
-            </div>
-          </div>
-        </section>
-
-        <div className="gold-divider" />
-
-        {/* ── WEBINAR CTA ── */}
-        <section id="contact" className="page-section" style={{ flexDirection: 'column', alignItems: 'center', textAlign: 'center' }}>
-          <SectionBackdrop name="bg-horizon" tone="dusk" position="center 30%" />
-          <div style={{ maxWidth: 600, margin: '0 auto', position: 'relative', zIndex: 2 }}>
-            <span
-              className="eyebrow-pill rv"
-              data-scramble="EVERY FRIDAY · 7 PM IST · FREE WEBINAR"
-              data-scramble-delay="200"
-              style={{ display: 'block', textAlign: 'center' }}
-            >
-              EVERY FRIDAY · 7 PM IST · FREE WEBINAR
-            </span>
-            <h2 className="section-title rv d1" style={{ fontSize: 'clamp(2.4rem, 5vw, 4.2rem)', textAlign: 'center' }}>
-              Bring every question. <strong>Leave with answers.</strong>
-            </h2>
-            <p className="section-body rv d2" style={{ textAlign: 'center', maxWidth: 480, margin: '0 auto 36px' }}>
-              No pressure. Fees, timeline, flying school and results, answered with evidence.
-            </p>
-            <div className="rv d3" style={{ display: 'flex', gap: 9, justifyContent: 'center', flexWrap: 'wrap', marginBottom: 40 }}>
-              {['Fees & Timeline', 'Flying School', 'DGCA Results', 'Selection Process', 'Career Pathway'].map(feat => (
-                <span key={feat} style={{
-                  fontSize: '.72rem', color: 'rgba(255,255,255,.80)',
-                  border: '1px solid rgba(255,255,255,.1)', padding: '4px 12px', borderRadius: 40,
-                  background: 'rgba(255,255,255,.022)',
-                  display: 'inline-flex', alignItems: 'center', gap: 5,
-                }}>
-                  <Check size={11} strokeWidth={2.25} style={{ color: 'var(--gold)' }} /> {feat}
-                </span>
-              ))}
-            </div>
-            <div className="rv d4" style={{ display: 'flex', gap: 12, justifyContent: 'center', flexWrap: 'wrap', marginBottom: 32 }}>
-              <a href="https://webinar.theaviatortraining.com/#webinar-registration" target="_blank" rel="noopener noreferrer" className="btn-primary">
-                Register Free
-                <span className="btn-icon">↗</span>
-              </a>
-<ApplyScreeningButton />
-              <a
-                href="https://wa.me/916282585548?text=Hi%2C%20I%27m%20interested%20in%20TATS%20programmes"
-                target="_blank" rel="noopener noreferrer"
-                className="btn-ghost"
-                style={{ borderColor: 'rgba(37,211,102,.35)', color: 'rgba(37,211,102,.82)' }}
-              >
-                WhatsApp Us ↗
-              </a>
+        <section id="contact" className="band closing">
+          <SectionBackdrop name="hero-night" position="center 70%" />
+          <div className="wrap">
+            <p className="closing-when">Every Friday, 7 PM IST</p>
+            <h2>Bring every question. Leave with answers.</h2>
+            <p className="lead">A free live webinar on fees and timeline, the flying school, DGCA results, selection and your career path. No pressure.</p>
+            <div className="hero-actions">
+              <a href={WEBINAR} target="_blank" rel="noopener noreferrer" className="btn-primary btn-big">Register free</a>
+              <ApplyScreeningButton />
+              <a href={WHATSAPP} target="_blank" rel="noopener noreferrer" className="btn-ghost">WhatsApp us</a>
               <a href="tel:+916282995979" className="btn-ghost">+91 62829 95979</a>
             </div>
-            <p className="rv d5" style={{ fontSize: '.72rem', color: 'rgba(255,255,255,.80)', letterSpacing: '2px', textTransform: 'uppercase' }}>
-              info@theaviatortraining.com · Mall of Travancore, Kerala 695024
-            </p>
           </div>
         </section>
 
         <Footer />
-      </div>
+      </main>
     </>
   );
 }

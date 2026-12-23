@@ -313,9 +313,9 @@ export default function CockpitInstruments() {
         style={{ opacity: 0, transition: 'opacity .5s ease' }}
       >
         {[
-          { label: 'COM 1', freq: '118.050', stby: '121.500', color: 'rgba(56,189,248,.85)' },
-          { label: 'COM 2', freq: '119.100', stby: '119.100', color: 'rgba(56,189,248,.85)' },
-          { label: 'NAV 1', freq: '108.000', stby: '113.800', color: 'rgba(56,189,248,.85)' },
+          { label: 'COM 1', freq: '118.050', stby: '121.500', color: 'rgba(212,175,55,.85)' },
+          { label: 'COM 2', freq: '119.100', stby: '119.100', color: 'rgba(212,175,55,.85)' },
+          { label: 'NAV 1', freq: '108.000', stby: '113.800', color: 'rgba(212,175,55,.85)' },
           { label: 'XPDR',  freq: '7700',   stby: 'ALT',     color: 'rgba(255,153,0,.85)' },
         ].map(r => (
           <div key={r.label} className="radio-unit" style={{ color: r.color }}>

@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import Image from 'next/image';
 import { ApplyScreeningButton } from '@/components/ScreeningModal';
 import { JourneyTimeline } from '@/components/ScrollStory';
 import InnerPageLayout from '@/components/InnerPageLayout';
@@ -7,7 +8,7 @@ import { withBasePath } from '@/lib/basePath';
 import { breadcrumbSchema, courseSchema } from '@/lib/seo';
 
 export const metadata: Metadata = {
-  title: 'TATS 120 ATPL Integrated | The Aviator Training School',
+  title: 'TATS 120 ATPL Integrated',
   description: 'Complete 100% of your 960-hour EASA ATPL theory in India, then depart for Poland ready to fly from day one.',
   alternates: { canonical: '/programs/atpl-integrated' },
 };
@@ -33,13 +34,13 @@ export default function ATPLIntegrated() {
       <div className="page-hero">
         <div>
           <span className="section-label">Integrated Pathway</span>
-          <h1 className="section-title" style={{ fontSize: 'clamp(2rem, 4vw, 3.6rem)', fontWeight: 300 }}>
+          <h1 className="section-title">
             TATS 120 ATPL Integrated<br />
             <strong>CPL Program – EASA</strong>
           </h1>
           <div style={{ marginTop: 20 }}>
             <a href={withBasePath('/brochures/TATS-120-ATPL-Integrated-Brochure.pdf')} download className="btn-ghost btn-brochure">
-              Download Brochure (PDF) ↓
+              Download Brochure (PDF)
             </a>
           </div>
         </div>
@@ -56,7 +57,7 @@ export default function ATPLIntegrated() {
               { n: '204', suf: '', label: 'Flight Hours (Poland)' },
             ].map(s => (
               <div key={s.label} className="stat-item">
-                <span className="stat-number"><span data-count={s.n}>0</span>{s.suf}</span>
+                <span className="stat-number">{s.n}{s.suf}</span>
                 <span className="stat-label">{s.label}</span>
               </div>
             ))}
@@ -65,36 +66,26 @@ export default function ATPLIntegrated() {
       </div>
 
       {/* Photo banner */}
-      <div className="rv" style={{ padding: '0 5.5% 56px', position: 'relative', zIndex: 10 }}>
-        <div style={{
-          maxWidth: 1040, margin: '0 auto', borderRadius: 11, overflow: 'hidden',
-          backgroundImage: `url(${withBasePath('/images/classroom-session.jpg')})`,
-          backgroundSize: 'cover', backgroundPosition: 'center', height: 340,
-          display: 'flex', alignItems: 'flex-end', border: '1px solid rgba(255,255,255,.045)',
-        }}>
-          <div style={{ padding: '18px 24px', background: 'linear-gradient(to top, rgba(0,0,0,.75), transparent)', width: '100%' }}>
-            <p style={{ fontSize: '.86rem', color: 'rgba(255,255,255,.75)' }}>ATPL ground school in session — India campus, Trivandrum</p>
-          </div>
-        </div>
-      </div>
+      <figure className="photo-banner rv">
+        <div><Image src="/images/classroom-session.jpg" alt="" fill sizes="(max-width: 1100px) 100vw, 1040px" /></div>
+        <figcaption>ATPL ground school in session — India campus, Trivandrum</figcaption>
+      </figure>
 
       {/* DGCA training comes first */}
       <section className="page-section" style={{ minHeight: 'auto', paddingTop: 0 }}>
         <div style={{ width: '100%', maxWidth: 1040, margin: '0 auto' }}>
           <span className="section-label rv">First · In India</span>
           <h2 className="section-title rv d1" style={{ marginBottom: 24 }}>Specialised DGCA Training<br /><strong>in 6 Months.</strong></h2>
-          <div className="diff-grid">
+          <div className="facts">
             {[
               { title: '20 hrs Simulator', desc: 'Sim training for hands-on experience.' },
               { title: 'Psychological Training', desc: 'Mindfulness Based Cognitive Training (MBCT).' },
               { title: 'English Proficiency', desc: 'English Language Proficiency training.' },
-            ].map((item, i) => (
-              <div key={item.title} className={`diff-card rv d${i + 1}`}>
-                <div className="diff-card-inner">
-                <h3 style={{ fontSize: '.95rem', fontWeight: 600, marginBottom: 6 }}>{item.title}</h3>
-                <p style={{ fontSize: '.96rem', color: 'rgba(255,255,255,.70)', lineHeight: 1.6 }}>{item.desc}</p>
-                </div>
-              </div>
+            ].map(item => (
+              <article key={item.title} className="rv">
+                <h3>{item.title}</h3>
+                <p>{item.desc}</p>
+              </article>
             ))}
           </div>
         </div>
@@ -118,7 +109,7 @@ export default function ATPLIntegrated() {
           </div>
           <div className="rv d2">
             <div className="glass-panel" style={{ padding: '28px 24px' }}>
-              <h3 style={{ fontFamily: 'var(--font-cormorant), Georgia, serif', fontSize: '1.20rem', fontWeight: 600, marginBottom: 16, color: 'var(--gold)' }}>
+              <h3 style={{ fontFamily: 'var(--font-display), sans-serif', fontSize: '1.04rem', fontWeight: 600, marginBottom: 16, color: 'var(--gold)' }}>
                 Integrated Outcomes
               </h3>
               {[
@@ -130,7 +121,7 @@ export default function ATPLIntegrated() {
                 'MCC Certificate',
                 'DGCA Conversion Support',
               ].map(item => (
-                <div key={item} style={{ display: 'flex', gap: 10, padding: '8px 0', borderBottom: '1px solid rgba(255,255,255,.04)', fontSize: '.92rem', color: 'rgba(255,255,255,.80)' }}>
+                <div key={item} style={{ display: 'flex', gap: 10, padding: '8px 0', borderBottom: '1px solid rgba(255,255,255,.14)', fontSize: '1rem', color: 'rgba(255,255,255,.80)' }}>
                   <span style={{ color: 'var(--gold)', flexShrink: 0 }}>✓</span>
                   {item}
                 </div>
@@ -147,19 +138,17 @@ export default function ATPLIntegrated() {
         <div style={{ width: '100%', maxWidth: 1040, margin: '0 auto' }}>
           <span className="section-label rv">EASA Training From India</span>
           <h2 className="section-title rv d1" style={{ marginBottom: 24 }}>Approved by the<br /><strong>Polish Civil Aviation Authority.</strong></h2>
-          <div className="diff-grid">
+          <div className="facts">
             {[
               { title: 'Special Approval', desc: 'For EASA classes in India, taken by Polish instructors.' },
               { title: 'TATS Oversight', desc: 'TATS instructors oversee the whole training.' },
               { title: '30% or 100% From India', desc: 'Finish EASA subjects here, so you lose less time to them in Poland.' },
               { title: 'Flying With Goldwings', desc: 'Designed with our partner school: a championship record in aerobatic and precision flying, and 17+ years of training airline-ready pilots.' },
-            ].map((item, i) => (
-              <div key={item.title} className={`diff-card rv d${i + 1}`}>
-                <div className="diff-card-inner">
-                <h3 style={{ fontSize: '.95rem', fontWeight: 600, marginBottom: 6 }}>{item.title}</h3>
-                <p style={{ fontSize: '.96rem', color: 'rgba(255,255,255,.70)', lineHeight: 1.6 }}>{item.desc}</p>
-                </div>
-              </div>
+            ].map(item => (
+              <article key={item.title} className="rv">
+                <h3>{item.title}</h3>
+                <p>{item.desc}</p>
+              </article>
             ))}
           </div>
         </div>
@@ -179,11 +168,11 @@ export default function ATPLIntegrated() {
                 'Age between 18 and 60',
                 'Ready to train in Poland for around 15 months',
               ].map(item => (
-                <div key={item} style={{ display: 'flex', gap: 10, padding: '9px 0', borderBottom: '1px solid rgba(255,255,255,.04)', fontSize: '.92rem', color: 'rgba(255,255,255,.65)' }}>
+                <div key={item} style={{ display: 'flex', gap: 10, padding: '9px 0', borderBottom: '1px solid rgba(255,255,255,.14)', fontSize: '1rem', color: 'rgba(255,255,255,.65)' }}>
                   <span style={{ color: 'var(--gold)', flexShrink: 0 }}>✓</span>{item}
                 </div>
               ))}
-              <p style={{ fontSize: '.86rem', color: 'rgba(255,255,255,.70)', marginTop: 14, lineHeight: 1.7 }}>
+              <p style={{ fontSize: '0.94rem', color: 'rgba(255,255,255,.70)', marginTop: 14, lineHeight: 1.7 }}>
                 In Poland: EASA Class 1 medical, English test, and a maths and physics skill test. We prepare you for the skill test.
               </p>
             </div>
@@ -198,11 +187,11 @@ export default function ATPLIntegrated() {
                 { t: 'Ground training in India', d: 'DGCA training, then EASA ATPL theory, while your visa is processed.' },
                 { t: 'Fly in Poland', d: 'Medical and tests on arrival, then flight training at Goldwings.' },
               ].map((st, i) => (
-                <div key={st.t} style={{ display: 'flex', gap: 14, padding: '12px 0', borderBottom: '1px solid rgba(255,255,255,.05)' }}>
-                  <span style={{ fontFamily: 'var(--font-share-mono), monospace', fontSize: '.78rem', color: 'var(--gold)', opacity: .7, marginTop: 3 }}>0{i + 1}</span>
+                <div key={st.t} style={{ display: 'flex', gap: 14, padding: '12px 0', borderBottom: '1px solid rgba(255,255,255,.14)' }}>
+                  <span style={{ fontFamily: 'var(--font-body), sans-serif', fontSize: '0.94rem', color: 'var(--gold)', opacity: .7, marginTop: 3 }}>0{i + 1}</span>
                   <div>
-                    <div style={{ fontSize: '.96rem', fontWeight: 600, color: 'rgba(255,255,255,.88)' }}>{st.t}</div>
-                    <div style={{ fontSize: '.92rem', color: 'rgba(255,255,255,.80)', lineHeight: 1.7, marginTop: 2 }}>{st.d}</div>
+                    <div style={{ fontSize: '1.04rem', fontWeight: 600, color: 'rgba(255,255,255,.88)' }}>{st.t}</div>
+                    <div style={{ fontSize: '1rem', color: 'rgba(255,255,255,.80)', lineHeight: 1.7, marginTop: 2 }}>{st.d}</div>
                   </div>
                 </div>
               ))}
@@ -247,19 +236,19 @@ export default function ATPLIntegrated() {
               },
             ].map((p, i) => (
               <div key={p.phase} className={`diff-card rv d${i + 1}`}>
-                <div style={{ fontSize: '.66rem', fontWeight: 700, letterSpacing: '3px', textTransform: 'uppercase', color: 'var(--sky)', marginBottom: 6 }}>
+                <div style={{ fontSize: '0.94rem', fontWeight: 700, color: 'var(--sky)', marginBottom: 6 }}>
                   {p.phase}
                 </div>
-                <h3 style={{ fontFamily: 'var(--font-cormorant), Georgia, serif', fontSize: '1.10rem', fontWeight: 600, marginBottom: 4 }}>
+                <h3 style={{ fontFamily: 'var(--font-display), sans-serif', fontSize: '1rem', fontWeight: 600, marginBottom: 4 }}>
                   {p.title}
                 </h3>
-                <p style={{ fontSize: '.78rem', color: 'rgba(255,255,255,.80)', letterSpacing: '1px', marginBottom: 12, textTransform: 'uppercase' }}>
+                <p style={{ fontSize: '0.94rem', color: 'rgba(255,255,255,.80)', marginBottom: 12, }}>
                   {p.duration}
                 </p>
                 <ul style={{ listStyle: 'none', display: 'flex', flexDirection: 'column', gap: 5 }}>
                   {p.items.map(item => (
-                    <li key={item} style={{ fontSize: '.92rem', color: 'rgba(255,255,255,.80)', display: 'flex', gap: 6 }}>
-                      <span style={{ color: 'var(--gold)' }}>—</span> {item}
+                    <li key={item} style={{ fontSize: '1rem', color: 'rgba(255,255,255,.80)', display: 'flex', gap: 6 }}>
+                      {item}
                     </li>
                   ))}
                 </ul>
@@ -275,17 +264,16 @@ export default function ATPLIntegrated() {
       <section className="page-section" style={{ minHeight: 'auto', paddingBottom: 80 }}>
         <div style={{ width: '100%', maxWidth: 1040, margin: '0 auto' }}>
           <div className="cta-banner rv">
-            <span style={{ fontSize: '2.40rem' }}>⭐</span>
             <div style={{ flex: 1 }}>
-              <h3 style={{ fontFamily: 'var(--font-cormorant), Georgia, serif', fontSize: '1.50rem', fontWeight: 600, color: 'var(--gold)', marginBottom: 5 }}>
+              <h3 style={{ fontFamily: 'var(--font-display), sans-serif', fontSize: '1.23rem', fontWeight: 600, color: 'var(--gold)', marginBottom: 5 }}>
                 Ready to start your pilot journey?
               </h3>
-              <p style={{ fontSize: '.92rem', color: 'rgba(255,255,255,.70)', lineHeight: 1.7 }}>
+              <p style={{ fontSize: '1rem', color: 'rgba(255,255,255,.70)', lineHeight: 1.7 }}>
                 Join the free Friday webinar, or go straight to screening. About 32% of applicants get in.
               </p>
             </div>
             <a href="https://webinar.theaviatortraining.com/#webinar-registration" target="_blank" rel="noopener noreferrer" className="btn-primary">
-              Book Webinar ↗
+              Book Webinar
             </a>
 <ApplyScreeningButton course="tats120" />
           </div>
