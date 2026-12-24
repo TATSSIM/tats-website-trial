@@ -20,7 +20,7 @@ const milestones = [
   { date: '2024–25', event: 'Continued DGCA Performance', desc: 'Strong results maintained across all subsequent DGCA examination attempts. Every attempt on record.' },
   { date: 'Early 2025', event: 'Batch 1 Departs for Flight Training', desc: 'First cohort deployed to Vršac, Serbia. Partnership with National Aviation Academy.' },
   { date: '2025', event: 'Batch 1 — Solo Under 15 Hours', desc: 'All Batch 1 cadets completed their Solo in under 15 hours and are currently in flight training at Vršac, Serbia.' },
-  { date: 'Q2 2026', event: 'Batch 2 Deploys — June 2026', desc: 'Second cohort prepared and deploying for flight training. ATPL Integrated pathway launching.' },
+  { date: 'Q2 2026', event: 'Batch 2 Flies in Poland', desc: 'Second cohort in flight training at Goldwings Flight Academy, Poland.' },
 ];
 
 const studentLifePhotos = [
@@ -64,9 +64,9 @@ export default function Journey() {
               },
               {
                 batch: 'Batch 2',
-                status: 'Deploying — June 2026',
-                statusColor: 'var(--sky)',
-                desc: 'Batch 2’s flight training is at Goldwings Flight Academy, Poland (Warsaw & Kraków).',
+                status: 'Flying in Poland',
+                statusColor: 'rgba(0,220,80,.8)',
+                desc: 'Batch 2 is currently flying in Poland, at Goldwings Flight Academy (Warsaw & Kraków).',
               },
             ].map((b, i) => (
               <div key={b.batch} className={`batch-card rv d${i + 1}`}>

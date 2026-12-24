@@ -40,7 +40,7 @@ export default function About() {
               Founded by <strong>Chintu Karthikeyan</strong>. Our cadets see aircraft movements every day.
             </p>
             <p className="section-body rv d4">
-              <strong>Strong results in every DGCA attempt.</strong> Every Batch 1 cadet soloed in Vršac, Serbia in under 15 hours. Batch 2’s flight training is at Goldwings, Poland.
+              <strong>Strong results in every DGCA attempt.</strong> Every Batch 1 cadet soloed in Vršac, Serbia in under 15 hours. Batch 2 is currently flying at Goldwings, Poland.
             </p>
           </div>
           <div className="rv d2">
