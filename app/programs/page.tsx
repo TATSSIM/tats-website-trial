@@ -102,7 +102,7 @@ export default function ProgramsIndex() {
               { img: '/images/batch3-dispatch.jpg', caption: 'Every batch sent off as a cohort, not a headcount' },
               { img: '/images/serbia-grp.jpg', caption: 'Flying across Poland and Serbia, hours logged from day one' },
             ].map((item, i) => (
-              <div key={item.img} className={`rv d${i + 1}`} style={{ borderRadius: 0, overflow: 'hidden', border: '1px solid rgba(255,255,255,.14)' }}>
+              <div key={item.img} className={`rv d${i + 1}`} style={{ borderRadius: 0, overflow: 'hidden', border: '1px solid rgba(255,255,255,.14)', background: '#17191d' }}>
                 <div className="tile-photo"><Image src={item.img} alt="" fill sizes="(max-width: 960px) 100vw, 340px" /></div>
                 <div style={{ padding: '12px 16px 16px', background: '#17191d' }}>
                   <p style={{ fontSize: '0.94rem', color: 'rgba(255,255,255,.80)', lineHeight: 1.6 }}>{item.caption}</p>

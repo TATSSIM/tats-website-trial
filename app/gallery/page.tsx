@@ -84,7 +84,7 @@ export default function Gallery() {
               { src: '/images/batch3-dispatch.jpg', caption: 'Aileron, Rudder Epaulette Ceremony' },
               { src: '/images/batch-rooftop.jpg',   caption: 'Capt. Rajat Ahuja' },
             ].map((photo, i) => (
-              <div key={i} className={`rv d${i + 1}`} style={{ borderRadius: 0, overflow: 'hidden', border: '1px solid rgba(255,255,255,.14)' }}>
+              <div key={i} className={`rv d${i + 1}`} style={{ borderRadius: 0, overflow: 'hidden', border: '1px solid rgba(255,255,255,.14)', background: '#17191d' }}>
                 <Image
                   src={photo.src}
                   alt={photo.caption}
@@ -113,7 +113,7 @@ export default function Gallery() {
           </p>
 
           <div className="md-grid-1" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 14, marginTop: 32 }}>
-            <div className="rv d2" style={{ borderRadius: 0, overflow: 'hidden', border: '1px solid rgba(255,255,255,.14)' }}>
+            <div className="rv d2" style={{ borderRadius: 0, overflow: 'hidden', border: '1px solid rgba(255,255,255,.14)', background: '#17191d' }}>
               <Image
                 src={withBasePath("/images/classroom-session.jpg")}
                 alt="Monthly MBCT session with Wing Cdr Dhanasree P V"
@@ -126,7 +126,7 @@ export default function Gallery() {
                 <p style={{ fontSize: '0.94rem', color: 'rgba(255,255,255,.80)' }}>Wing Cdr Dhanasree P V (Retd IAF) · High Performance Psychologist</p>
               </div>
             </div>
-            <div className="rv d3" style={{ borderRadius: 0, overflow: 'hidden', border: '1px solid rgba(255,255,255,.14)' }}>
+            <div className="rv d3" style={{ borderRadius: 0, overflow: 'hidden', border: '1px solid rgba(255,255,255,.14)', background: '#17191d' }}>
               <Image
                 src={withBasePath("/images/students-campus.jpg")}
                 alt="TATS cadets at Mall of Travancore campus"
@@ -210,7 +210,7 @@ export default function Gallery() {
 
           {/* Flight training photos */}
           <div className="md-grid-1" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 14, marginTop: 36 }}>
-            <div className="rv d1" style={{ borderRadius: 0, overflow: 'hidden', border: '1px solid rgba(255,255,255,.14)' }}>
+            <div className="rv d1" style={{ borderRadius: 0, overflow: 'hidden', border: '1px solid rgba(255,255,255,.14)', background: '#17191d' }}>
               <Image
                 src={withBasePath("/images/ft-grp.jpg")}
                 alt="TATS cadets — Flight Training Serbia"
@@ -224,7 +224,7 @@ export default function Gallery() {
               </div>
             </div>
             <div className="rv d2" style={{ display: 'grid', gridTemplateColumns: '1fr', gap: 14 }}>
-              <div style={{ borderRadius: 0, overflow: 'hidden', border: '1px solid rgba(255,255,255,.14)' }}>
+              <div style={{ borderRadius: 0, overflow: 'hidden', border: '1px solid rgba(255,255,255,.14)', background: '#17191d' }}>
                 <Image
                   src={withBasePath("/images/serbia-grp.jpg")}
                   alt="TATS cadet group — international training"
@@ -236,7 +236,7 @@ export default function Gallery() {
                   <p style={{ fontSize: '0.94rem', color: 'rgba(255,255,255,.80)' }}>International training cohort</p>
                 </div>
               </div>
-              <div style={{ borderRadius: 0, overflow: 'hidden', border: '1px solid rgba(255,255,255,.14)' }}>
+              <div style={{ borderRadius: 0, overflow: 'hidden', border: '1px solid rgba(255,255,255,.14)', background: '#17191d' }}>
                 <Image
                   src={withBasePath("/images/serbia.jpg")}
                   alt="TATS cadets — flight training phase"

@@ -154,7 +154,7 @@ export default function Journey() {
 
           <div className="md-grid-2" style={{ display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: 12, marginTop: 32 }}>
             {studentLifePhotos.map((photo, i) => (
-              <div key={photo.src} className={`rv d${i + 1}`} style={{ borderRadius: 0, overflow: 'hidden', border: '1px solid rgba(255,255,255,.14)' }}>
+              <div key={photo.src} className={`rv d${i + 1}`} style={{ borderRadius: 0, overflow: 'hidden', border: '1px solid rgba(255,255,255,.14)', background: '#17191d' }}>
                 <Image
                   src={withBasePath(photo.src)}
                   alt={photo.caption}
