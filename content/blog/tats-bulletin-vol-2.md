@@ -1,7 +1,7 @@
 ---
 title: TATS Bulletin Vol. 2: Letter from the director
 date: 2025-10-23
-category: TATS Bulletin
+category: Bulletins
 excerpt: Our founder on the cadets who chose to write, research and share what they know.
 cover: /images/blog/blog-bulletin-2.jpg
 alt: TATS Bulletin cover, second edition

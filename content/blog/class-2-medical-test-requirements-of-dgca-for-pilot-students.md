@@ -1,7 +1,7 @@
 ---
 title: Class 2 medical test requirements of DGCA for pilot students
 date: 2024-05-05
-category: Training guides
+category: Guides
 excerpt: The tests, scans and reports you need before your DGCA Class 2 medical.
 cover: /images/blog/blog-class-2-medical.jpg
 alt: Pilot cap, epaulettes and a stethoscope

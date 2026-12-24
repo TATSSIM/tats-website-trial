@@ -104,7 +104,7 @@ export default function About() {
               },
             ].map((person, i) => (
               <div key={person.name} className={`diff-card rv d${i + 1}`} style={{ padding: 0, overflow: 'hidden', display: 'flex', flexWrap: 'wrap' }}>
-                <div style={{ width: 240, flexShrink: 0, height: 320, position: 'relative', background: 'linear-gradient(135deg, rgba(212,175,55,.1), rgba(212,175,55,.07))' }}>
+                <div className="person-photo" style={{ width: 240, flexShrink: 0, height: 320, position: 'relative', background: 'linear-gradient(135deg, rgba(212,175,55,.1), rgba(212,175,55,.07))' }}>
                   {person.img ? (
                     <Image
                       src={withBasePath(person.img)}

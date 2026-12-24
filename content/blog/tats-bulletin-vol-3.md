@@ -1,7 +1,7 @@
 ---
 title: TATS Bulletin Vol. 3: Letter from the expert
 date: 2025-11-05
-category: TATS Bulletin
+category: Bulletins
 excerpt: Captain Rajat Ahuja writes to our cadets on the Winglet batch epaulettes ceremony.
 cover: /images/blog/blog-bulletin-3.jpg
 alt: TATS Bulletin cover with a large cargo aircraft

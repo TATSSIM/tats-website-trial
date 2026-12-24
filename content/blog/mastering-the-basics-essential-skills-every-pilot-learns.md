@@ -1,7 +1,7 @@
 ---
 title: Mastering the basics: essential skills every pilot learns
 date: 2023-11-08
-category: Training guides
+category: Guides
 excerpt: The eight building blocks every student pilot starts with.
 cover: /images/blog/blog-mastering-the-basics.jpg
 alt: A pilot in uniform beside an aircraft

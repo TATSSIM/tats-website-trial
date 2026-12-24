@@ -95,7 +95,7 @@ export default function Journey() {
             <p style={{ fontSize: '1rem', color: 'rgba(255,255,255,.70)', marginBottom: 20, maxWidth: 520 }}>
               Real footage from Batch 1 cadets&apos; solo flights at Vršac, Serbia.
             </p>
-            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: 16 }}>
+            <div className="solo-clips">
               {['/videos/solo-flight-1.mp4', '/videos/solo-flight-2.mp4'].map((src, i) => (
                 <div key={src} style={{ borderRadius: 0, overflow: 'hidden', border: '1px solid rgba(255,255,255,.14)', background: '#000' }}>
                   {/* eslint-disable-next-line jsx-a11y/media-has-caption */}
@@ -104,7 +104,7 @@ export default function Journey() {
                     muted
                     playsInline
                     preload="metadata"
-                    style={{ width: '100%', display: 'block', aspectRatio: '16/9', objectFit: 'contain', background: '#000' }}
+                    style={{ width: '100%', display: 'block', aspectRatio: '9/16', objectFit: 'cover', background: '#000' }}
                   >
                     <source src={withBasePath(src)} type="video/mp4" />
                   </video>
@@ -126,11 +126,11 @@ export default function Journey() {
             {milestones.map((m, i) => (
               <div key={i} className={`rv d${(i % 4) + 1}`} style={{ padding: '0 0 32px 28px', position: 'relative' }}>
                 <div style={{
-                  position: 'absolute', left: -8, top: 4,
+                  position: 'absolute', left: -28, top: 4,
                   width: 14, height: 14, borderRadius: '50%',
                   background: 'var(--bg)', border: '2px solid var(--gold)',
                 }} />
-                <div style={{ fontSize: '0.94rem', fontFamily: 'var(--font-body), sans-serif', color: 'rgba(212,175,55,.5)', marginBottom: 4 }}>
+                <div style={{ fontSize: '0.94rem', fontFamily: 'var(--font-body), sans-serif', color: 'var(--gold2)', marginBottom: 4 }}>
                   {m.date}
                 </div>
                 <h3 style={{ fontSize: '1.04rem', fontWeight: 600, marginBottom: 4 }}>{m.event}</h3>

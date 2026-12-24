@@ -1,7 +1,7 @@
 ---
 title: The future of aviation in India: growth, innovation and sustainability
 date: 2024-05-05
-category: Training guides
+category: Guides
 excerpt: Growth, new airports, technology and cleaner flying: the trends shaping Indian aviation.
 cover: /images/blog/blog-aviation-india.jpg
 alt: Airline crew standing on an aircraft wing at sunset

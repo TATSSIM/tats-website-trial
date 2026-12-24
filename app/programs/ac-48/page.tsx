@@ -58,7 +58,7 @@ export default function AC48() {
         </div>
       </div>
 
-      <div style={{ padding: '0 5.5% 56px', position: 'relative', zIndex: 10 }}>
+      <div style={{ padding: '0 var(--gut) 56px', position: 'relative', zIndex: 10 }}>
         <div style={{ maxWidth: 1040, margin: '0 auto' }}>
           <div className="stat-strip rv">
             {[
@@ -104,7 +104,7 @@ export default function AC48() {
                 { step: '02', title: 'Medical Fitness', desc: 'A Class 2 EASA Medical.' },
               ].map(s => (
                 <div key={s.step} style={{ display: 'flex', gap: 12, padding: '10px 0', borderBottom: '1px solid rgba(255,255,255,.14)' }}>
-                  <span style={{ fontFamily: 'var(--font-body), sans-serif', fontSize: '0.94rem', color: 'var(--gold)', opacity: .5, flexShrink: 0, marginTop: 2 }}>{s.step}</span>
+                  <span style={{ fontFamily: 'var(--font-body), sans-serif', fontSize: '0.94rem', color: 'var(--gold2)', flexShrink: 0, marginTop: 2 }}>{s.step}</span>
                   <div>
                     <div style={{ fontSize: '1rem', fontWeight: 600, marginBottom: 2 }}>{s.title}</div>
                     <div style={{ fontSize: '0.94rem', color: 'rgba(255,255,255,.80)' }}>{s.desc}</div>
@@ -124,7 +124,7 @@ export default function AC48() {
           <h2 className="section-title rv d1" style={{ marginBottom: 24 }}>Ground &amp; Simulator<br /><strong>Preparation.</strong></h2>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: 16 }}>
             <div className="glass-panel rv d1" style={{ padding: '26px 24px' }}>
-              <div style={{ fontFamily: 'var(--font-body), sans-serif', fontSize: '0.94rem', color: 'var(--gold)', opacity: .6, marginBottom: 8 }}>MODULE 1</div>
+              <div style={{ fontFamily: 'var(--font-body), sans-serif', fontSize: '0.94rem', color: 'var(--gold2)', marginBottom: 8 }}>MODULE 1</div>
               <h3 style={{ fontFamily: 'var(--font-display), sans-serif', fontSize: '1.04rem', fontWeight: 600, marginBottom: 6 }}>Evionica Online Training</h3>
               <p style={{ fontSize: '1rem', color: 'rgba(255,255,255,.80)', lineHeight: 1.7, marginBottom: 14 }}>
                 Nine subjects, self-study with doubt clearing.
@@ -132,14 +132,14 @@ export default function AC48() {
               <ul style={{ listStyle: 'none', display: 'flex', flexDirection: 'column', gap: 6 }}>
                 {SUBJECTS.map((s, i) => (
                   <li key={s} style={{ fontSize: '1rem', color: 'rgba(255,255,255,.80)', display: 'flex', gap: 10 }}>
-                    <span style={{ fontFamily: 'var(--font-body), sans-serif', fontSize: '0.94rem', color: 'var(--gold)', opacity: .5, marginTop: 2 }}>{String(i + 1).padStart(2, '0')}</span>
+                    <span style={{ fontFamily: 'var(--font-body), sans-serif', fontSize: '0.94rem', color: 'var(--gold2)', marginTop: 2 }}>{String(i + 1).padStart(2, '0')}</span>
                     {s}
                   </li>
                 ))}
               </ul>
             </div>
             <div className="glass-panel rv d2" style={{ padding: '26px 24px' }}>
-              <div style={{ fontFamily: 'var(--font-body), sans-serif', fontSize: '0.94rem', color: 'var(--gold)', opacity: .6, marginBottom: 8 }}>MODULE 2</div>
+              <div style={{ fontFamily: 'var(--font-body), sans-serif', fontSize: '0.94rem', color: 'var(--gold2)', marginBottom: 8 }}>MODULE 2</div>
               <h3 style={{ fontFamily: 'var(--font-display), sans-serif', fontSize: '1.04rem', fontWeight: 600, marginBottom: 6 }}>Simulator Training</h3>
               <p style={{ fontSize: '1rem', color: 'rgba(255,255,255,.80)', lineHeight: 1.7 }}>
                 10 hours, included, done before flight training.

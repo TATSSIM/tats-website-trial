@@ -41,7 +41,7 @@ export default function Contact() {
               fontSize: '1rem', color: 'var(--sky)',
               marginBottom: 24,
             }}>
-              Every Friday · 7:00 PM IST · Online · Free
+              Fridays, 7 PM IST · Online · Free
             </div>
             <div className="rv d4">
               <a
@@ -54,7 +54,7 @@ export default function Contact() {
                 Register Free
               </a>
 <ApplyScreeningButton />
-              <p style={{ fontSize: '0.94rem', color: 'rgba(255,255,255,.80)', }}>
+              <p style={{ fontSize: '0.94rem', color: 'rgba(255,255,255,.80)', marginTop: 18 }}>
                 No follow-up calls. No pressure. One click to register.
               </p>
             </div>
@@ -125,7 +125,7 @@ export default function Contact() {
                   Opposite Airport Bridge Road, Chacka<br />
                   Thiruvananthapuram, Kerala 695024
                 </address>
-                <a href="https://share.google/T135ouocIg1VerjCN" target="_blank" rel="noopener noreferrer" style={{ fontSize: '0.94rem', color: 'var(--gold)', fontWeight: 600, textDecoration: 'none', display: 'inline-block', marginTop: 8 }}>
+                <a href="https://share.google/T135ouocIg1VerjCN" target="_blank" rel="noopener noreferrer" style={{ display: 'inline-block', padding: '10px 0', fontSize: '0.94rem', color: 'var(--gold)', fontWeight: 600, textDecoration: 'none', marginTop: 8 }}>
                   View on Map
                 </a>
               </div>

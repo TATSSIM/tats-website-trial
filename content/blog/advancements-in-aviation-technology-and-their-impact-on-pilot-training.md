@@ -1,7 +1,7 @@
 ---
 title: Advancements in aviation technology and their impact on pilot training
 date: 2023-11-29
-category: Training guides
+category: Guides
 excerpt: From propellers to fly-by-wire: how technology has changed the way pilots train.
 cover: /images/blog/blog-aviation-technology.jpg
 alt: A modern glass cockpit

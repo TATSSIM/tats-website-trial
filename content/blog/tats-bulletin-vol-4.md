@@ -1,7 +1,7 @@
 ---
 title: TATS Bulletin Vol. 4: In honour of Wing Commander Namansh Syal
 date: 2025-12-10
-category: TATS Bulletin
+category: Bulletins
 excerpt: Our tribute to the Tejas pilot who lost his life at the Dubai Airshow 2025.
 cover: /images/blog/blog-bulletin-4.jpg
 alt: Front view of a fighter jet in flight

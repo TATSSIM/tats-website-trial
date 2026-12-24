@@ -1,7 +1,7 @@
 ---
 title: Overcoming challenges: tips for successful flight training
 date: 2023-11-29
-category: Training guides
+category: Guides
 excerpt: Weather, exams, money and nerves: the common hurdles in flight training.
 cover: /images/blog/blog-flight-training-tips.jpg
 alt: A Cessna parked on the apron

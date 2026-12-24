@@ -47,7 +47,7 @@ export default function ATPLIntegrated() {
       </div>
 
       {/* Stats */}
-      <div style={{ padding: '0 5.5% 56px', position: 'relative', zIndex: 10 }}>
+      <div style={{ padding: '0 var(--gut) 56px', position: 'relative', zIndex: 10 }}>
         <div style={{ maxWidth: 1040, margin: '0 auto' }}>
           <div className="stat-strip rv">
             {[

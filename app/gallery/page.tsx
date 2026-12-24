@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { ApplyScreeningButton } from '@/components/ScreeningModal';
 import Image from 'next/image';
 import Link from 'next/link';
+import YouTubeFacade from '@/components/YouTubeFacade';
 import InnerPageLayout from '@/components/InnerPageLayout';
 import { withBasePath } from '@/lib/basePath';
 import JsonLd from '@/components/JsonLd';
@@ -177,48 +178,13 @@ export default function Gallery() {
                   border: '1px solid rgba(255,255,255,.14)',
                   borderRadius: 0, overflow: 'hidden',
                 }}>
-                  {video.platform === 'youtube' && 'ytId' in video && video.ytId ? (
-                    <iframe
-                      src={`https://www.youtube.com/embed/${video.ytId}`}
-                      style={{ width: '100%', height: 210, border: 'none', display: 'block' }}
-                      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                      allowFullScreen
-                      title={video.title}
-                    />
-                  ) : video.platform === 'instagram' && 'igUrl' in video ? (
-                    <div style={{
-                      height: 210,
-                      background: '#1c1f24',
-                      display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center',
-                      gap: 14, borderBottom: '1px solid rgba(255,255,255,.14)',
-                    }}>
-                      <a
-                        href={video.igUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="btn-ghost"
-                        style={{ fontSize: '0.94rem', padding: '7px 16px' }}
-                      >
-                        Watch on Instagram
-                      </a>
-                    </div>
+                  {video.platform === 'youtube' ? (
+                    <YouTubeFacade ytId={video.ytId} title={video.title} thumb={`https://img.youtube.com/vi/${video.ytId}/maxresdefault.jpg`} />
                   ) : (
-                    <div style={{
-                      height: 210, background: 'rgba(212,175,55,.03)',
-                      display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center',
-                      gap: 10, borderBottom: '1px solid rgba(255,255,255,.14)',
-                    }}>
-                      <div style={{
-                        width: 52, height: 52, borderRadius: '50%',
-                        border: '1.5px solid rgba(212,175,55,.3)',
-                        display: 'flex', alignItems: 'center', justifyContent: 'center',
-                      }}>
-                        <span style={{ color: 'var(--gold)', fontSize: '1.10rem', marginLeft: 4 }}>▶</span>
-                      </div>
-                      <span style={{ fontSize: '0.94rem', color: 'rgba(255,255,255,.80)', }}>
-                        Video Coming Soon
-                      </span>
-                    </div>
+                    <a href={video.igUrl} target="_blank" rel="noopener noreferrer" className="watch-ig" aria-label={`Watch ${video.title} on Instagram`}>
+                      <Image src="/images/tats120-reel-thumb.jpg" alt="" fill sizes="(max-width: 760px) 100vw, 520px" style={{ objectFit: 'cover', objectPosition: 'center 28%' }} />
+                      <span className="play" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" /></svg></span>
+                    </a>
                   )}
                   <div style={{ padding: '14px 18px 18px' }}>
                     <h4 style={{ fontSize: '1.04rem', fontWeight: 600, marginBottom: 5 }}>{video.title}</h4>
@@ -291,9 +257,8 @@ export default function Gallery() {
               border: '1px solid rgba(212,175,55,.12)',
               borderRadius: 0, padding: '16px 20px',
               display: 'flex', alignItems: 'center', gap: 12,
-              fontSize: '1rem', color: 'rgba(212,175,55,.7)',
+              fontSize: '1rem', color: 'rgba(255,255,255,.84)',
             }}>
-              <span style={{ fontSize: '1.10rem', flexShrink: 0 }}>ℹ️</span>
               <span>Batch 1 cadets are currently flying at the National Aviation Academy, Vršac, Serbia — all cadets soloed in under 15 hours. Live flight training updates are shared via <strong style={{ color: 'var(--sky)' }}>Flight Logger</strong> — accessible to enrolled families.</span>
             </div>
           </div>

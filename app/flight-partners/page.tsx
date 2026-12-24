@@ -101,7 +101,7 @@ export default function FlightPartners() {
       </section>
 
       {/* Stat strip */}
-      <div style={{ padding: '0 5.5% 56px', position: 'relative', zIndex: 10 }}>
+      <div style={{ padding: '0 var(--gut) 56px', position: 'relative', zIndex: 10 }}>
         <div style={{ maxWidth: 1040, margin: '0 auto' }}>
           <div className="stat-strip rv">
             {[
@@ -109,7 +109,7 @@ export default function FlightPartners() {
               { label: 'Warsaw & Kraków Bases' },
               { label: 'Weekly Flight Logger Oversight' },
             ].map(s => (
-              <div key={s.label} className="stat-item" style={{ textAlign: 'center' }}>
+              <div key={s.label} className="stat-item">
                 <span className="stat-label">{s.label}</span>
               </div>
             ))}

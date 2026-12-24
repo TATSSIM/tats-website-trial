@@ -1,7 +1,7 @@
 ---
 title: TATS Bulletin, first edition: The universal blueprint
 date: 2025-09-12
-category: TATS Bulletin
+category: Bulletins
 excerpt: How ground school creates safe pilots, one subject at a time.
 cover: /images/blog/blog-bulletin-1.jpg
 alt: A business jet flying above the clouds

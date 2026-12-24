@@ -57,31 +57,31 @@ export function StatStack() {
 /* ── Training-journey timeline with a scroll-filled line ── */
 export const FLY_DIRECT_PHASES = [
   { t: 'Eligibility', d: 'Meteorology, Navigation and Regulations cleared. One RTR paper strongly recommended.' },
-  { t: 'Screening', d: 'Interview on your cleared subjects · psychological assessment · seat confirmation.' },
-  { t: 'Pre-training · 2–3 weeks', d: 'Principles of Flight · 20 hrs Cessna 172 simulator · solo check in the simulator.' },
-  { t: 'EASA ATPL Theory · India', d: '100% of the 960-hour theory · Polish and TATS instructors · visa processing.' },
-  { t: 'Flight Training · Poland', d: '204 flight hours · 41 simulator hours · six stages · cold-weather flying.' },
-  { t: 'Your Licence', d: 'EASA CPL + Multi-Engine IR · MCC · A320 jet orientation · UPRT · English and CAA exams.' },
-  { t: 'Back to India', d: 'DGCA licence conversion support · logbook alignment · documentation.' },
+  { t: 'Screening', d: 'Interview on your cleared subjects, psychological assessment, seat confirmation.' },
+  { t: 'Pre-training · 2–3 weeks', d: 'Principles of Flight, 20 hrs Cessna 172 simulator, solo check in the simulator.' },
+  { t: 'EASA ATPL Theory · India', d: '100% of the 960-hour theory, Polish and TATS instructors, visa processing.' },
+  { t: 'Flight Training · Poland', d: '204 flight hours, 41 simulator hours, six stages, cold-weather flying.' },
+  { t: 'Your Licence', d: 'EASA CPL + Multi-Engine IR, MCC, A320 jet orientation, UPRT, English and CAA exams.' },
+  { t: 'Back to India', d: 'DGCA licence conversion support, logbook alignment, documentation.' },
 ];
 
 export const AC48_PHASES = [
-  { t: 'Eligibility', d: 'Plus Two with Maths and Physics · Class 2 EASA medical.' },
+  { t: 'Eligibility', d: 'Plus Two with Maths and Physics, Class 2 EASA medical.' },
   { t: 'Online Ground School', d: 'Nine subjects on Evionica, with doubt-clearing sessions.' },
   { t: 'Simulator', d: '10 hours, included, before you travel.' },
   { t: 'PPL CAD Exam', d: 'Complete the PPL ground examination.' },
   { t: 'Flying in Serbia', d: 'Three months in a row, chosen between April and September.' },
-  { t: 'Your Licence', d: 'Final checks · Private Pilot Licence, your first step towards a CPL.' },
+  { t: 'Your Licence', d: 'Final checks, Private Pilot Licence, your first step towards a CPL.' },
 ];
 
 const PHASES = [
-  { t: 'Screening', d: 'Psychological evaluation · academic assessment · interview with the MD.' },
-  { t: 'DGCA Training · 6 months', d: 'Meteorology, Navigation, Regulations, RTR (A) · 20 hrs simulator · MBCT · English Language Proficiency.' },
-  { t: 'EASA ATPL Theory · India', d: 'All 14 subjects, 960 hours · Polish and TATS instructors · visa processing.' },
-  { t: 'Arrive in Poland', d: 'EASA Class 1 medical · English test · maths and physics skill test · induction at Goldwings.' },
-  { t: 'Flight Training', d: '204 flight hours · 41 simulator hours · instrument rating · cold-weather and multi-engine flying.' },
-  { t: 'Your Licence', d: 'EASA CPL(A) + Multi-Engine IR · MCC · A320 jet orientation · UPRT.' },
-  { t: 'Back to India', d: 'DGCA licence conversion support · logbook help · airline crew orientation.' },
+  { t: 'Screening', d: 'Psychological evaluation, academic assessment, interview with the MD.' },
+  { t: 'DGCA Training · 6 months', d: 'Meteorology, Navigation, Regulations, RTR (A), 20 hrs simulator, MBCT, English Language Proficiency.' },
+  { t: 'EASA ATPL Theory · India', d: 'All 14 subjects, 960 hours, Polish and TATS instructors, visa processing.' },
+  { t: 'Arrive in Poland', d: 'EASA Class 1 medical, English test, maths and physics skill test, induction at Goldwings.' },
+  { t: 'Flight Training', d: '204 flight hours, 41 simulator hours, instrument rating, cold-weather and multi-engine flying.' },
+  { t: 'Your Licence', d: 'EASA CPL(A) + Multi-Engine IR, MCC, A320 jet orientation, UPRT.' },
+  { t: 'Back to India', d: 'DGCA licence conversion support, logbook help, airline crew orientation.' },
 ];
 
 export function JourneyTimeline({ phases = PHASES, cta = { label: 'See the programme', href: '/programs/atpl-integrated' } }: { phases?: { t: string; d: string }[]; cta?: { label: string; href: string } | null }) {

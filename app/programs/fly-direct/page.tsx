@@ -46,7 +46,7 @@ export default function FlyDirect() {
         </div>
       </div>
 
-      <div style={{ padding: '0 5.5% 56px', position: 'relative', zIndex: 10 }}>
+      <div style={{ padding: '0 var(--gut) 56px', position: 'relative', zIndex: 10 }}>
         <div style={{ maxWidth: 1040, margin: '0 auto' }}>
           <div className="stat-strip rv">
             {[
@@ -99,7 +99,7 @@ export default function FlyDirect() {
                 { step: '06', title: 'Flight Training in Poland', desc: 'Goldwings, Warsaw & Kraków. 204 flight hrs + 41 simulator hrs.' },
               ].map(s => (
                 <div key={s.step} style={{ display: 'flex', gap: 12, padding: '10px 0', borderBottom: '1px solid rgba(255,255,255,.14)' }}>
-                  <span style={{ fontFamily: 'var(--font-body), sans-serif', fontSize: '0.94rem', color: 'var(--gold)', opacity: .5, flexShrink: 0, marginTop: 2 }}>{s.step}</span>
+                  <span style={{ fontFamily: 'var(--font-body), sans-serif', fontSize: '0.94rem', color: 'var(--gold2)', flexShrink: 0, marginTop: 2 }}>{s.step}</span>
                   <div>
                     <div style={{ fontSize: '1rem', fontWeight: 600, marginBottom: 2 }}>{s.title}</div>
                     <div style={{ fontSize: '0.94rem', color: 'rgba(255,255,255,.80)' }}>{s.desc}</div>
