@@ -145,7 +145,7 @@ export default function Home() {
           <SectionBackdrop name="bg-horizon" position="center 20%" />
           <div className="wrap dawn-grid">
             <div className="rv">
-              <h2>Most academies ask you to take their word for it.</h2>
+              <h2>Your flying career starts opposite the runway.</h2>
               <p className="lead">We started in November 2023, opposite Trivandrum airport, on one belief: aviation training should be open and backed by evidence.</p>
               <p>Our cadets clear DGCA theory with strong results, then fly in Europe: Serbia for Batch 1, Goldwings in Poland for the batches after. We follow every cadet weekly on Flight Logger.</p>
               <Link href="/about" className="btn-ghost">Our full story</Link>

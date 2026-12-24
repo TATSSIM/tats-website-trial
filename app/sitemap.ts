@@ -1,5 +1,6 @@
 import type { MetadataRoute } from 'next';
 import { SITE_URL } from '@/lib/seo';
+import { getPosts } from '@/lib/posts';
 
 export const dynamic = 'force-static';
 
@@ -20,10 +21,16 @@ const routes = [
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  return routes.map((r) => ({
+  const posts = getPosts().map(p => ({
+    url: `${SITE_URL}/blog/${p.slug}`,
+    lastModified: new Date(p.date),
+    changeFrequency: 'yearly' as const,
+    priority: 0.5,
+  }));
+  return [...routes.map((r) => ({
     url: `${SITE_URL}${r.path}`,
     lastModified: new Date(),
     changeFrequency: r.changeFrequency,
     priority: r.priority,
-  }));
+  })), ...posts];
 }

@@ -8,7 +8,8 @@ Next.js static export (`output: 'export'`). Open only the file you need.
 | Big number cards and the training timeline milestones (all programmes) | `components/ScrollStory.tsx` |
 | Screening popup | `components/ScreeningModal.tsx` |
 | Programme pages | `app/programs/{atpl-integrated,fly-direct,ac-48}/page.tsx`, list in `app/programs/page.tsx` |
-| Other pages | `app/{about,why-tats,flight-partners,journey,gallery,careers,contact}/page.tsx`, `app/blog/BlogContent.tsx` |
+| Other pages | `app/{about,why-tats,flight-partners,journey,gallery,careers,contact}/page.tsx` |
+| Blog posts | one file per post in `content/blog/*.md` (photo in `public/images/blog`, named `blog-*.jpg`); listing `app/blog/BlogContent.tsx`, article page `app/blog/[slug]/page.tsx` |
 | Menu / footer | `components/Nav.tsx` / `components/Footer.tsx` |
 | Styles (one file) | `app/globals.css`: the section "A FLYING DAY" onwards is the current look |
 | Background footage per section / page | `components/SectionBackdrop.tsx`, page list in `components/InnerPageLayout.tsx` |

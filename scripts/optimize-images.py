@@ -15,9 +15,13 @@ SKIP = ("og-logo",)
 
 OUT.mkdir(exist_ok=True)
 names = []
-for f in sorted([*SRC.glob("*.jpg"), *SRC.glob("team/*.jpg")]):
+for f in sorted([*SRC.glob("*.jpg"), *SRC.glob("team/*.jpg"), *SRC.glob("blog/*.jpg")]):
     if f.stem in SKIP or f.stem.endswith("-poster"):
         continue
+    names.append("/" + f.relative_to(ROOT / "public").as_posix())
+    outs = [OUT / f"{f.stem}-{w}.webp" for w in WIDTHS]
+    if all(o.exists() and o.stat().st_mtime >= f.stat().st_mtime for o in outs):
+        continue  # unchanged since the last run
     im = ImageOps.exif_transpose(Image.open(f)).convert("RGB")
     if im.width > 1920:
         im = im.resize((1920, round(im.height * 1920 / im.width)), Image.LANCZOS)
@@ -25,6 +29,5 @@ for f in sorted([*SRC.glob("*.jpg"), *SRC.glob("team/*.jpg")]):
     for w in WIDTHS:
         r = im if im.width <= w else im.resize((w, round(im.height * w / im.width)), Image.LANCZOS)
         r.save(OUT / f"{f.stem}-{w}.webp", quality=76, method=5)
-    names.append("/" + f.relative_to(ROOT / "public").as_posix())
 (ROOT / "lib/optimized-images.json").write_text(json.dumps(names, indent=1) + "\n")
 print(len(names), "photos")
