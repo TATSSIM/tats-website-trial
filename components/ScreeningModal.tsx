@@ -55,7 +55,7 @@ export function ApplyScreeningButton({
         {label}
       </button>
       {mounted && open && createPortal(
-        <div className="sm-backdrop" onClick={() => setOpen(false)}>
+        <div className="sm-backdrop" data-lenis-prevent onClick={() => setOpen(false)}>
           <div className="sm-dialog" role="dialog" aria-modal="true" aria-labelledby="sm-title" onClick={e => e.stopPropagation()}>
             <button ref={closeRef} type="button" className="sm-close" aria-label="Close" onClick={() => setOpen(false)}>×</button>
 

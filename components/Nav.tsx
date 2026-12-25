@@ -95,7 +95,7 @@ export default function Nav() {
         </button>
       </div>
 
-      <div className={`nav-sheet${menu ? ' open' : ''}`} aria-hidden={!menu} inert={!menu ? true : undefined}>
+      <div data-lenis-prevent className={`nav-sheet${menu ? ' open' : ''}`} aria-hidden={!menu} inert={!menu ? true : undefined}>
         <nav aria-label="Mobile">
           {PROGRAMS.map(p => (
             <Link key={p.href} href={p.href} className="nav-sheet-prog" aria-current={here(p.href)}>{p.label}<small>{p.note}</small></Link>
